@@ -16,8 +16,14 @@ export const AREAS_CURSO = [
 ] as const;
 
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id deve ser minúsculo com hífens');
-const dia = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
-const instante = z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?-03:00$/, 'use ISO com fuso -03:00');
+/** Recusa 2026-02-30 e afins: o dia tem de existir no calendário. */
+const existe = (s: string) => {
+  const d = new Date(`${s.slice(0, 10)}T12:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s.slice(0, 10));
+};
+const dia = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(existe, 'data que não existe');
+const instante = z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?-03:00$/, 'use ISO com fuso -03:00')
+  .refine((s) => existe(s) && !Number.isNaN(Date.parse(s)), 'data ou hora que não existe');
 
 export const Fonte = z.strictObject({
   url: z.url(),
@@ -96,6 +102,8 @@ export const Processo = z.strictObject({
     horarioNaoInformado: z.boolean().optional(),
   }),
   tabelas: z.record(z.string(), z.partialRecord(Premio, z.number().nonnegative())),
+  /** Tabelas que o edital deixa sem pontos. Tabela vazia fora desta lista quebra a validação. */
+  tabelasSemPontos: z.array(z.string()).min(1).optional(),
   desempate: z.array(z.string()).min(1),
   /** O desempate deste edital leva em conta escola pública. */
   desempateEscolaPublica: z.boolean().optional(),

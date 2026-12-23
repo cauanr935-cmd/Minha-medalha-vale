@@ -36,6 +36,7 @@
     },
     "nao-informada": {}
   },
+  "tabelasSemPontos": ["nao-informada"],
   "desempate": [
     "ordem de prioridade da olimpíada no curso",
     "ensino médio todo em escola pública",

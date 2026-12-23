@@ -56,6 +56,7 @@
     },
     "a-confirmar": {}
   },
+  "tabelasSemPontos": ["a-confirmar"],
   "desempate": [
     "prioridade da olimpíada no curso",
     "nota de Linguagens no Enem 2026",

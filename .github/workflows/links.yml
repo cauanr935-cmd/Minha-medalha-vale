@@ -1,0 +1,31 @@
+name: Links e editais
+on:
+  schedule:
+    - cron: '0 12 * * 1' # segundas, 9h em São Paulo
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/verificar-links.ts > relatorio.md
+      - name: Abrir ou atualizar a issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITULO: Verificação de links e editais
+        run: |
+          [ -n "$(tr -d '[:space:]' < relatorio.md)" ] || exit 0
+          numero=$(gh issue list --state open --search "$TITULO in:title" --json number --jq '.[0].number')
+          if [ -n "$numero" ]; then
+            gh issue edit "$numero" --body-file relatorio.md
+          else
+            gh issue create --title "$TITULO" --body-file relatorio.md
+          fi

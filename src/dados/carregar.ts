@@ -32,6 +32,18 @@ function conferir(dir: string, u: Universidade, p: Processo, cortes: Corte[], ol
       if (!(a.tabela in p.tabelas)) erros.push(`${c.id}: tabela inexistente ${a.tabela}`);
     }
   }
+  const usadas = new Set(p.cursos.flatMap((c) => c.aceitas.map((a) => a.tabela)));
+  const semPontos = new Set(p.tabelasSemPontos ?? []);
+  if (p.pontuacaoConfirmada !== false) {
+    for (const [nome, tabela] of Object.entries(p.tabelas)) {
+      const vazia = Object.keys(tabela).length === 0;
+      if (vazia && usadas.has(nome) && !semPontos.has(nome)) erros.push(`tabela "${nome}" sem pontos e sem marcação em tabelasSemPontos`);
+      if (!vazia && semPontos.has(nome)) erros.push(`tabela "${nome}" tem pontos mas está em tabelasSemPontos`);
+    }
+  }
+  for (const nome of semPontos) if (!(nome in p.tabelas)) erros.push(`tabelasSemPontos cita tabela inexistente: ${nome}`);
+  const { abre, fecha } = p.inscricao;
+  if (abre && fecha && Date.parse(fecha) < Date.parse(abre)) erros.push('inscrição fecha antes de abrir');
   const cursos = new Set(p.cursos.map((c) => c.id));
   for (const c of cortes) if (!cursos.has(c.cursoId) && c.ingresso === p.ingresso) erros.push(`corte de curso inexistente: ${c.cursoId}`);
   if (p.anosAceitos && p.anosAceitos.de > p.anosAceitos.ate) erros.push('anosAceitos invertido');

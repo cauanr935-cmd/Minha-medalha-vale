@@ -11,6 +11,7 @@
     "dev": "astro dev",
     "dev:rascunhos": "INCLUIR_RASCUNHOS=1 astro dev",
     "validar": "tsx scripts/validar-dados.ts",
+    "links": "tsx scripts/verificar-links.ts",
     "build": "npm run validar && astro build",
     "preview": "astro preview",
     "check": "astro check",
