@@ -80,16 +80,20 @@ const hexagono = (x: number, y: number, r: number) =>
 const LOGO_OBMEP = 'M-18.8 49.9L-19.2 49.9L-19.5 49.6L-22.5 23.2L-22.6 22.9L-23.2 23.1L-26.5 24.1L-26.9 24.0L-27.2 23.6L-27.1 21.8L-24.8 21.1L-20.3 20.0L-19.8 20.2L-18.4 34.5L-16.3 49.2L-16.6 49.6ZM11.9 42.3L9.2 42.4L8.7 41.7L15.8 12.2L15.5 12.1L9.4 12.9L9.1 12.4L9.7 10.1L10.2 9.6L11.4 9.4L20.4 8.3L20.8 8.7L16.0 28.1L13.2 41.5L12.7 42.2ZM-15.2 32.5L-15.8 32.6L-17.6 31.2L-17.6 30.9L3.1 19.6L3.2 19.5L1.8 18.2L-4.9 12.6L-4.1 11.5L-3.7 11.3L-3.3 11.5L6.3 19.8L6.4 20.2L-8.6 28.6ZM-21.5 17.3L-23.0 17.4L-40.0 16.1L-40.0 15.5L-24.0 0.1L-21.1 -3.6L-19.9 -6.2L-19.7 -8.3L-20.1 -10.5L-21.3 -12.2L-22.8 -13.3L-25.2 -13.8L-27.3 -13.6L-30.1 -12.7L-32.6 -11.1L-32.9 -11.4L-32.6 -12.2L-31.8 -14.5L-30.8 -15.2L-27.5 -16.4L-24.6 -16.6L-22.0 -16.2L-19.5 -15.0L-17.8 -13.4L-16.9 -11.6L-16.3 -9.3L-16.5 -6.5L-17.4 -3.6L-18.9 -1.3L-20.8 1.1L-24.1 4.4L-34.2 13.8L-33.6 14.0L-20.7 14.6L-20.4 15.0ZM23.0 6.7L20.0 6.8L17.2 6.2L13.9 4.8L13.1 4.2L12.9 3.6L14.0 1.5L14.3 1.4L15.9 2.7L18.3 3.8L21.2 4.3L23.3 4.1L24.7 3.6L26.4 2.5L27.8 1.2L28.8 -0.3L29.6 -2.1L30.0 -3.8L30.0 -6.2L29.3 -7.9L28.0 -9.2L26.6 -9.9L25.1 -10.3L22.5 -10.3L22.1 -11.0L34.2 -21.6L34.2 -21.8L33.9 -21.9L28.8 -22.6L23.1 -23.4L22.9 -23.7L23.7 -25.3L24.3 -25.8L39.7 -23.6L40.1 -23.2L27.4 -12.2L27.4 -12.0L30.3 -10.7L32.3 -8.6L33.0 -7.1L33.3 -5.4L33.1 -2.8L31.7 0.9L29.4 3.8L28.4 4.6L26.2 5.9ZM-4.1 1.5L-6.2 1.5L-7.5 0.9L-8.6 -0.7L-9.2 -3.0L-9.2 -6.0L-8.6 -9.1L-7.4 -11.2L-6.6 -11.9L-5.8 -12.1L-3.7 -12.1L-2.5 -11.4L-1.5 -9.9L-0.9 -7.5L-1.1 -3.4L-1.7 -1.1L-2.6 0.5ZM-4.8 0.1L-4.0 -0.5L-3.5 -1.5L-3.0 -4.6L-3.0 -7.5L-3.2 -9.1L-3.6 -10.1L-4.3 -10.7L-5.2 -10.7L-6.0 -10.2L-6.6 -9.1L-7.1 -6.5L-7.1 -3.0L-6.9 -1.5L-6.5 -0.5L-5.6 0.1ZM-12.7 -16.5L-14.0 -16.6L-14.5 -17.7L-14.2 -18.0L-2.7 -19.2L-3.6 -21.2L-3.5 -21.7L-2.4 -21.6L-0.7 -18.1L-0.7 -17.8ZM-25.2 -23.0L-29.1 -23.1L-31.6 -24.0L-34.2 -25.9L-36.0 -28.4L-37.5 -32.3L-38.0 -36.6L-37.5 -41.3L-36.2 -44.7L-35.7 -44.9L-33.4 -45.0L-33.0 -44.7L-34.6 -41.3L-35.3 -38.2L-35.3 -34.9L-34.4 -31.6L-33.3 -29.6L-32.2 -28.3L-30.8 -27.2L-29.1 -26.5L-26.7 -26.1L-25.0 -26.2L-23.6 -26.7L-21.7 -27.9L-20.2 -29.6L-19.4 -31.6L-19.0 -34.3L-19.3 -36.8L-20.3 -40.6L-19.9 -40.7L-14.4 -37.4L-5.6 -32.3L-4.7 -32.0L-6.5 -46.8L-6.0 -47.2L-3.9 -47.0L-1.6 -26.7L-1.9 -26.6L-12.1 -32.8L-16.6 -35.1L-16.5 -31.2L-17.1 -28.8L-18.0 -27.1L-19.4 -25.5L-21.1 -24.3L-23.4 -23.3ZM4.1 -25.3L3.4 -25.2L2.4 -25.8L2.0 -26.5L1.9 -27.3L2.1 -27.9L5.0 -31.6L5.8 -33.3L7.6 -47.4L7.3 -47.7L3.8 -47.7L1.4 -47.1L1.5 -47.6L2.6 -48.8L4.0 -49.7L5.7 -50.0L24.5 -49.9L24.5 -47.8L24.3 -47.6L18.2 -47.7L17.8 -47.4L17.1 -35.7L17.4 -32.0L18.0 -30.4L18.8 -29.3L19.8 -28.6L21.0 -28.1L22.5 -28.2L23.9 -28.6L22.9 -27.1L22.1 -26.3L21.0 -25.6L19.6 -25.4L18.6 -25.6L17.8 -26.3L16.8 -27.7L16.2 -29.0L15.8 -31.2L15.7 -34.1L16.8 -47.6L8.6 -47.6L7.2 -34.3L6.2 -28.6L5.6 -26.5L5.1 -25.9ZM30.5 -27.9L28.8 -27.7L28.7 -28.2L35.2 -45.3L26.8 -45.3L26.8 -46.4L27.2 -46.7L37.2 -46.7L37.4 -46.4L30.8 -28.0Z';
 
 export const MODELOS: Record<string, Modelo> = {
-  // Losango de cantos arredondados, três listras à esquerda e o símbolo no meio; fita amarela.
+  // 2025: recortada no contorno do símbolo, com plaqueta embaixo; fita em arco-íris.
   obmep: {
-    fita: () => ({ listras: ['#e2a82c'], texto: 'OBMEP · IMPA' }),
+    fita: () => ({ degrade: ['#d7262f', '#1565b0', '#1c8a4c', '#c9d92b'], texto: 'OBMEP · IMPA' }),
     peca: (f) => {
-      const contorno = 'M-85 3C-73-22-58-52-45-67Q-34-81-13-82C10-85 30-80 47-70C62-60 78-45 86-35Q92-27 88-17C78 10 57 48 35 70Q16 88-4 82C-30 72-62 49-81 31Q-93 18-85 3Z';
-      return `<path d="${contorno}" fill="${f.metal}" stroke="${f.escuro}" stroke-width="2.5"/>
-<clipPath id="${f.id}m"><path d="${contorno}"/></clipPath>
-<g clip-path="url(#${f.id}m)" fill="none" stroke="${f.grava}" opacity=".85"><path d="M-46-90C-31-35-33 20-48 90" stroke-width="6"/><path d="M-66-90C-55-30-57 20-68 90M-76-90C-66-30-68 20-77 90" stroke-width="2.5"/></g>
-<path transform="translate(8 -16) scale(.92)" fill="${f.grava}" fill-rule="evenodd" d="${LOGO_OBMEP}"/>
-${em(7, 0, f.texto(`OBMEP ${f.ano}`, 55, 10, f.grava, 74))}`;
+      // O traço grosso em volta do símbolo faz o recorte; o miolo liga as partes.
+      const simbolo = (traco: string, largura: number) =>
+        `<path fill="${traco}" stroke="${traco}" stroke-width="${largura}" stroke-linejoin="round" d="${LOGO_OBMEP}"/>`;
+      const miolo = 'M-30-30L-4-38L26-36L30 0L18 34L-8 40L-20 10L-32 2Z';
+      const base = 'M-58 56H58L66 84H-66Z';
+      return `<g transform="translate(0 -14) scale(1.45)">${simbolo(f.escuro, 17)}<path d="${miolo}" fill="${f.escuro}" stroke="${f.escuro}" stroke-width="9" stroke-linejoin="round"/>
+${simbolo(f.metal, 13)}<path d="${miolo}" fill="${f.metal}" stroke="${f.metal}" stroke-width="5" stroke-linejoin="round"/>
+<path fill="${f.grava}" fill-rule="evenodd" d="${LOGO_OBMEP}"/></g>
+<path d="${base}" fill="${f.metal}" stroke="${f.escuro}" stroke-width="2.5" stroke-linejoin="round"/>
+${f.texto(`OBMEP ${f.ano}`, 76, 14, f.grava, 108)}`;
     },
   },
   // Disco com círculos de vários tamanhos; fita azul estampada.
