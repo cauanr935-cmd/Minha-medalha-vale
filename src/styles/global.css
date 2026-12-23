@@ -46,4 +46,20 @@ button.medalha { cursor: pointer; }
 @keyframes balancar { 25% { transform: rotate(5deg); } 60% { transform: rotate(-3deg); } }
 button.medalha:hover:not(.nova), button.medalha:focus-visible:not(.nova) { animation: balancar 0.8s ease-in-out 1; }
 @media (prefers-reduced-motion: reduce) { .nova, button.medalha:hover:not(.nova), button.medalha:focus-visible:not(.nova) { animation: none; } .botao { transition: none; } }
+/* Celular: cada linha da tabela de pontos vira um bloco, sem rolagem lateral. */
+@media (max-width: 639px) {
+  .pontos, .pontos tbody, .pontos th[scope="row"] { display: block; }
+  .pontos thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .pontos tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem 0.5rem; padding: 0.6rem 0; }
+  .pontos th[scope="row"] { grid-column: 1 / -1; font-weight: 800; overflow-wrap: anywhere; }
+  .pontos td { padding: 0; font-size: 1rem; }
+  .pontos td::before { content: attr(data-premio); display: block; font-size: 0.75rem; color: var(--color-suave); }
+  .pontos td.vazio { display: none; }
+}
+
+/* Toque: alvos com altura de dedo. */
+@media (pointer: coarse) {
+  header a, summary { padding-block: 0.6rem; }
+}
+
 .cartao-curso { content-visibility: auto; contain-intrinsic-size: auto 230px; }

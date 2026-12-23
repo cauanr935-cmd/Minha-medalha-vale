@@ -53,11 +53,11 @@ const contato = process.env.CONTATO_URL;
 
   <h2 class="mt-6 text-xl">{p.unidade === 'acertos' ? 'Acertos equivalentes na prova' : 'Pontos'}</h2>
   <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
-    <table class="w-full text-sm">
+    <table class="pontos w-full text-sm">
       <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>
       <tbody>
         {Object.entries(p.tabelas).map(([nome, t]) => (
-          <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class="px-2">{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
+          <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class:list={['px-2', { vazio: t[x] === undefined }]} data-premio={NOME_PREMIO[x]}>{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
         ))}
       </tbody>
     </table>

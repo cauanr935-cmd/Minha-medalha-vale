@@ -13,6 +13,9 @@ for (const rota of paginas) {
     const imagem = await request.get(new URL(og!).pathname);
     expect(imagem.headers()['content-type']).toBe('image/png');
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+    if (page.viewportSize()!.width < 640) { // tabelas de pontos empilhadas, sem rolagem própria
+      expect(await page.evaluate(() => [...document.querySelectorAll('table')].filter((t) => t.scrollWidth > t.parentElement!.clientWidth).length)).toBe(0);
+    }
     const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([]);
   });
