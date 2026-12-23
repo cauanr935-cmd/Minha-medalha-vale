@@ -27,7 +27,7 @@ test('inscrição encerrada sai do destaque e fica recolhida', async ({ page }) 
   await expect(page.getByTestId('depois')).toContainText('Já encerrados:');
   await expect(page.getByRole('heading', { name: 'Inscrições abertas agora' })).toHaveCount(0);
   const encerradas = page.locator('details', { has: page.getByText(/^Inscrições encerradas \(/) }).first();
-  await expect(encerradas.getByRole('heading', { level: 3 })).toHaveCount(0);
+  await expect(encerradas.getByRole('group')).toHaveCount(0);
   await encerradas.locator('summary').first().click();
-  await expect(encerradas.getByRole('heading', { level: 3 }).first()).toBeVisible();
+  await expect(encerradas.getByRole('group').first()).toBeVisible();
 });

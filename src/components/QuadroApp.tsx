@@ -94,7 +94,9 @@ export default function QuadroApp({ olimpiadas, ciclo }: Props) {
     fechar();
   }
 
-  const anos = Array.from({ length: 12 }, (_, i) => ciclo - i);
+  // A edição do ano do ingresso ainda não tem resultado. Medalha já salva mantém o ano dela.
+  const anos = Array.from({ length: 11 }, (_, i) => ciclo - 1 - i);
+  if (ano >= ciclo) anos.unshift(ano);
   const total = quadro.medalhas.length;
 
   return (

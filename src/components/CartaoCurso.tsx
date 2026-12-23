@@ -53,9 +53,11 @@ export function Correcao({ indice, titulo, campos }: { indice: Indice; titulo: s
 type Props = {
   avaliada: Avaliada; curso: Curso; r: ResultadoCurso; indice: Indice; ciclo: number;
   porId: Map<string, Olimpiada>; escolaPublica: EscolaPublica;
+  /** Fora do bloco da universidade: mostra de quem é o curso e até quando. */
+  onde?: string;
 };
 
-export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, escolaPublica }: Props) {
+export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, escolaPublica, onde }: Props) {
   const [aberta, setAberta] = useState(false);
   const { processo, universidade, resultado } = avaliada;
   const nome = (m: Medalha) => rotulo(m, m.olimpiadaId ? porId.get(m.olimpiadaId) : undefined);
@@ -68,11 +70,12 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
   return (
     <article className="cartao border-l-4" style={{ borderLeftColor: COR_FAIXA[r.faixa] }}>
       <div className="flex flex-wrap items-start justify-between gap-2">
-        <h5 className="text-lg font-bold wrap-anywhere">{curso.nome}</h5>
+        <h3 className="text-lg font-bold wrap-anywhere">{curso.nome}</h3>
         <span className={`rounded-full px-3 py-0.5 text-sm font-bold ${COR[r.faixa]}`}>
           <span className="sr-only">Faixa: </span>{NOME_FAIXA[r.faixa]}
         </span>
       </div>
+      {onde && <p className="text-sm font-bold">{onde}</p>}
       <p className="text-sm text-suave">
         {lugar || 'Cidade e turno não informados'} · {curso.vagas === null ? 'vagas não informadas' : `${curso.vagas} ${curso.vagas === 1 ? 'vaga' : 'vagas'}`}
       </p>

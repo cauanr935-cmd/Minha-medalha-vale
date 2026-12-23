@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const paginas = ['/universidades/ficticia', '/universidades/antiga', '/olimpiadas/obmep', '/olimpiadas/mandacaru', '/sobre-os-dados'];
+const paginas = ['/universidades', '/olimpiadas', '/universidades/ficticia', '/universidades/antiga', '/olimpiadas/obmep', '/olimpiadas/mandacaru', '/sobre-os-dados'];
 
 for (const rota of paginas) {
   test(`${rota}: título, metadados, sem rolagem lateral e sem violações`, async ({ page, request }) => {

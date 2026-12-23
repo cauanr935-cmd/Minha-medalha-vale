@@ -1,6 +1,8 @@
 ---
 import { carregarSite } from '../../dados/carregar';
+import FiltroDeLista from '../../components/FiltroDeLista.astro';
 import Base from '../../layouts/Base.astro';
+import { nomesDasTabelas } from '../../lib/tabelas';
 import { linkDeIssue } from '../../lib/correcao';
 import { horarioLimite, periodo } from '../../lib/inscricao';
 import { CICLO_ATUAL } from '../../motor/config';
@@ -15,6 +17,12 @@ export function getStaticPaths() {
 
 const { universidade: u, processo: p, olimpiadas } = Astro.props;
 const porId = new Map(olimpiadas.map((o) => [o.id, o]));
+const nomeTabela = nomesDasTabelas(Object.keys(p.tabelas), new Map(olimpiadas.map((o) => [o.id, o.sigla])));
+/** Olimpíadas de um curso, juntas por tabela de pontos. */
+const porTabela = (aceitas: (typeof p.cursos)[number]['aceitas']) =>
+  [...nomeTabela].map(([id, nome]) => ({ nome, siglas: aceitas.filter((a) => a.tabela === id).map((a) => porId.get(a.olimpiadaId)!.sigla) }))
+    .filter((g) => g.siglas.length);
+const tabelaLonga = Object.keys(p.tabelas).length > 6;
 const janela = janelaDeAnos(p);
 const antigo = p.ingresso < CICLO_ATUAL;
 const aceitas = [...new Set(p.cursos.flatMap((c) => c.aceitas.map((a) => a.olimpiadaId)))]
@@ -60,16 +68,19 @@ const contato = process.env.CONTATO_URL;
   ) : (
     <>
       <h2 class="mt-6 text-xl">{p.unidade === 'acertos' ? 'Acertos equivalentes na prova' : 'Pontos'}</h2>
+      <details open={!tabelaLonga}>
+      <summary class:list={['cursor-pointer font-bold', { 'sr-only': !tabelaLonga }]}>Ver as {Object.keys(p.tabelas).length} tabelas de pontos</summary>
       <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
         <table class="pontos w-full text-sm">
           <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>
           <tbody>
             {Object.entries(p.tabelas).map(([nome, t]) => (
-              <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class:list={['px-2', { vazio: t[x] === undefined }]} data-premio={NOME_PREMIO[x]}>{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
+              <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nomeTabela.get(nome)}</th>{PREMIOS.map((x) => <td class:list={['px-2', { vazio: t[x] === undefined }]} data-premio={NOME_PREMIO[x]}>{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
             ))}
           </tbody>
         </table>
       </div>
+      </details>
     </>
   )}
 
@@ -88,23 +99,30 @@ const contato = process.env.CONTATO_URL;
   )}
 
   <h2 class="mt-6 text-xl">Cursos ({p.cursos.length})</h2>
-  <ul class="space-y-2">
+  {p.cursos.length > 8 && <FiltroDeLista alvo="cursos" rotulo="Buscar curso, cidade ou olimpíada" />}
+  <ul class="space-y-2" id="cursos">
     {p.cursos.map((c) => (
-      <li class="cartao">
+      <li class="cartao" data-item>
         <h3 class="text-base">{c.nome}</h3>
-        <p class="text-sm">{[c.cidade ?? c.campus, c.turno].filter(Boolean).join(' · ')} · {c.vagas ?? '?'} {c.vagas === 1 ? 'vaga' : 'vagas'}{c.pontuacaoMinima !== undefined && ` · mínimo de ${num(c.pontuacaoMinima)} pontos`}</p>
+        <p class="text-sm">{[c.cidade ?? c.campus, c.turno].filter(Boolean).join(' · ')} · {c.vagas === null ? 'número de vagas não informado' : `${c.vagas} ${c.vagas === 1 ? 'vaga' : 'vagas'}`}{c.pontuacaoMinima !== undefined && ` · mínimo de ${num(c.pontuacaoMinima)} ${c.pontuacaoMinima === 1 ? 'ponto' : 'pontos'}`}</p>
         <details class="text-sm">
           <summary class="cursor-pointer py-1">Olimpíadas aceitas ({c.aceitas.length})<span class="sr-only">: {c.nome}</span></summary>
-          <p>{c.aceitas.map((a) => `${porId.get(a.olimpiadaId)!.sigla} (${a.tabela})`).join(', ')}.</p>
+          {porTabela(c.aceitas).map((g) => (
+            <p class="mt-1">{p.pontuacaoConfirmada !== false && <strong>{g.nome}: </strong>}{g.siglas.join(', ')}.</p>
+          ))}
         </details>
       </li>
     ))}
   </ul>
 
-  <h2 class="mt-6 text-xl">Olimpíadas aceitas em algum curso</h2>
-  <ul class="flex flex-wrap gap-x-4">
-    {aceitas.map((o) => <li><a class="inline-block py-1" href={`/olimpiadas/${o.id}`}>{o.sigla}</a></li>)}
-  </ul>
+  <h2 class="mt-6 text-xl">Olimpíadas</h2>
+  <details>
+    <summary class="cursor-pointer font-bold">Ver as {aceitas.length} olimpíadas aceitas em algum curso</summary>
+    {aceitas.length > 12 && <FiltroDeLista alvo="olimpiadas" rotulo="Buscar olimpíada" />}
+    <ul class="flex flex-wrap gap-x-4" id="olimpiadas">
+      {aceitas.map((o) => <li data-item><a class="inline-block py-1" href={`/olimpiadas/${o.id}`}>{o.sigla}<span class="sr-only">: {o.nome}</span></a></li>)}
+    </ul>
+  </details>
 
   <h2 class="mt-6 text-xl">Fontes</h2>
   <ul class="list-disc pl-5">

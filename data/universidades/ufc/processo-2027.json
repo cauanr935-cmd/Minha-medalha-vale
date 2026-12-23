@@ -237,7 +237,7 @@
       "nome": "Ciência da Computação (Bacharelado)",
       "campus": "Crateús",
       "cidade": "Crateús",
-      "turno": "Integral (vespertino e nortuno",
+      "turno": "Integral (vespertino e noturno)",
       "area": "computacao",
       "vagas": 3,
       "aceitas": [
@@ -304,7 +304,7 @@
       "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
       "campus": "Crateús",
       "cidade": "Crateús",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -403,7 +403,7 @@
       "nome": "Engenharia Civil (Bacharelado)",
       "campus": "Crateús",
       "cidade": "Crateús",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -506,7 +506,7 @@
       "nome": "Engenharia De Minas (Bacharelado)",
       "campus": "Crateús",
       "cidade": "Crateús",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -704,7 +704,7 @@
       "nome": "Análise e Desenvolvimento de Sistemas (Tecnólogo)",
       "campus": "Itapajé",
       "cidade": "Itapajé",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 3,
       "aceitas": [
@@ -794,7 +794,7 @@
       "nome": "Ciência da Computação (Bacharelado)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -865,7 +865,7 @@
       "nome": "Engenharia de Computação (Bacharelado)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -936,7 +936,7 @@
       "nome": "Engenharia de Software (Bacharelado)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1007,7 +1007,7 @@
       "nome": "Inteligência Artificial (Bacharelado)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1082,7 +1082,7 @@
       "nome": "Redes de Computadores (Tecnólogo)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1153,7 +1153,7 @@
       "nome": "Sistemas de Informação (Bacharelado)",
       "campus": "Quixadá",
       "cidade": "Quixadá",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1224,7 +1224,7 @@
       "nome": "Ciência da Computação (Bacharelado)",
       "campus": "Russas",
       "cidade": "Russas",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 3,
       "aceitas": [
@@ -1362,7 +1362,7 @@
       "nome": "Engenharia de Software (Bacharelado)",
       "campus": "Russas",
       "cidade": "Russas",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1464,7 +1464,7 @@
       "nome": "Engenharia Elétrica (Bacharelado)",
       "campus": "Sobral",
       "cidade": "Sobral",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -1542,7 +1542,7 @@
       "nome": "Odontologia (Bacharelado)",
       "campus": "Sobral",
       "cidade": "Sobral",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "saude",
       "vagas": 2,
       "aceitas": [
@@ -1648,7 +1648,7 @@
       "nome": "Ciências Biológicas (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "biologicas",
       "vagas": 2,
       "aceitas": [
@@ -1679,7 +1679,7 @@
       "nome": "Ciências Biológicas (Licenciatura)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "biologicas",
       "vagas": 2,
       "aceitas": [
@@ -1710,7 +1710,7 @@
       "nome": "Ciências Ambientais (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "biologicas",
       "vagas": 3,
       "aceitas": [
@@ -1725,7 +1725,7 @@
       "nome": "Ciência da Computação (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 3,
       "aceitas": [
@@ -1788,7 +1788,7 @@
       "nome": "Ciência de Dados (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 2,
       "aceitas": [
@@ -1823,7 +1823,7 @@
       "nome": "Comunicação Social - Publicidade e Propaganda (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "sociais",
       "vagas": 3,
       "aceitas": [
@@ -1878,7 +1878,7 @@
       "nome": "Design (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (vespertino e nortuno",
+      "turno": "Integral (vespertino e noturno)",
       "area": "linguagens-artes",
       "vagas": 3,
       "aceitas": [
@@ -1929,7 +1929,7 @@
       "nome": "Engenharia De Alimentos (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 2,
       "aceitas": [
@@ -2052,7 +2052,7 @@
       "nome": "Engenharia Civil (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -2187,7 +2187,7 @@
       "nome": "Engenharia Elétrica (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -2254,7 +2254,7 @@
       "nome": "Engenharia Metalúrgica (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "engenharias",
       "vagas": 3,
       "aceitas": [
@@ -2540,7 +2540,7 @@
       "nome": "Estatística (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -2579,7 +2579,7 @@
       "nome": "Farmácia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "saude",
       "vagas": 1,
       "aceitas": [
@@ -2606,7 +2606,7 @@
       "nome": "Física (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -2697,7 +2697,7 @@
       "nome": "Física (Licenciatura)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -2792,7 +2792,7 @@
       "nome": "Geografia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "humanas",
       "vagas": 2,
       "aceitas": [
@@ -2811,7 +2811,7 @@
       "nome": "Geologia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -2842,7 +2842,7 @@
       "nome": "Matemática (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -3004,7 +3004,7 @@
       "nome": "Oceanografia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "biologicas",
       "vagas": 3,
       "aceitas": [
@@ -3019,7 +3019,7 @@
       "nome": "Psicologia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "humanas",
       "vagas": 3,
       "aceitas": [
@@ -3174,7 +3174,7 @@
       "nome": "Quimica (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (vespertino e nortuno",
+      "turno": "Integral (vespertino e noturno)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -3205,7 +3205,7 @@
       "nome": "Química (Licenciatura)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (vespertino e nortuno",
+      "turno": "Integral (vespertino e noturno)",
       "area": "exatas",
       "vagas": 3,
       "aceitas": [
@@ -3276,7 +3276,7 @@
       "nome": "Sistemas e Mídias Digitais (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "computacao",
       "vagas": 3,
       "aceitas": [
@@ -3342,7 +3342,7 @@
       "nome": "Zootecnia (Bacharelado)",
       "campus": "Fortaleza",
       "cidade": "Fortaleza",
-      "turno": "Integral (matutino e vespertino",
+      "turno": "Integral (matutino e vespertino)",
       "area": "agrarias",
       "vagas": 3,
       "aceitas": [

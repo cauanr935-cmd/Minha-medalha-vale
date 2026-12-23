@@ -1,11 +1,13 @@
 import { startTransition, useEffect, useMemo, useState } from 'react';
 import { normalizar } from '../lib/busca';
-import { estadoDaInscricao, situacaoDaInscricao, type EstadoInscricao } from '../lib/inscricao';
+import { escolherDestaques, MAXIMO_DE_DESTAQUES } from '../lib/destaques';
+import { escreverFiltro, lerFiltro, SEM_FILTRO, temFiltro, type Filtro } from '../lib/filtros';
+import { estadoDaInscricao, prazoRestante, quandoAbre, situacaoDaInscricao, type EstadoInscricao } from '../lib/inscricao';
 import { carregarQuadro, codificar, decodificar, type Quadro } from '../lib/medalhas';
 import type { ArquivoUniversidade, Indice } from '../lib/modelo';
 import { avaliar, contar, elegivel, fraseDepois, fraseResumo, naoContaram, precisaCarregar, type Avaliada } from '../lib/resumo';
 import { AREAS_CURSO } from '../motor/esquema';
-import { avisoEditalAntigo, frase, RODAPE_ESTIMATIVA } from '../motor/textos';
+import { avisoEditaisAntigos, avisoEditalAntigo, frase, NOME_FAIXA, RODAPE_ESTIMATIVA } from '../motor/textos';
 import type { Faixa, ResultadoCurso } from '../motor/tipos';
 import CartaoCurso, { COR_FAIXA, Correcao } from './CartaoCurso';
 import { Desenho, rotulo } from './Medalha';
@@ -16,16 +18,17 @@ const NOME_AREA: Record<(typeof AREAS_CURSO)[number], string> = {
   interdisciplinar: 'Interdisciplinar',
 };
 
-/** Seções do resultado, da maior chance para a menor; sem dado de corte fica por último. */
-const SECOES: { faixa: Exclude<Faixa, 'nao-elegivel'>; titulo: string; explicacao: string }[] = [
-  { faixa: 'alta', titulo: 'Chance alta', explicacao: 'Seus pontos passam dos cortes que temos destes cursos.' },
-  { faixa: 'media', titulo: 'Chance média', explicacao: 'Seus pontos estão dentro da variação dos cortes que temos destes cursos.' },
-  { faixa: 'baixa', titulo: 'Chance baixa', explicacao: 'Seus pontos estão abaixo dos cortes que temos destes cursos.' },
+/** Faixas do resultado, da maior chance para a menor; sem dado de corte fica por último. */
+const FAIXAS: { faixa: Exclude<Faixa, 'nao-elegivel'>; titulo: string; explicacao: string }[] = [
+  { faixa: 'alta', titulo: 'Chance alta', explicacao: 'Seus pontos passam dos cortes que temos.' },
+  { faixa: 'media', titulo: 'Chance média', explicacao: 'Seus pontos estão dentro da variação dos cortes que temos.' },
+  { faixa: 'baixa', titulo: 'Chance baixa', explicacao: 'Seus pontos estão abaixo dos cortes que temos.' },
   {
-    faixa: 'pode-concorrer', titulo: 'Pode concorrer',
-    explicacao: 'Estar aqui não quer dizer que você não tem chance. É que não temos dado público de nota de corte em pontos para estes cursos, então não dá para comparar.',
+    faixa: 'pode-concorrer', titulo: NOME_FAIXA['pode-concorrer'],
+    explicacao: 'Você pode concorrer: só não há nota de corte publicada para saber a sua chance.',
   },
 ];
+const ordemDaFaixa = (f: Faixa) => FAIXAS.findIndex((x) => x.faixa === f);
 
 /** O que dá para fazer primeiro: inscrições abertas, depois as futuras. Encerradas ficam recolhidas. */
 const GRUPOS: { estado: EstadoInscricao; titulo: string }[] = [
@@ -61,12 +64,17 @@ async function iniciar(): Promise<Estado> {
 
 export default function ResultadoApp({ ciclo }: { ciclo: number }) {
   const [estado, setEstado] = useState<Estado>({ fase: 'carregando' });
-  const [filtro, setFiltro] = useState({ universidade: '', area: '', cidade: '', abertas: false, busca: '' });
+  const [filtro, setFiltro] = useState<Filtro>(() => (typeof location === 'undefined' ? SEM_FILTRO : lerFiltro(location.search)));
   const [aviso, setAviso] = useState('');
 
   useEffect(() => {
     iniciar().then(setEstado, () => setEstado({ fase: 'erro' }));
   }, []);
+
+  useEffect(() => {
+    // Mantém o history.state: é nele que ficam as medalhas de um link compartilhado.
+    history.replaceState(history.state, '', location.pathname + escreverFiltro(filtro));
+  }, [filtro]);
 
   // Os cartões (centenas) entram logo depois do título e do cantinho já pintados.
   const [comCursos, setComCursos] = useState(false);
@@ -108,46 +116,59 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
   const antigos = avaliadas.filter((a) => a.resultado.editalAntigo);
   const oDe = (id: string | null) => (id ? porId.get(id) : undefined);
 
-  function visiveis(a: Avaliada) {
+  function visiveis(a: Avaliada): Item[] {
     const cursos = new Map(a.processo.cursos.map((c) => [c.id, c]));
     const q = normalizar(filtro.busca);
     return a.resultado.cursos
       .map((r) => ({ r, curso: cursos.get(r.cursoId)! }))
-      .filter(({ curso }) =>
+      .filter(({ r, curso }) =>
         (!filtro.area || curso.area === filtro.area)
         && (!filtro.cidade || curso.cidade === filtro.cidade)
+        && (!filtro.faixa || r.faixa === filtro.faixa)
         && (!q || normalizar(curso.nome).includes(q)))
-      .sort((x, y) => x.curso.nome.localeCompare(y.curso.nome, 'pt-BR'));
+      .sort((x, y) => ordemDaFaixa(x.r.faixa) - ordemDaFaixa(y.r.faixa) || x.curso.nome.localeCompare(y.curso.nome, 'pt-BR'));
   }
 
+  const filtrando = temFiltro(filtro);
   const lista = avaliadas
     .filter((a) => !filtro.universidade || a.universidade.id === filtro.universidade)
     .filter((a) => !filtro.abertas || estadoDe(a) === 'aberta')
     .map((a) => ({ a, cursos: visiveis(a) }))
     .filter((x) => x.cursos.length > 0);
   const quando = (a: Avaliada) =>
-    Date.parse((estadoDe(a) === 'futura' ? a.processo.inscricao.abre : a.processo.inscricao.fecha) ?? '');
-  const grupos = GRUPOS.map((g) => {
-    const doGrupo = lista.filter(({ a }) => estadoDe(a) === g.estado).sort((x, y) => quando(x.a) - quando(y.a));
-    const secoes = SECOES.map((s) => ({
-      ...s,
-      universidades: doGrupo
-        .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => c.r.faixa === s.faixa) }))
-        .filter((u) => u.cursos.length > 0),
-    })).filter((s) => s.universidades.length > 0);
-    return { ...g, secoes };
-  }).filter((g) => g.secoes.length > 0);
+    Date.parse((estadoDe(a) === 'futura' ? a.processo.inscricao.abre : a.processo.inscricao.fecha) ?? '') || 0;
+  const grupos = GRUPOS.map((g) => ({
+    ...g,
+    universidades: lista
+      .filter(({ a }) => estadoDe(a) === g.estado)
+      .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => elegivel(c.r)) }))
+      .filter((u) => u.cursos.length > 0)
+      .sort((x, y) => quando(x.a) - quando(y.a)),
+  })).filter((g) => g.universidades.length > 0);
   const total = (us: { cursos: Item[] }[]) => us.reduce((n, u) => n + u.cursos.length, 0);
-  // Os cartões de faixa contam o que ainda dá para disputar.
-  const faixas = SECOES.map((s) => {
-    const vivos = grupos.filter((g) => g.estado !== 'encerrada');
-    const onde = vivos.find((g) => g.secoes.some((x) => x.faixa === s.faixa));
-    const n = vivos.reduce((t, g) => t + total(g.secoes.find((x) => x.faixa === s.faixa)?.universidades ?? []), 0);
-    return { ...s, n, ancora: onde && `f-${onde.estado}-${s.faixa}` };
-  }).filter((s) => s.n > 0);
   const recusados = lista
     .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => !elegivel(c.r)) }))
     .filter((g) => g.cursos.length > 0);
+
+  // Os cartões de faixa contam o que ainda dá para disputar (e filtram a lista).
+  const vivos = avaliadas.filter((a) => estadoDe(a) !== 'encerrada').flatMap((a) => a.resultado.cursos);
+  const faixas = FAIXAS.map((f) => ({ ...f, n: vivos.filter((r) => r.faixa === f.faixa).length })).filter((f) => f.n > 0);
+
+  // Destaques: o melhor grupo que houver (abertas; senão as que vão abrir; senão as sem data).
+  const base = grupos.find((g) => g.estado !== 'encerrada');
+  const destaques = base ? escolherDestaques(base.universidades.flatMap(({ a, cursos }) => cursos.map((item) => ({
+    ...item, a, universidade: a.universidade.id, nome: item.curso.nome, faixa: item.r.faixa, prazo: quando(a),
+  })))) : [];
+  const ondeE = (a: Avaliada) => {
+    const sigla = a.universidade.sigla;
+    const estado = estadoDe(a);
+    if (estado === 'aberta') return `${sigla} · ${prazoRestante(a.processo, agora)}`;
+    if (estado === 'futura') return `${sigla} · ${quandoAbre(a.processo, agora)}`;
+    return `${sigla} · ${situacaoDaInscricao(a.processo, ciclo, agora).texto}`;
+  };
+  const criterio = {
+    aberta: 'com inscrição aberta', futura: 'com inscrição que ainda vai abrir', 'sem-data': 'ainda sem data de inscrição', encerrada: '',
+  };
 
   async function compartilharImagem() {
     try {
@@ -169,7 +190,7 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
   }
 
   async function copiarLink() {
-    const link = `${location.origin}/resultado${codificar(quadro.medalhas)}`;
+    const link = `${location.origin}/resultado${escreverFiltro(filtro)}${codificar(quadro.medalhas)}`;
     try {
       await navigator.clipboard.writeText(link);
       setAviso('Link copiado. Quem abrir vê estas medalhas e o resultado.');
@@ -210,22 +231,25 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
           <button type="button" className="botao botao-contorno" onClick={copiarLink}>Copiar link</button>
         </div>
         <p role="status" className="mt-2 text-sm break-all">{aviso}</p>
-        {antigos.map((a) => (
-          <p key={a.universidade.id} className="mt-2 rounded-xl bg-[#ffd84d] p-3 text-sm font-bold text-noite">
-            {a.universidade.sigla}: {avisoEditalAntigo(a.processo.ingresso, ciclo)}
+        {antigos.length > 0 && (
+          <p className="mt-2 rounded-xl bg-[#ffd84d] p-3 text-sm font-bold text-noite">
+            {avisoEditaisAntigos(antigos.map((a) => ({ sigla: a.universidade.sigla, ingresso: a.processo.ingresso })), ciclo)}
           </p>
-        ))}
+        )}
       </section>
 
       {faixas.length > 0 && (
-        <nav aria-label="Ir para a faixa" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          {faixas.map((s) => (
-            <a key={s.faixa} href={`#${s.ancora}`} className="cartao no-underline" style={{ borderTop: `4px solid ${COR_FAIXA[s.faixa]}` }}>
-              <span className="block font-titulo text-3xl" style={{ color: COR_FAIXA[s.faixa] }}>{s.n}</span>
-              <span className="text-sm font-bold">{s.titulo}</span>
-            </a>
+        <div role="group" aria-label="Filtrar por faixa" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {faixas.map((f) => (
+            <button key={f.faixa} type="button" aria-pressed={filtro.faixa === f.faixa}
+              className="cartao cursor-pointer text-left aria-pressed:outline-3 aria-pressed:outline-destaque"
+              style={{ borderTop: `4px solid ${COR_FAIXA[f.faixa]}` }}
+              onClick={() => setFiltro({ ...filtro, faixa: filtro.faixa === f.faixa ? '' : f.faixa })}>
+              <span className="block font-titulo text-3xl" style={{ color: COR_FAIXA[f.faixa] }}>{f.n}</span>
+              <span className="text-sm font-bold">{f.titulo}</span>
+            </button>
           ))}
-        </nav>
+        </div>
       )}
 
       {avaliadas.length > 0 && (
@@ -258,28 +282,50 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
         </form>
       )}
 
-      {avaliadas.length > 0 && lista.length === 0 && <p>Nenhum curso com esses filtros.</p>}
+      {filtrando && (
+        <p className="flex flex-wrap items-center gap-3">
+          <span role="status">{total(grupos.flatMap((g) => g.universidades))} cursos com esses filtros.</span>
+          <button type="button" className="botao botao-contorno" onClick={() => setFiltro(SEM_FILTRO)}>Limpar filtros</button>
+        </p>
+      )}
+
+      {comCursos && !filtrando && destaques.length > 0 && (
+        <section aria-labelledby="destaques" className="space-y-3">
+          <div>
+            <h2 id="destaques" className="text-2xl">Por onde começar</h2>
+            <p>
+              Até {MAXIMO_DE_DESTAQUES} cursos {criterio[base!.estado]}, da maior chance para a menor e do prazo mais próximo,
+              no máximo 2 por universidade quando há variedade. Empates saem em ordem alfabética.
+            </p>
+          </div>
+          <ul className="space-y-2">
+            {destaques.map(({ a, curso, r }) => (
+              <li key={`${a.universidade.id}-${curso.id}`}>
+                <CartaoCurso avaliada={a} curso={curso} r={r} indice={indice} ciclo={ciclo} porId={porId}
+                  escolaPublica={quadro.escolaPublica} onde={ondeE(a)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {comCursos && grupos.length > 0 && !filtrando && (
+        <ul className="text-sm text-suave">
+          {faixas.map((f) => <li key={f.faixa}><strong>{f.titulo}:</strong> {f.explicacao}</li>)}
+        </ul>
+      )}
 
       {comCursos && grupos.map((g) => {
-        const faixasDoGrupo = g.secoes.map((s) => (
-          <section key={s.faixa} aria-labelledby={`f-${g.estado}-${s.faixa}`} className="space-y-4">
-            <div className="border-b-4 pb-2" style={{ borderColor: COR_FAIXA[s.faixa] }}>
-              <h3 id={`f-${g.estado}-${s.faixa}`} className="text-xl">{s.titulo}</h3>
-              <p>{s.explicacao}</p>
-            </div>
-            {s.universidades.map(({ a, cursos }) => (
-              <Bloco key={a.universidade.id} faixa={s.faixa} a={a} cursos={cursos} indice={indice} ciclo={ciclo} porId={porId} quadro={quadro} />
-            ))}
-          </section>
+        const blocos = g.universidades.map(({ a, cursos }) => (
+          <Bloco key={`${a.universidade.id}-${filtrando}`} aberto={filtrando} resumo={ondeE(a)} a={a} cursos={cursos}
+            indice={indice} ciclo={ciclo} porId={porId} quadro={quadro} />
         ));
         return g.estado === 'encerrada' ? (
-          <Encerradas key={g.estado} titulo={g.titulo} n={g.secoes.reduce((t, s) => t + total(s.universidades), 0)}>
-            {faixasDoGrupo}
-          </Encerradas>
+          <Encerradas key={g.estado} titulo={g.titulo} n={total(g.universidades)}>{blocos}</Encerradas>
         ) : (
-          <section key={g.estado} aria-labelledby={`g-${g.estado}`} className="space-y-4">
+          <section key={g.estado} aria-labelledby={`g-${g.estado}`} className="space-y-3">
             <h2 id={`g-${g.estado}`} className="text-2xl">{g.titulo}</h2>
-            {faixasDoGrupo}
+            {blocos}
           </section>
         );
       })}
@@ -323,44 +369,52 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
   );
 }
 
-function Bloco({ faixa, a, cursos, indice, ciclo, porId, quadro }: {
-  faixa: Faixa; a: Avaliada; cursos: Item[];
+function Bloco({ aberto: inicial, resumo, a, cursos, indice, ciclo, porId, quadro }: {
+  aberto: boolean; resumo: string; a: Avaliada; cursos: Item[];
   indice: Indice; ciclo: number; porId: Map<string, Indice['olimpiadas'][number]>; quadro: Quadro;
 }) {
   const { processo, universidade } = a;
   const situacao = situacaoDaInscricao(processo, ciclo);
-  const id = `u-${faixa}-${universidade.id}`;
-  // Listas longas começam curtas: a página abre rápido e a busca continua cobrindo tudo.
+  // Listas longas começam curtas; a busca continua cobrindo tudo.
+  const [aberto, setAberto] = useState(inicial);
   const [todos, setTodos] = useState(false);
   const visiveis = todos ? cursos : cursos.slice(0, 8);
   return (
-    <section aria-labelledby={id}>
-      <h4 id={id} className="font-titulo text-lg font-bold">{universidade.sigla}</h4>
-      <p className="font-bold">{situacao.texto}</p>
-      {situacao.anterior && <p className="text-sm">{situacao.anterior}</p>}
-      <p className="text-sm">
-        {processo.maxCursos === 1 ? 'Você pode escolher 1 curso.' : `Você pode escolher até ${processo.maxCursos} cursos.`}
-      </p>
-      <p className="flex flex-wrap items-center gap-x-4 text-sm">
-        <span className="rounded-full border-2 border-[#6d76a8] px-3 font-bold">Edital de {processo.ingresso}</span>
-        <a className="py-2" href={processo.fontes[0]!.url} target="_blank" rel="noopener">Ler o edital</a>
-        <a className="py-2" href={processo.inscricao.url} target="_blank" rel="noopener">Página oficial de inscrição</a>
-      </p>
-      {a.resultado.editalAntigo && <p className="text-sm font-bold">{avisoEditalAntigo(processo.ingresso, ciclo)}</p>}
-      <Correcao indice={indice} titulo={`${universidade.sigla}: correção`} campos={{ universidade: universidade.sigla }} />
-      <ul className="mt-2 space-y-2">
-        {visiveis.map(({ r, curso }) => (
-          <li key={curso.id} className="cartao-curso">
-            <CartaoCurso avaliada={a} curso={curso} r={r} indice={indice} ciclo={ciclo} porId={porId} escolaPublica={quadro.escolaPublica} />
-          </li>
-        ))}
-      </ul>
-      {visiveis.length < cursos.length && (
-        <button type="button" className="botao botao-contorno mt-2" onClick={() => setTodos(true)}>
-          Ver os outros {cursos.length - visiveis.length} cursos da {universidade.sigla}
-        </button>
+    <details className="cartao" aria-label={universidade.sigla} open={aberto}
+      onToggle={(e) => { if (e.target === e.currentTarget) setAberto(e.currentTarget.open); }}>
+      <summary className="cursor-pointer">
+        <span className="font-titulo text-lg font-bold">{universidade.sigla}</span>
+        <span className="font-bold"> · {cursos.length} {cursos.length === 1 ? 'curso' : 'cursos'}</span>
+        <span className="block text-sm text-suave">{resumo.replace(`${universidade.sigla} · `, '')}</span>
+      </summary>
+      {aberto && (
+        <div className="mt-3">
+          {situacao.anterior && <p className="text-sm">{situacao.anterior}</p>}
+          <p className="text-sm">
+            {processo.maxCursos === 1 ? 'Você pode escolher 1 curso.' : `Você pode escolher até ${processo.maxCursos} cursos.`}
+          </p>
+          <p className="flex flex-wrap items-center gap-x-4 text-sm">
+            <span className="rounded-full border-2 border-[#6d76a8] px-3 font-bold">Edital de {processo.ingresso}</span>
+            <a className="py-2" href={processo.fontes[0]!.url} target="_blank" rel="noopener">Ler o edital</a>
+            <a className="py-2" href={processo.inscricao.url} target="_blank" rel="noopener">Página oficial de inscrição</a>
+          </p>
+          {a.resultado.editalAntigo && <p className="text-sm font-bold">{avisoEditalAntigo(processo.ingresso, ciclo)}</p>}
+          <Correcao indice={indice} titulo={`${universidade.sigla}: correção`} campos={{ universidade: universidade.sigla }} />
+          <ul className="mt-2 space-y-2">
+            {visiveis.map(({ r, curso }) => (
+              <li key={curso.id} className="cartao-curso">
+                <CartaoCurso avaliada={a} curso={curso} r={r} indice={indice} ciclo={ciclo} porId={porId} escolaPublica={quadro.escolaPublica} />
+              </li>
+            ))}
+          </ul>
+          {visiveis.length < cursos.length && (
+            <button type="button" className="botao botao-contorno mt-2" onClick={() => setTodos(true)}>
+              Ver os outros {cursos.length - visiveis.length} cursos da {universidade.sigla}
+            </button>
+          )}
+        </div>
       )}
-    </section>
+    </details>
   );
 }
 

@@ -37,14 +37,13 @@ test('adiciona 3 medalhas, vê o resultado, recarrega e mantém', async ({ page 
   await expect(page.getByTestId('resumo')).toHaveText('Você pode se inscrever agora em 2 cursos de 1 universidade.');
   await expect(page.getByText('Chance alta: você soma 340 pontos')).toBeVisible();
   await expect(page.getByTestId('rodape-estimativa')).toBeVisible();
-  // Maior chance no topo; sem nota de corte por último, com a explicação.
+  // Destaques primeiro, depois os grupos por situação da inscrição.
   const grupos = await page.getByRole('heading', { level: 2 }).allInnerTexts();
-  expect(grupos.filter((t) => /^(Inscrições|Abrem|Ainda sem)/.test(t))).toEqual(['Inscrições abertas agora', 'Ainda sem data publicada']);
-  const titulos = await page.getByRole('region', { name: 'Inscrições abertas agora' }).getByRole('heading', { level: 3 }).allInnerTexts();
-  const secoes = titulos.filter((t) => /^(Chance|Pode concorrer)/.test(t));
-  expect(secoes[0]).toBe('Chance alta');
-  expect(secoes.at(-1)).toBe('Pode concorrer');
-  await expect(page.getByText('não quer dizer que você não tem chance').first()).toBeVisible();
+  expect(grupos.filter((t) => /^(Por onde|Inscrições|Abrem|Ainda sem)/.test(t)))
+    .toEqual(['Por onde começar', 'Inscrições abertas agora', 'Ainda sem data publicada']);
+  await expect(page.getByText('só não há nota de corte publicada')).toBeVisible();
+  await expect(page.getByRole('group', { name: 'UAX' })).toBeVisible();
+  await expect(page.getByRole('group', { name: 'UAX' }).getByRole('article')).toHaveCount(0); // recolhida
   await semRolagemLateral(page);
   await page.getByText('Ver a conta').first().click();
   await expect(page.getByText('Medalhas na conta')).toBeVisible();
@@ -110,7 +109,8 @@ test('medalha não reconhecida e não aceita aparecem no quadro e em "não conta
 test('aviso de edital antigo, sem data projetada', async ({ page }) => {
   await page.goto('/resultado#m=obmep.2025.o.1');
   await expect(page.getByText('Estimativa baseada no edital de 2026.').first()).toBeVisible();
-  const antiga = page.getByRole('region', { name: 'UAX' });
+  const antiga = page.getByRole('group', { name: 'UAX' });
+  await antiga.locator('summary').first().click();
   await expect(antiga).toContainText('Data de inscrição ainda não publicada');
   await expect(antiga).toContainText('No ano passado foi de 06/01/2026 a 12/01/2026.');
   await antiga.getByText('Ver a conta').click();

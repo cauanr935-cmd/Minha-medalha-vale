@@ -1,0 +1,28 @@
+---
+/** Busca simples numa lista já pronta na página: esconde os itens que não têm o texto. */
+interface Props { alvo: string; rotulo: string }
+const { alvo, rotulo } = Astro.props;
+---
+<label class="block text-sm font-bold">{rotulo}
+  <input type="search" class="campo font-normal" data-filtra={alvo} />
+</label>
+<p class="text-sm" role="status" data-vazio={alvo}></p>
+<script>
+  const limpar = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+  for (const campo of document.querySelectorAll<HTMLInputElement>('input[data-filtra]')) {
+    const lista = document.getElementById(campo.dataset.filtra!)!;
+    const aviso = document.querySelector(`[data-vazio="${campo.dataset.filtra}"]`)!;
+    campo.addEventListener('input', () => {
+      const q = limpar(campo.value.trim());
+      let achou = 0;
+      for (const item of lista.querySelectorAll<HTMLElement>('[data-item]')) {
+        item.hidden = !limpar(item.textContent ?? '').includes(q);
+        if (!item.hidden) achou++;
+      }
+      for (const grupo of lista.querySelectorAll<HTMLElement>('[data-grupo]')) {
+        grupo.hidden = !grupo.querySelector('[data-item]:not([hidden])');
+      }
+      aviso.textContent = achou ? '' : 'Nada encontrado.';
+    });
+  }
+</script>

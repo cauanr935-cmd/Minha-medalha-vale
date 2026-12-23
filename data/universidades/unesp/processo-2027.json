@@ -1871,7 +1871,7 @@
       "nome": "Física - Bacharelado em Física de Materiais ou Física Computacional e Licenciatura em Física",
       "campus": "Bauru - FC",
       "cidade": "Bauru",
-      "turno": "Vespertino/ noturno",
+      "turno": "Vespertino e noturno",
       "area": "computacao",
       "vagas": 5,
       "aceitas": [
@@ -2095,7 +2095,7 @@
       "nome": "Engenharia de Produção - Bacharelado",
       "campus": "Bauru - FE",
       "cidade": "Bauru",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "engenharias",
       "vagas": 2,
       "aceitas": [
@@ -3418,7 +3418,7 @@
       "nome": "Nutrição - Bacharelado",
       "campus": "Botucatu - IB",
       "cidade": "Botucatu",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "saude",
       "vagas": 3,
       "aceitas": [
@@ -5379,7 +5379,7 @@
       "nome": "Ciências Biológicas - Bacharelado / Licenciatura",
       "campus": "Ilha Solteira - FE",
       "cidade": "Ilha Solteira",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "biologicas",
       "vagas": 2,
       "aceitas": [
@@ -6485,7 +6485,7 @@
       "nome": "Engenharia de Produção - Bacharelado",
       "campus": "Itapeva - ICE",
       "cidade": "Itapeva",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "engenharias",
       "vagas": 10,
       "aceitas": [
@@ -8429,7 +8429,7 @@
       "nome": "Ciência da Computação - Bacharelado",
       "campus": "Presidente Prudente - FCT",
       "cidade": "Presidente Prudente",
-      "turno": "Vespertino/noturno",
+      "turno": "Vespertino e noturno",
       "area": "computacao",
       "vagas": 5,
       "aceitas": [
@@ -8883,7 +8883,7 @@
       "nome": "Educação Física - Bacharelado / Licenciatura",
       "campus": "Presidente Prudente - FCT",
       "cidade": "Presidente Prudente",
-      "turno": "Vespertino/ noturno",
+      "turno": "Vespertino e noturno",
       "area": "saude",
       "vagas": 2,
       "aceitas": [

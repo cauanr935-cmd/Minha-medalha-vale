@@ -5,7 +5,7 @@ import type { Faixa, Motivo, Requisito, ResultadoCurso } from './tipos';
 export const NOME_FAIXA: Record<Faixa, string> = {
   alta: 'Alta',
   media: 'Média',
-  'pode-concorrer': 'Pode concorrer',
+  'pode-concorrer': 'Sem nota de corte para comparar',
   baixa: 'Baixa',
   'nao-elegivel': 'Não elegível',
 };
@@ -36,6 +36,16 @@ export const TITULO_OUTRAS_ETAPAS = 'A medalha é só uma parte da seleção';
 
 export const avisoEditalAntigo = (ingresso: number, ciclo: number) =>
   `Estimativa baseada no edital de ${ingresso}. O de ${ciclo} ainda não está aqui e pode mudar.`;
+
+const lista = (itens: string[]) => new Intl.ListFormat('pt-BR').format(itens);
+
+/** Um aviso só para todas as universidades que ainda estão no edital anterior. */
+export function avisoEditaisAntigos(antigos: { sigla: string; ingresso: number }[], ciclo: number): string {
+  const anos = [...new Set(antigos.map((a) => a.ingresso))];
+  const quem = lista(antigos.map((a) => (anos.length > 1 ? `${a.sigla} (${a.ingresso})` : a.sigla)));
+  const base = anos.length > 1 ? 'no edital anterior' : `no edital de ${anos[0]}`;
+  return `${quem}: estimativa baseada ${base}. O de ${ciclo} ainda não está aqui e pode mudar.`;
+}
 
 export const RODAPE_ESTIMATIVA =
   'Isto é uma estimativa, não uma garantia. Confira sempre o edital antes de se inscrever.';

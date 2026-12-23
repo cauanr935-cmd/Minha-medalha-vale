@@ -1,0 +1,26 @@
+---
+import { carregarSite } from '../../dados/carregar';
+import Base from '../../layouts/Base.astro';
+import { periodo } from '../../lib/inscricao';
+import { CICLO_ATUAL } from '../../motor/config';
+
+const { universidades, emBreve } = carregarSite();
+---
+<Base titulo="Universidades com vagas olímpicas · Minha Medalha Vale"
+  descricao="Todas as universidades que já conferimos, com o ano do edital e o período de inscrição.">
+  <h1 class="text-3xl">Universidades</h1>
+  <p>{universidades.length} universidades conferidas. Abra uma para ver cursos, pontos e fontes.</p>
+  <ul class="mt-4 space-y-2">
+    {universidades.map(({ universidade: u, processo: p }) => (
+      <li class="cartao">
+        <h2 class="text-lg"><a class="inline-block py-1" href={`/universidades/${u.id}`}>{u.sigla}</a></h2>
+        <p class="text-sm">{u.nome}</p>
+        <p class="text-sm">
+          Edital de {p.ingresso} · {p.cursos.length} {p.cursos.length === 1 ? 'curso' : 'cursos'} ·{' '}
+          {p.ingresso < CICLO_ATUAL ? `inscrição de ${CICLO_ATUAL} ainda sem data` : `inscrições: ${periodo(p)}`}
+        </p>
+      </li>
+    ))}
+  </ul>
+  {emBreve.length > 0 && <p class="mt-4 text-sm">A seguir: {emBreve.map((u) => u.sigla).join(', ')}.</p>}
+</Base>

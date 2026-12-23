@@ -1,0 +1,40 @@
+---
+import FiltroDeLista from '../../components/FiltroDeLista.astro';
+import { carregarSite } from '../../dados/carregar';
+import Base from '../../layouts/Base.astro';
+import { AREAS_OLIMPIADA } from '../../motor/esquema';
+
+const { olimpiadas, universidades } = carregarSite();
+const NOMES: Record<(typeof AREAS_OLIMPIADA)[number], string> = {
+  matematica: 'Matemática', fisica: 'Física', quimica: 'Química', biologia: 'Biologia', informatica: 'Informática e robótica',
+  astronomia: 'Astronomia', humanas: 'Ciências humanas', linguagens: 'Linguagens', ciencias: 'Ciências', outra: 'Outras',
+};
+const onde = (id: string) =>
+  universidades.filter((d) => d.processo.cursos.some((c) => c.aceitas.some((a) => a.olimpiadaId === id))).length;
+const grupos = AREAS_OLIMPIADA.map((area) => ({
+  area: NOMES[area],
+  itens: olimpiadas.filter((o) => o.area === area).map((o) => ({ ...o, n: onde(o.id) }))
+    .sort((a, b) => b.n - a.n || a.sigla.localeCompare(b.sigla, 'pt-BR')),
+})).filter((g) => g.itens.length);
+---
+<Base titulo="Olimpíadas científicas nas vagas olímpicas · Minha Medalha Vale"
+  descricao="Lista de olimpíadas científicas e em quantas universidades cada uma é aceita.">
+  <h1 class="text-3xl">Olimpíadas</h1>
+  <p class="mb-3">Em quantas das {universidades.length} universidades conferidas cada olimpíada é aceita.</p>
+  <FiltroDeLista alvo="todas" rotulo="Buscar por sigla ou nome" />
+  <div id="todas">
+    {grupos.map((g) => (
+      <section data-grupo class="mt-6">
+        <h2 class="text-xl">{g.area}</h2>
+        <ul class="mt-2 space-y-1">
+          {g.itens.map((o) => (
+            <li data-item>
+              <a class="inline-block py-1 font-bold" href={`/olimpiadas/${o.id}`}>{o.sigla}</a>
+              <span class="text-sm"> {o.nome} · {o.n === 0 ? 'nenhuma por enquanto' : `${o.n} ${o.n === 1 ? 'universidade' : 'universidades'}`}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

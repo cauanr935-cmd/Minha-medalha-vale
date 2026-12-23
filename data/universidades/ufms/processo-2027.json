@@ -1573,7 +1573,7 @@
       "nome": "Engenharia de Software",
       "campus": null,
       "cidade": "Campo Grande",
-      "turno": "Integral (V, N)",
+      "turno": "Integral (vespertino e noturno)",
       "area": "computacao",
       "vagas": 1,
       "aceitas": [
@@ -1987,7 +1987,7 @@
       "nome": "Engenharia Ambiental",
       "campus": null,
       "cidade": "Campo Grande",
-      "turno": "Integral (V, N)",
+      "turno": "Integral (vespertino e noturno)",
       "area": "engenharias",
       "vagas": 1,
       "aceitas": [
@@ -2174,7 +2174,7 @@
       "nome": "Engenharia Civil",
       "campus": null,
       "cidade": "Campo Grande",
-      "turno": "Integral (V, N)",
+      "turno": "Integral (vespertino e noturno)",
       "area": "engenharias",
       "vagas": 1,
       "aceitas": [
@@ -2270,7 +2270,7 @@
       "nome": "Engenharia de Produção",
       "campus": null,
       "cidade": "Campo Grande",
-      "turno": "Integral (V, N)",
+      "turno": "Integral (vespertino e noturno)",
       "area": "engenharias",
       "vagas": 1,
       "aceitas": [
@@ -8684,7 +8684,7 @@
       "nome": "Psicologia",
       "campus": null,
       "cidade": "Paranaíba",
-      "turno": "Integral (V, N)",
+      "turno": "Integral (vespertino e noturno)",
       "area": "saude",
       "vagas": 1,
       "aceitas": [
