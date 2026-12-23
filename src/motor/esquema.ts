@@ -1,0 +1,102 @@
+/** Esquema dos dados (spec, seção 5.2). Dado inválido quebra o build. */
+import { z } from 'zod';
+
+export const PREMIOS = ['ouro', 'prata', 'bronze', 'mencao', 'participacao'] as const;
+export const Premio = z.enum(PREMIOS);
+export type Premio = z.infer<typeof Premio>;
+
+export const AREAS_OLIMPIADA = [
+  'matematica', 'fisica', 'quimica', 'biologia', 'informatica',
+  'astronomia', 'humanas', 'linguagens', 'ciencias', 'outra',
+] as const;
+
+export const AREAS_CURSO = [
+  'exatas', 'computacao', 'engenharias', 'biologicas', 'saude',
+  'agrarias', 'humanas', 'sociais', 'linguagens-artes', 'interdisciplinar',
+] as const;
+
+const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id deve ser minúsculo com hífens');
+const dia = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+const instante = z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?-03:00$/, 'use ISO com fuso -03:00');
+
+export const Fonte = z.strictObject({
+  url: z.url(),
+  pagina: z.string().optional(),
+  oficial: z.boolean(),
+  // Só existem depois que uma pessoa conferiu; obrigatórios para publicar.
+  conferidoEm: dia.optional(),
+  conferidoPor: z.string().min(1).optional(),
+});
+export type Fonte = z.infer<typeof Fonte>;
+
+export const Olimpiada = z.strictObject({
+  id,
+  sigla: z.string().min(1),
+  nome: z.string().min(1),
+  apelidos: z.array(z.string()),
+  area: z.enum(AREAS_OLIMPIADA),
+  abrangencia: z.enum(['regional', 'nacional', 'iberoamericana', 'internacional']),
+});
+export type Olimpiada = z.infer<typeof Olimpiada>;
+
+export const Universidade = z.strictObject({
+  id,
+  sigla: z.string().min(1),
+  nome: z.string().min(1),
+  site: z.url(),
+});
+export type Universidade = z.infer<typeof Universidade>;
+
+export const Curso = z.strictObject({
+  id,
+  nome: z.string().min(1),
+  campus: z.string().nullable(),
+  cidade: z.string().nullable(),
+  turno: z.string().nullable(),
+  area: z.enum(AREAS_CURSO),
+  vagas: z.number().int().positive().nullable(),
+  pontuacaoMinima: z.number().positive().optional(),
+  aceitas: z.array(z.strictObject({
+    olimpiadaId: id,
+    tabela: z.string(),
+    prioridade: z.number().int().positive().optional(),
+  })).min(1),
+});
+export type Curso = z.infer<typeof Curso>;
+
+export const Processo = z.strictObject({
+  universidadeId: id,
+  ingresso: z.number().int().min(2020),
+  estrategia: z.enum(['melhor', 'soma', 'uma_por_opcao']),
+  /** null: o edital não limita o ano da premiação. */
+  anosAceitos: z.strictObject({ de: z.number().int(), ate: z.number().int() }).nullable(),
+  exigeEnsinoMedio: z.boolean(),
+  exigeMedalha: z.boolean(),
+  maxCursos: z.number().int().positive(),
+  maxPremiacoes: z.number().int().positive().optional(),
+  /** De cada competição e edição, só a premiação de maior pontuação conta. */
+  umaPorEdicao: z.boolean().optional(),
+  inscricao: z.strictObject({ abre: instante.optional(), fecha: instante.optional(), url: z.url() }),
+  tabelas: z.record(z.string(), z.partialRecord(Premio, z.number().nonnegative())),
+  desempate: z.array(z.string()).min(1),
+  /** O desempate deste edital leva em conta escola pública. */
+  desempateEscolaPublica: z.boolean().optional(),
+  /** Outros ingressos (conferidos por uma pessoa) com a mesma tabela de pontuação deste edital. */
+  mesmaTabelaQue: z.array(z.number().int()).optional(),
+  cursos: z.array(Curso).min(1),
+  fontes: z.array(Fonte).min(1),
+  status: z.enum(['rascunho', 'publicado']),
+});
+export type Processo = z.infer<typeof Processo>;
+
+export const Corte = z.strictObject({
+  cursoId: id,
+  ingresso: z.number().int(),
+  chamada: z.union([z.number().int().positive(), z.literal('final')]),
+  tipo: z.enum(['pontos', 'posicao']),
+  valor: z.number().nonnegative(),
+  /** Fato útil quando a fonte mostra; não muda a faixa. */
+  vagasSobrando: z.number().int().positive().optional(),
+  fonte: Fonte,
+});
+export type Corte = z.infer<typeof Corte>;

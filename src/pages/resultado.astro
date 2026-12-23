@@ -1,0 +1,10 @@
+---
+import ResultadoApp from '../components/ResultadoApp';
+import Base from '../layouts/Base.astro';
+import { CICLO_ATUAL } from '../motor/config';
+---
+<Base titulo="Seu resultado · Minha Medalha Vale"
+  descricao="Veja em quais universidades e cursos suas medalhas permitem concorrer, com a conta explicada.">
+  <noscript><p>Para calcular o resultado, o site precisa de JavaScript.</p></noscript>
+  <ResultadoApp client:load ciclo={CICLO_ATUAL} />
+</Base>

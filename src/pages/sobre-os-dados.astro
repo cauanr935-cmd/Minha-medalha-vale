@@ -1,0 +1,45 @@
+---
+import { carregarSite } from '../dados/carregar';
+import Base from '../layouts/Base.astro';
+
+const { universidades, emBreve } = carregarSite();
+const repo = process.env.REPO_URL;
+const contato = process.env.CONTATO_URL;
+const br = (d: string) => d.split('-').reverse().join('/');
+---
+<Base titulo="Sobre os dados · Minha Medalha Vale"
+  descricao="Como a estimativa é calculada, quais são os limites, quando os dados foram conferidos e como corrigir um erro."
+  imagem="/og/sobre-os-dados.png">
+  <div class="space-y-3">
+    <h1 class="text-3xl">Sobre os dados</h1>
+    <h2 class="text-xl">Como a estimativa funciona</h2>
+    <p>Para cada curso, separamos as medalhas que o edital aceita, damos os pontos da tabela daquele curso, combinamos como o edital manda e conferimos os requisitos. A faixa sai da comparação com os cortes em pontos dos últimos três ingressos que usaram a mesma tabela.</p>
+    <ul class="list-disc pl-5">
+      <li><strong>Alta:</strong> seus pontos estão acima do maior corte.</li>
+      <li><strong>Média:</strong> estão entre os cortes, ou empatam com um deles.</li>
+      <li><strong>Baixa:</strong> estão abaixo do menor corte.</li>
+      <li><strong>Pode concorrer:</strong> você cumpre os requisitos, mas não há corte em pontos para comparar.</li>
+      <li><strong>Não elegível:</strong> falta algum requisito, e dizemos qual.</li>
+    </ul>
+    <h2 class="text-xl">Limites</h2>
+    <p>É uma estimativa, não uma garantia. Cortes mudam a cada ano. Algumas universidades publicam só a posição do último convocado, e posição não vira ponto. Quando o edital do ano ainda não saiu, usamos o anterior e avisamos.</p>
+    <h2 class="text-xl">Última conferência</h2>
+    {universidades.length ? (
+      <ul class="list-disc pl-5">
+        {universidades.map(({ universidade: u, processo: p }) => {
+          const datas = p.fontes.map((f) => f.conferidoEm).filter((d): d is string => !!d).sort();
+          return <li><a href={`/universidades/${u.id}`}>{u.sigla}</a>, edital de {p.ingresso}: {datas.length ? `conferido em ${br(datas[0]!)}` : 'ainda não conferido'}.</li>;
+        })}
+      </ul>
+    ) : <p>Nenhuma universidade foi conferida ainda.</p>}
+    {emBreve.length > 0 && <p>A seguir: {emBreve.map((u) => u.sigla).join(', ')}.</p>}
+    <h2 class="text-xl">Como corrigir um erro</h2>
+    <p>Use o botão "Achou um erro?" na universidade ou no curso. Toda correção precisa do link para a fonte oficial e passa por revisão antes de entrar.</p>
+    {repo && <p><a href={repo}>Código e dados no GitHub</a></p>}
+    {contato && <p><a href={contato}>Avisar um erro sem GitHub</a></p>}
+    <h2 class="text-xl">Sua privacidade</h2>
+    <p>Não há cadastro. Suas medalhas ficam salvas neste aparelho e não são enviadas a nenhum servidor. A contagem de visitas, quando ligada, não usa cookies e não recebe medalhas.</p>
+    <h2 class="text-xl">Licença</h2>
+    <p>Código sob licença MIT. Dados sob CC BY 4.0.</p>
+  </div>
+</Base>

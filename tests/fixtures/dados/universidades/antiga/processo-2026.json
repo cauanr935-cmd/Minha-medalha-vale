@@ -1,0 +1,61 @@
+{
+  "universidadeId": "antiga",
+  "ingresso": 2026,
+  "estrategia": "melhor",
+  "anosAceitos": {
+    "de": 2022,
+    "ate": 2025
+  },
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "maxCursos": 2,
+  "inscricao": {
+    "abre": "2026-01-06T08:00-03:00",
+    "fecha": "2026-01-12T23:59-03:00",
+    "url": "https://exemplo.invalid/inscricao"
+  },
+  "tabelas": {
+    "nacional": {
+      "ouro": 200,
+      "prata": 170,
+      "bronze": 140,
+      "mencao": 60
+    }
+  },
+  "desempate": [
+    "escola pública",
+    "idade"
+  ],
+  "desempateEscolaPublica": true,
+  "cursos": [
+    {
+      "id": "matematica",
+      "nome": "Matemática Fictícia",
+      "campus": "Centro",
+      "cidade": "Cidade Fictícia",
+      "turno": "Integral",
+      "area": "exatas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacional"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://exemplo.invalid/edital-ficticio.pdf",
+      "pagina": "p. 1",
+      "oficial": true,
+      "conferidoEm": "2026-12-01",
+      "conferidoPor": "teste"
+    }
+  ],
+  "status": "publicado"
+}

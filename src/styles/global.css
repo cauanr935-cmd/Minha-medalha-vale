@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noite: #0b0d18;
+  --color-painel: #161a2f;
+  --color-borda: #2e355a;
+  --color-tinta: #f4f2ea;
+  --color-suave: #b4b9d6;
+  --color-destaque: #c6ff3d;
+  --font-titulo: "Unbounded", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+:root { color-scheme: dark; }
+body { background: var(--color-noite) radial-gradient(90% 40rem at 50% -8rem, #2b3466, transparent) no-repeat; color: var(--color-tinta); font-family: var(--font-sans); font-weight: 500; line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-titulo); line-height: 1.2; letter-spacing: -0.01em; }
+strong, b, .font-bold, th { font-weight: 800; }
+a { text-decoration: underline; text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid #7cc4ff; outline-offset: 2px; }
+
+.botao { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.55rem 1.3rem; border-radius: 999px; border: 2px solid transparent; font-weight: 800; text-decoration: none; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; }
+.botao:hover { transform: translateY(-2px); }
+.botao-principal { background: var(--color-destaque); color: var(--color-noite); box-shadow: 0 6px 24px #c6ff3d40; }
+.botao-contorno { border-color: #6d76a8; background: transparent; }
+.campo { min-height: 48px; width: 100%; border-radius: 0.75rem; border: 2px solid #6d76a8; background: var(--color-noite); color: var(--color-tinta); padding: 0.4rem 0.8rem; }
+.cartao { background: var(--color-painel); border: 1px solid var(--color-borda); border-radius: 1rem; padding: 1rem 1.1rem; }
+
+/* Cantinho: medalhas penduradas em trilhos */
+.cantinho { background: radial-gradient(120% 70% at 50% 0, #2a3261, transparent 70%) var(--color-painel); border: 1px solid var(--color-borda); border-radius: 1.5rem; padding: 1.25rem 0.5rem; box-shadow: 0 20px 50px #0007; }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); row-gap: 1.25rem; overflow-x: clip; }
+.grade > li:last-child::before { right: -100vw; }
+.grade > li { position: relative; display: flex; justify-content: center; align-items: flex-start; }
+.grade > li::before { content: ""; position: absolute; top: -4px; left: 0; right: 0; height: 7px; background: linear-gradient(#f4f6ff, #5a628a); box-shadow: 0 4px 8px #0008; z-index: 1; }
+.medalha { display: block; width: 100%; max-width: 140px; background: none; border: 0; color: inherit; padding: 0 2px; border-radius: 0.5rem; transform-origin: 50% 0; }
+.arte, .arte svg { display: block; width: 100%; height: auto; }
+.arte { filter: drop-shadow(0 10px 10px #0009); }
+button.medalha { cursor: pointer; }
+.nova { animation: pendurar 0.9s ease-out 1; }
+@keyframes pendurar {
+  0% { transform: translateY(-28px) rotate(0); opacity: 0; }
+  35% { transform: translateY(0) rotate(9deg); opacity: 1; }
+  55% { transform: rotate(-6deg); }
+  75% { transform: rotate(3deg); }
+  100% { transform: rotate(0); }
+}
+@keyframes balancar { 25% { transform: rotate(5deg); } 60% { transform: rotate(-3deg); } }
+button.medalha:hover:not(.nova), button.medalha:focus-visible:not(.nova) { animation: balancar 0.8s ease-in-out 1; }
+@media (prefers-reduced-motion: reduce) { .nova, button.medalha:hover:not(.nova), button.medalha:focus-visible:not(.nova) { animation: none; } .botao { transition: none; } }
+.cartao-curso { content-visibility: auto; contain-intrinsic-size: auto 230px; }

@@ -1,0 +1,89 @@
+---
+import { carregarSite } from '../../dados/carregar';
+import Base from '../../layouts/Base.astro';
+import { linkDeIssue } from '../../lib/correcao';
+import { periodo } from '../../lib/inscricao';
+import { CICLO_ATUAL } from '../../motor/config';
+import { PREMIOS } from '../../motor/esquema';
+import { janelaDeAnos } from '../../motor/calcular';
+import { avisoEditalAntigo, NOME_ESTRATEGIA, NOME_PREMIO, num } from '../../motor/textos';
+
+export function getStaticPaths() {
+  const s = carregarSite();
+  return s.universidades.map((d) => ({ params: { slug: d.universidade.id }, props: { ...d, olimpiadas: s.olimpiadas } }));
+}
+
+const { universidade: u, processo: p, olimpiadas } = Astro.props;
+const porId = new Map(olimpiadas.map((o) => [o.id, o]));
+const janela = janelaDeAnos(p);
+const antigo = p.ingresso < CICLO_ATUAL;
+const aceitas = [...new Set(p.cursos.flatMap((c) => c.aceitas.map((a) => a.olimpiadaId)))]
+  .map((id) => porId.get(id)!).sort((a, b) => a.sigla.localeCompare(b.sigla, 'pt-BR'));
+const conferido = p.fontes.map((f) => f.conferidoEm).filter(Boolean).sort()[0];
+const issue = linkDeIssue(process.env.REPO_URL ?? '', 'corrigir-dado', { title: `${u.sigla}: correção`, universidade: u.sigla });
+const contato = process.env.CONTATO_URL;
+---
+<Base titulo={`Vagas olímpicas na ${u.sigla} · Minha Medalha Vale`}
+  descricao={`Regras, cursos, olimpíadas aceitas, datas e fontes das vagas olímpicas da ${u.nome}, ingresso ${p.ingresso}.`}
+  imagem={`/og/universidades-${u.id}.png`}>
+  <h1 class="text-3xl">Vagas olímpicas na {u.sigla}</h1>
+  <p>{u.nome}. Edital de {p.ingresso}. <a href={u.site}>Site oficial</a>.</p>
+  {antigo && <p class="my-3 rounded-xl bg-[#ffd84d] p-3 font-bold text-noite">{avisoEditalAntigo(p.ingresso, CICLO_ATUAL)}</p>}
+
+  <h2 class="mt-6 text-xl">Datas</h2>
+  {antigo
+    ? <p>Data de inscrição ainda não publicada. No ano passado foi de {periodo(p)}.</p>
+    : <p>Inscrições: {periodo(p)}. <a href={p.inscricao.url}>Página oficial de inscrição</a>.</p>}
+
+  <h2 class="mt-6 text-xl">Regras</h2>
+  <ul class="list-disc pl-5">
+    <li>{NOME_ESTRATEGIA[p.estrategia]}</li>
+    <li>{janela ? `Premiações de ${janela.de} a ${janela.ate}.` : 'O edital não limita o ano da premiação.'}</li>
+    {p.exigeEnsinoMedio && <li>Só valem premiações conquistadas no ensino médio.</li>}
+    {p.exigeMedalha && <li>É preciso ao menos uma medalha de ouro, prata ou bronze.</li>}
+    <li>Até {p.maxCursos} {p.maxCursos === 1 ? 'curso' : 'cursos'} por candidato.</li>
+    <li>Desempate, nesta ordem: {p.desempate.join('; ')}.</li>
+  </ul>
+
+  <h2 class="mt-6 text-xl">Pontos</h2>
+  <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
+    <table class="w-full text-sm">
+      <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>
+      <tbody>
+        {Object.entries(p.tabelas).map(([nome, t]) => (
+          <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class="px-2">{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="mt-6 text-xl">Cursos ({p.cursos.length})</h2>
+  <ul class="space-y-2">
+    {p.cursos.map((c) => (
+      <li class="cartao">
+        <h3 class="text-base">{c.nome}</h3>
+        <p class="text-sm">{[c.cidade ?? c.campus, c.turno].filter(Boolean).join(' · ')} · {c.vagas ?? '?'} {c.vagas === 1 ? 'vaga' : 'vagas'}{c.pontuacaoMinima !== undefined && ` · mínimo de ${num(c.pontuacaoMinima)} pontos`}</p>
+        <details class="text-sm">
+          <summary class="cursor-pointer py-1">Olimpíadas aceitas ({c.aceitas.length})<span class="sr-only">: {c.nome}</span></summary>
+          <p>{c.aceitas.map((a) => `${porId.get(a.olimpiadaId)!.sigla} (${a.tabela})`).join(', ')}.</p>
+        </details>
+      </li>
+    ))}
+  </ul>
+
+  <h2 class="mt-6 text-xl">Olimpíadas aceitas em algum curso</h2>
+  <ul class="flex flex-wrap gap-x-4">
+    {aceitas.map((o) => <li><a class="inline-block py-1" href={`/olimpiadas/${o.id}`}>{o.sigla}</a></li>)}
+  </ul>
+
+  <h2 class="mt-6 text-xl">Fontes</h2>
+  <ul class="list-disc pl-5">
+    {p.fontes.map((f) => <li><a href={f.url} class="break-all">{f.url}</a>{f.pagina && `, ${f.pagina}`}{!f.oficial && ' (fonte não oficial)'}</li>)}
+  </ul>
+  <p>{conferido ? `Conferido em ${conferido.split('-').reverse().join('/')}.` : 'Ainda não conferido por uma pessoa.'}</p>
+  <p class="mt-3 flex flex-wrap gap-4">
+    {issue && <a class="py-1" href={issue}>Achou um erro?</a>}
+    {contato && <a class="py-1" href={contato}>{issue ? 'Avisar sem GitHub' : 'Achou um erro?'}</a>}
+  </p>
+  <p class="mt-4"><a class="botao botao-principal" href="/">Ver onde as minhas medalhas entram</a></p>
+</Base>

@@ -1,0 +1,16 @@
+[
+  {
+    "cursoId": "computacao",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://exemplo.invalid/edital-ficticio.pdf",
+      "pagina": "p. 1",
+      "oficial": true,
+      "conferidoEm": "2026-12-01",
+      "conferidoPor": "teste"
+    }
+  }
+]

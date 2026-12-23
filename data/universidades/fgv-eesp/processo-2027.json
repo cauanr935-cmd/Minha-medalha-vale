@@ -1,0 +1,117 @@
+{
+  "universidadeId": "fgv-eesp",
+  "ingresso": 2027,
+  "estrategia": "melhor",
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "inscricao": {
+    "abre": "2026-07-27T00:00-03:00",
+    "fecha": "2026-12-18T18:00-03:00",
+    "url": "https://vestibular.fgv.br"
+  },
+  "desempate": [
+    "maior pontuação na melhor medalha",
+    "segunda melhor medalha",
+    "maior idade"
+  ],
+  "anosAceitos": {
+    "de": 2024,
+    "ate": 2026
+  },
+  "maxCursos": 1,
+  "tabelas": {
+    "imo": {
+      "ouro": 150,
+      "prata": 142,
+      "bronze": 130
+    },
+    "ipho": {
+      "ouro": 146,
+      "prata": 138,
+      "bronze": 126
+    },
+    "ieo": {
+      "ouro": 128,
+      "prata": 120,
+      "bronze": 108
+    },
+    "obm": {
+      "ouro": 98,
+      "prata": 90,
+      "bronze": 78
+    },
+    "obf": {
+      "ouro": 84,
+      "prata": 76,
+      "bronze": 64
+    },
+    "obecon": {
+      "ouro": 74,
+      "prata": 66,
+      "bronze": 54
+    },
+    "obmep": {
+      "ouro": 74,
+      "prata": 66,
+      "bronze": 54
+    },
+    "obfep": {
+      "ouro": 54,
+      "prata": 46,
+      "bronze": 34
+    }
+  },
+  "cursos": [
+    {
+      "id": "ciencias-economicas-sao-paulo-integral",
+      "nome": "Ciências Econômicas",
+      "campus": null,
+      "cidade": "São Paulo",
+      "turno": "Integral",
+      "area": "sociais",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "imo"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "ipho"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "ieo"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "obm"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "obf"
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "obecon"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "obmep"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "obfep"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://vestibular.fgv.br/sites/default/files/2026-07/materiais/edital-unificado_01-2027.pdf",
+      "pagina": "itens 11.1.3 e 11.5",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

@@ -1,0 +1,102 @@
+{
+  "universidadeId": "impa-tech",
+  "ingresso": 2027,
+  "estrategia": "soma",
+  "anosAceitos": null,
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "maxCursos": 2,
+  "inscricao": {
+    "abre": "2026-11-03T09:00-03:00",
+    "fecha": "2026-12-23T12:00-03:00",
+    "url": "https://impatech.edu.br"
+  },
+  "tabelas": {
+    "matematica": {
+      "ouro": 18,
+      "prata": 6,
+      "bronze": 2
+    },
+    "demais": {
+      "ouro": 9,
+      "prata": 3,
+      "bronze": 1
+    }
+  },
+  "desempate": [
+    "maior idade",
+    "ensino médio concluído há menos tempo"
+  ],
+  "cursos": [
+    {
+      "id": "matematica-rio",
+      "nome": "Matemática da Tecnologia e Inovação",
+      "campus": null,
+      "cidade": "Rio de Janeiro",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 60,
+      "aceitas": [
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "matematica"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "matematica"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "demais"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "demais"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "demais"
+        }
+      ]
+    },
+    {
+      "id": "matematica-teresina",
+      "nome": "Matemática da Tecnologia e Inovação (IMPA Tech Nordeste)",
+      "campus": null,
+      "cidade": "Teresina",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 30,
+      "aceitas": [
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "matematica"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "matematica"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "demais"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "demais"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "demais"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://impatech.edu.br/wp-content/uploads/2026/11/Edital-IMPA_Tech_RJ-NE_2027_vs-2.0_-aprovada_site.docx.pdf",
+      "pagina": "itens 1.1, 3.1 e 6 (tabela de pontos em imagem)",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

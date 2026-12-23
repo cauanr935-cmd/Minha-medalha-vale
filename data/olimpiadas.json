@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "ca",
+    "sigla": "Agrinho",
+    "nome": "Concurso Agrinho (redação)",
+    "apelidos": [
+      "CA"
+    ],
+    "area": "linguagens",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "apho",
+    "sigla": "APhO",
+    "nome": "Asian Physics Olympiad",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "apmo",
+    "sigla": "APMO",
+    "nome": "Asian Pacific Mathematics Olympiad",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "arbicho",
+    "sigla": "ARBIChO",
+    "nome": "Abu Reyhan Biruni International Chemistry Olympiad",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "canguru-asf",
+    "sigla": "ASKF",
+    "nome": "Canguru de Matemática (Association Kangourou sans Frontières)",
+    "apelidos": [
+      "canguru",
+      "kangourou"
+    ],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "bimap",
+    "sigla": "BIMAP",
+    "nome": "BIMAP",
+    "apelidos": [],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "canguru",
+    "sigla": "Canguru",
+    "nome": "Canguru de Matemática Brasil",
+    "apelidos": [
+      "canguru",
+      "kangourou",
+      "CCM"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "cf-obi",
+    "sigla": "CF-OBI",
+    "nome": "Competição Feminina da OBI",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "ciiacom",
+    "sigla": "CIIC",
+    "nome": "Competição Ibero-americana de Informática e Computação",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "ciic",
+    "sigla": "CIIC",
+    "nome": "Concurso Internacional de Iniciação às Ciências",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ciiq",
+    "sigla": "CIIQ",
+    "nome": "Concurso Internacional de Iniciação à Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "cjpjm",
+    "sigla": "CJPJM",
+    "nome": "Competição Jacob Palis Júnior de Matemática",
+    "apelidos": [
+      "jacob palis"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "egmo",
+    "sigla": "EGMO",
+    "nome": "European Girls’ Mathematical Olympiad",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "egoi",
+    "sigla": "EGOI",
+    "nome": "European Girls’ Olympiad in Informatics",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "eupho",
+    "sigla": "EuPhO",
+    "nome": "European Physics Olympiad",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "febrace",
+    "sigla": "FEBRACE",
+    "nome": "Feira Brasileira de Ciências e Engenharia",
+    "apelidos": [
+      "feira"
+    ],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "iao",
+    "sigla": "IAO",
+    "nome": "International Astronomy Olympiad",
+    "apelidos": [
+      "astronomia"
+    ],
+    "area": "astronomia",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ibb",
+    "sigla": "IBB",
+    "nome": "International Brain Bee",
+    "apelidos": [
+      "brain bee",
+      "neurociencia"
+    ],
+    "area": "biologia",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ibo",
+    "sigla": "IBO",
+    "nome": "Olimpíada Internacional de Biologia",
+    "apelidos": [
+      "international biology olympiad"
+    ],
+    "area": "biologia",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ibpho",
+    "sigla": "IBPhO",
+    "nome": "International Brazilian Physics Olympiad",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "icho",
+    "sigla": "IChO",
+    "nome": "Olimpíada Internacional de Química",
+    "apelidos": [
+      "international chemistry olympiad"
+    ],
+    "area": "quimica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ieo",
+    "sigla": "IEO",
+    "nome": "International Economics Olympiad",
+    "apelidos": [
+      "economia"
+    ],
+    "area": "humanas",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ieso",
+    "sigla": "IESO",
+    "nome": "International Earth Science Olympiad",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "igeo",
+    "sigla": "IGeo",
+    "nome": "International Geography Olympiad",
+    "apelidos": [
+      "geografia"
+    ],
+    "area": "humanas",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "imcho",
+    "sigla": "IMChO",
+    "nome": "International Mendeleev Chemistry Olympiad",
+    "apelidos": [
+      "mendeleev"
+    ],
+    "area": "quimica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "imo",
+    "sigla": "IMO",
+    "nome": "Olimpíada Internacional de Matemática",
+    "apelidos": [
+      "international mathematical olympiad"
+    ],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ioaa",
+    "sigla": "IOAA",
+    "nome": "International Olympiad on Astronomy and Astrophysics",
+    "apelidos": [
+      "astronomia",
+      "GeCAA"
+    ],
+    "area": "astronomia",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ioi",
+    "sigla": "IOI",
+    "nome": "Olimpíada Internacional de Informática",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "iol",
+    "sigla": "IOL",
+    "nome": "International Linguistics Olympiad",
+    "apelidos": [
+      "linguistica"
+    ],
+    "area": "linguagens",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ipho",
+    "sigla": "IPhO",
+    "nome": "Olimpíada Internacional de Física",
+    "apelidos": [
+      "international physics olympiad"
+    ],
+    "area": "fisica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ipo",
+    "sigla": "IPO",
+    "nome": "International Philosophy Olympiad",
+    "apelidos": [
+      "filosofia"
+    ],
+    "area": "humanas",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "ipo-br",
+    "sigla": "IPO/BR",
+    "nome": "International Philosophy Olympiad, etapa nacional",
+    "apelidos": [
+      "filosofia"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "iypt",
+    "sigla": "IYPT",
+    "nome": "International Young Physicists’ Tournament",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "iypt-br",
+    "sigla": "IYPT/BR",
+    "nome": "IYPT, etapa nacional",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "jj",
+    "sigla": "JJ",
+    "nome": "Jogos da Juventude",
+    "apelidos": [
+      "esporte"
+    ],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obliteratura",
+    "sigla": "Literatura",
+    "nome": "Olimpíada Brasileira de Literatura",
+    "apelidos": [],
+    "area": "linguagens",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "mandacaru",
+    "sigla": "Mandacaru",
+    "nome": "Mandacaru",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "mobfog",
+    "sigla": "MOBFOG",
+    "nome": "Mostra Brasileira de Foguetes",
+    "apelidos": [
+      "foguete"
+    ],
+    "area": "astronomia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "mostratec",
+    "sigla": "Mostratec",
+    "nome": "Mostra Brasileira e Internacional de Ciência e Tecnologia",
+    "apelidos": [
+      "MOSTRATEC"
+    ],
+    "area": "ciencias",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "oba",
+    "sigla": "OBA",
+    "nome": "Olimpíada Brasileira de Astronomia e Astronáutica",
+    "apelidos": [
+      "astronomia"
+    ],
+    "area": "astronomia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obafog",
+    "sigla": "OBAFOG",
+    "nome": "Olimpíada Brasileira de Foguetes",
+    "apelidos": [
+      "foguete"
+    ],
+    "area": "astronomia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obap",
+    "sigla": "OBAP",
+    "nome": "Olimpíada Brasileira de Agropecuária",
+    "apelidos": [
+      "agro"
+    ],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obb",
+    "sigla": "OBB",
+    "nome": "Olimpíada Brasileira de Biologia",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obbiotec",
+    "sigla": "OBBiotec",
+    "nome": "Olimpíada Brasileira de Biotecnologia",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obbs",
+    "sigla": "OBBS",
+    "nome": "Olimpíada Brasileira de Biologia Sintética",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obc",
+    "sigla": "OBC",
+    "nome": "Olimpíada Brasileira de Ciências",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obest",
+    "sigla": "OBE",
+    "nome": "Olimpíada Brasileira de Estatística",
+    "apelidos": [
+      "estatistica"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obec",
+    "sigla": "OBEC",
+    "nome": "Olimpíada Brasileira de Educação Científica",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obecon",
+    "sigla": "OBECON",
+    "nome": "Olimpíada Brasileira de Economia",
+    "apelidos": [
+      "economia"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obef",
+    "sigla": "OBEF",
+    "nome": "Olimpíada Brasileira de Educação Financeira",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obf",
+    "sigla": "OBF",
+    "nome": "Olimpíada Brasileira de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obfep",
+    "sigla": "OBFEP",
+    "nome": "Olimpíada Brasileira de Física das Escolas Públicas",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obg",
+    "sigla": "OBG",
+    "nome": "Olimpíada Brasileira de Geografia",
+    "apelidos": [
+      "geografia"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obgp",
+    "sigla": "OBGP",
+    "nome": "Olimpíada Brasileira de Geopolítica",
+    "apelidos": [
+      "geopolitica"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obi",
+    "sigla": "OBI",
+    "nome": "Olimpíada Brasileira de Informática",
+    "apelidos": [
+      "programacao"
+    ],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obict",
+    "sigla": "OBICT",
+    "nome": "Olimpíada Brasileira de Inovação, Ciência e Tecnologia",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obl",
+    "sigla": "OBL",
+    "nome": "Olimpíada Brasileira de Linguística",
+    "apelidos": [
+      "linguistica"
+    ],
+    "area": "linguagens",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obli",
+    "sigla": "OBLI",
+    "nome": "Olimpíada Brasileira de Língua Inglesa",
+    "apelidos": [
+      "ingles"
+    ],
+    "area": "linguagens",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obm",
+    "sigla": "OBM",
+    "nome": "Olimpíada Brasileira de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obmep",
+    "sigla": "OBMEP",
+    "nome": "Olimpíada Brasileira de Matemática das Escolas Públicas e Privadas",
+    "apelidos": [
+      "obmep",
+      "matematica das escolas publicas"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obmep-jr",
+    "sigla": "OBMEP Jr.",
+    "nome": "OBMEP Júnior",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obmf",
+    "sigla": "OBMF",
+    "nome": "Olimpíada Brasileira de Matemática Financeira",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obn",
+    "sigla": "OBN",
+    "nome": "Olimpíada Brasileira de Neurociências",
+    "apelidos": [
+      "brain bee"
+    ],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obne",
+    "sigla": "OBNE",
+    "nome": "Olimpíada Brasileira de Negócios e Empreendedorismo",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "oboch",
+    "sigla": "OBOCH",
+    "nome": "Olimpíada Brasileira Online de Ciências Humanas",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obof",
+    "sigla": "OBOF",
+    "nome": "Olimpíada Brasileira Online de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obofe",
+    "sigla": "OBOFE",
+    "nome": "Olimpíada Brasileira Online de Física Experimental",
+    "apelidos": [
+      "ensino de fisica experimental"
+    ],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obq",
+    "sigla": "OBQ",
+    "nome": "Olimpíada Brasileira de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obqjr",
+    "sigla": "OBQJr",
+    "nome": "Olimpíada Brasileira de Química Júnior",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obr",
+    "sigla": "OBR",
+    "nome": "Olimpíada Brasileira de Robótica (modalidade teórica)",
+    "apelidos": [
+      "robotica"
+    ],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obrac",
+    "sigla": "OBRAC",
+    "nome": "Olimpíada Brasileira de Cartografia",
+    "apelidos": [
+      "cartografia"
+    ],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obrl",
+    "sigla": "OBRL",
+    "nome": "Olimpíada Brasileira de Raciocínio Lógico",
+    "apelidos": [
+      "logica"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obs",
+    "sigla": "OBS",
+    "nome": "Olimpíada Brasileira do Saber",
+    "apelidos": [
+      "saber"
+    ],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obsm",
+    "sigla": "OBSMA",
+    "nome": "Olimpíada Brasileira de Saúde e Meio Ambiente (Fiocruz)",
+    "apelidos": [
+      "OBSM",
+      "fiocruz"
+    ],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "ocam",
+    "sigla": "OCAM",
+    "nome": "Olimpíada de Matemática do Cariri Cearense",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocef",
+    "sigla": "OCEF",
+    "nome": "Olimpíada Científica de Educação Física do Ceará",
+    "apelidos": [],
+    "area": "outra",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocerp",
+    "sigla": "OCERP",
+    "nome": "Olimpíada Cearense de Relatividade e Quântica",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocf",
+    "sigla": "OCF",
+    "nome": "Olimpíada Cearense de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocharme",
+    "sigla": "OCHARME",
+    "nome": "Olimpíada Caririense de História, Artes e Metodologias Educacionais",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oche",
+    "sigla": "OCHE",
+    "nome": "Olimpíada de Ciências Humanas do Estado do Ceará",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oci",
+    "sigla": "OCI",
+    "nome": "Olimpíada Cearense de Informática",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocm",
+    "sigla": "OCM",
+    "nome": "Olimpíada Cearense de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ocq",
+    "sigla": "OCQ",
+    "nome": "Olimpíada Cearense de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oiab",
+    "sigla": "OIAB",
+    "nome": "Olimpíada Ibero-americana de Biologia",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "oiaq",
+    "sigla": "OIAQ",
+    "nome": "Olimpíada Ibero-americana de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "oibf",
+    "sigla": "OIbF",
+    "nome": "Olimpíada Ibero-americana de Física",
+    "apelidos": [
+      "OIAF",
+      "OIBF"
+    ],
+    "area": "fisica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "oii",
+    "sigla": "OII",
+    "nome": "Olimpíada Ibero-americana de Informática",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "oim",
+    "sigla": "OIM",
+    "nome": "Olimpíada Ibero-americana de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "oimp",
+    "sigla": "OIMp",
+    "nome": "Olimpíada Internacional de Matemática por Correspondência",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "oimsf",
+    "sigla": "OIMSF",
+    "nome": "Olimpíada Internacional Matemática Sem Fronteiras",
+    "apelidos": [
+      "sem fronteiras"
+    ],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "olaa",
+    "sigla": "OLAA",
+    "nome": "Olimpíada Latino-Americana de Astronomia e Astronáutica",
+    "apelidos": [
+      "astronomia"
+    ],
+    "area": "astronomia",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "olp",
+    "sigla": "OLP",
+    "nome": "Olimpíada de Língua Portuguesa",
+    "apelidos": [
+      "portugues",
+      "Escrevendo o Futuro"
+    ],
+    "area": "linguagens",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "omaio",
+    "sigla": "OMaio",
+    "nome": "Olimpíada de Maio",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "omcs",
+    "sigla": "OMCS",
+    "nome": "Olimpíada de Matemática do Cone Sul",
+    "apelidos": [
+      "cone sul"
+    ],
+    "area": "matematica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "omerj",
+    "sigla": "OMERJ",
+    "nome": "Olimpíada de Matemática do Estado do Rio de Janeiro",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omif",
+    "sigla": "OMIF",
+    "nome": "Olimpíada de Matemática das Instituições Federais",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "omifce",
+    "sigla": "OMIFCE",
+    "nome": "Olimpíada de Matemática do Instituto Federal do Ceará",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omm",
+    "sigla": "OMM",
+    "nome": "Olimpíada Mineira de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omq",
+    "sigla": "OMQ",
+    "nome": "Olimpíada Mineira de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omrn",
+    "sigla": "OMRN",
+    "nome": "Olimpíada de Matemática do Rio Grande do Norte",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omrp",
+    "sigla": "OMRP",
+    "nome": "Olimpíada de Matemática de Rio Preto",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omu",
+    "sigla": "OMU",
+    "nome": "Olimpíada de Matemática da Unicamp",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "onc",
+    "sigla": "ONC",
+    "nome": "Olimpíada Nacional de Ciências",
+    "apelidos": [
+      "ciencias"
+    ],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onfil",
+    "sigla": "ONFil",
+    "nome": "Olimpíada Nacional de Filosofia",
+    "apelidos": [
+      "filosofia"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onhb",
+    "sigla": "ONHB",
+    "nome": "Olimpíada Nacional em História do Brasil",
+    "apelidos": [
+      "historia"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onia",
+    "sigla": "ONIA",
+    "nome": "Olimpíada Nacional de Inteligência Artificial",
+    "apelidos": [
+      "inteligencia artificial"
+    ],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onneq",
+    "sigla": "ONNeQ",
+    "nome": "Olimpíada Norte-Nordeste de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "onsc",
+    "sigla": "ONSC",
+    "nome": "Olimpíada Nacional de Segurança Cibernética",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "op",
+    "sigla": "OP",
+    "nome": "Olimpíada de Português",
+    "apelidos": [
+      "portugues"
+    ],
+    "area": "linguagens",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "opm",
+    "sigla": "OPM",
+    "nome": "Olimpíada Paulista de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oqep",
+    "sigla": "OQEP",
+    "nome": "Olimpíada de Química das Escolas Públicas do Ceará",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oqrp",
+    "sigla": "OQRP",
+    "nome": "Olimpíada de Química de Rio Preto",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oqsp",
+    "sigla": "OQSP",
+    "nome": "Olimpíada de Química do Estado de São Paulo",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "ormub",
+    "sigla": "ORMUB",
+    "nome": "Olimpíada Regional de Matemática da Unesp de Bauru",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "pe",
+    "sigla": "PE",
+    "nome": "Paralimpíadas Escolares",
+    "apelidos": [
+      "esporte"
+    ],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "pjs",
+    "sigla": "PJS",
+    "nome": "Projeto Jovem Senador",
+    "apelidos": [
+      "jovem senador"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "mercosul",
+    "sigla": "Prêmio MERCOSUL",
+    "nome": "Prêmio MERCOSUL de Ciência e Tecnologia",
+    "apelidos": [
+      "MCTIC/CNPq"
+    ],
+    "area": "ciencias",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "quimeninas",
+    "sigla": "Quimeninas",
+    "nome": "Olimpíada Nacional Feminina de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "ric",
+    "sigla": "RoboCup",
+    "nome": "RoboCup Junior",
+    "apelidos": [
+      "RIC"
+    ],
+    "area": "informatica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "cn-senai",
+    "sigla": "Senai/WorldSkills",
+    "nome": "Olimpíada do Conhecimento do SENAI / WorldSkills Brasil",
+    "apelidos": [
+      "OCS",
+      "senai",
+      "worldskills"
+    ],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obsociologia",
+    "sigla": "Sociologia",
+    "nome": "Olimpíada Brasileira de Sociologia",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "tbf",
+    "sigla": "TBF",
+    "nome": "Torneio Brasileiro de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "tfc",
+    "sigla": "TFC",
+    "nome": "Torneio Feminino de Computação",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "tfm",
+    "sigla": "TFM",
+    "nome": "Torneio de Física para Meninas",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "tm2",
+    "sigla": "TM²",
+    "nome": "Torneio Meninas na Matemática",
+    "apelidos": [
+      "TM2",
+      "TMM"
+    ],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "upu",
+    "sigla": "UPU",
+    "nome": "Concurso Internacional de Redação de Cartas",
+    "apelidos": [
+      "cartas",
+      "redacao"
+    ],
+    "area": "linguagens",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "pagmo",
+    "sigla": "PAGMO",
+    "nome": "Pan-American Girls' Mathematical Olympiad",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "omcplp",
+    "sigla": "OMCPLP",
+    "nome": "Olimpíada de Matemática da Comunidade dos Países de Língua Portuguesa",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "iberoamericana"
+  },
+  {
+    "id": "celeritas",
+    "sigla": "Celeritas",
+    "nome": "Olimpíada Brasileira de Inteligência Artificial (Celeritas)",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obinvest",
+    "sigla": "OBInvest",
+    "nome": "Olimpíada Brasileira de Investimentos",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obsat",
+    "sigla": "OBSAT",
+    "nome": "Olimpíada Brasileira de Satélites",
+    "apelidos": [],
+    "area": "astronomia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "o2-oceano",
+    "sigla": "O2",
+    "nome": "Olimpíada Brasileira do Oceano",
+    "apelidos": [
+      "oceano"
+    ],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "oca-cecierj",
+    "sigla": "OCA CECIERJ",
+    "nome": "Olimpíada de Ciência e Arte da Fundação CECIERJ",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "of-sapientia",
+    "sigla": "OF Sapientia",
+    "nome": "Olimpíada do Futuro Sapientia",
+    "apelidos": [],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onda",
+    "sigla": "ONDA",
+    "nome": "Olimpíada Nacional de Aplicativos",
+    "apelidos": [],
+    "area": "informatica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "onptqi",
+    "sigla": "ONPTQI",
+    "nome": "Olimpíada Nacional de Povos Tradicionais, Quilombolas e Indígenas",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "polaron",
+    "sigla": "PolarOn",
+    "nome": "Olimpíada Nacional sobre Ambientes Marinhos e Polares",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "oim-vitalis",
+    "sigla": "OIM Vitalis",
+    "nome": "Olimpíada Internacional de Medicina (Vitalis)",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "obp",
+    "sigla": "OBP",
+    "nome": "Olimpíada do Bem Público",
+    "apelidos": [
+      "bem publico"
+    ],
+    "area": "humanas",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "fetec-ms-exatas",
+    "sigla": "FETEC Exatas",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências Exatas e da Terra",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "ciencias",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-biologicas",
+    "sigla": "FETEC Biológicas",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências Biológicas",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "biologia",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-engenharias",
+    "sigla": "FETEC Engenharias",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Engenharias",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "ciencias",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-saude",
+    "sigla": "FETEC Saúde",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências da Saúde",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "ciencias",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-agrarias",
+    "sigla": "FETEC Agrárias",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências Agrárias",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "ciencias",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-sociais",
+    "sigla": "FETEC Sociais",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências Sociais e Aplicadas",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "humanas",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-humanas",
+    "sigla": "FETEC Humanas",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Ciências Humanas",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "humanas",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "fetec-ms-linguagens",
+    "sigla": "FETEC Letras",
+    "nome": "Feira de Tecnologias, Engenharias e Ciências de MS: Linguística, Letras e Artes",
+    "apelidos": [
+      "fetec"
+    ],
+    "area": "linguagens",
+    "abrangencia": "regional"
+  }
+]

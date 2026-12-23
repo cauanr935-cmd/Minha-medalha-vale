@@ -1,0 +1,58 @@
+---
+import '@fontsource/manrope/500.css';
+import '@fontsource/manrope/800.css';
+import '@fontsource/unbounded/700.css';
+import '../styles/global.css';
+import titulo700 from '@fontsource/unbounded/files/unbounded-latin-700-normal.woff2?url';
+import texto400 from '@fontsource/manrope/files/manrope-latin-500-normal.woff2?url';
+import texto700 from '@fontsource/manrope/files/manrope-latin-800-normal.woff2?url';
+import { incluirRascunhos } from '../dados/carregar';
+
+interface Props { titulo: string; descricao: string; imagem?: string }
+const { titulo, descricao, imagem = '/og/inicio.png' } = Astro.props;
+const canonica = new URL(Astro.url.pathname, Astro.site);
+const token = process.env.CF_ANALYTICS_TOKEN;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0d18" />
+    <!-- Antes de qualquer outro script: tira as medalhas da URL para que nada as registre. -->
+    <script is:inline>
+      if (location.hash.indexOf('#m=') === 0) history.replaceState({ m: location.hash }, '', location.pathname + location.search);
+    </script>
+    <title>{titulo}</title>
+    {[titulo700, texto400, texto700].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
+    <meta name="description" content={descricao} />
+    <link rel="canonical" href={canonica} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:image" content={new URL(imagem, Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {token && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token })}></script>}
+  </head>
+  <body>
+    {incluirRascunhos() && (
+      <p class="bg-[#ffd84d] px-4 py-2 text-center text-sm font-bold text-noite" data-testid="faixa-rascunho">
+        Pré-visualização com dados ainda não conferidos. Não use para decidir nada.
+      </p>
+    )}
+    <header class="mx-auto flex max-w-3xl flex-wrap items-baseline justify-between gap-2 px-4 py-3">
+      <a href="/" class="font-titulo text-base font-bold no-underline">Minha Medalha <span class="text-destaque">Vale</span></a>
+      <nav aria-label="Principal" class="flex gap-4 text-sm">
+        <a href="/resultado">Resultado</a>
+        <a href="/sobre-os-dados">Sobre os dados</a>
+      </nav>
+    </header>
+    <main class="mx-auto min-h-screen max-w-3xl px-4 pb-10"><slot /></main>
+    <footer class="mx-auto max-w-3xl border-t border-borda px-4 py-5 text-sm text-suave">
+      <p>Gratuito e de código aberto. Sem cadastro: suas medalhas ficam só neste aparelho.</p>
+    </footer>
+  </body>
+</html>

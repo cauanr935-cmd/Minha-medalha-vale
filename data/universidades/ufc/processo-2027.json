@@ -1,0 +1,3465 @@
+{
+  "universidadeId": "ufc",
+  "ingresso": 2027,
+  "estrategia": "soma",
+  "anosAceitos": {
+    "de": 2023,
+    "ate": 2026
+  },
+  "exigeEnsinoMedio": false,
+  "exigeMedalha": true,
+  "maxCursos": 1,
+  "inscricao": {
+    "abre": "2026-11-09T09:00-03:00",
+    "fecha": "2026-11-23T17:00-03:00",
+    "url": "https://prograd.ufc.br"
+  },
+  "tabelas": {
+    "180-420-510-600": {
+      "mencao": 180,
+      "bronze": 420,
+      "prata": 510,
+      "ouro": 600
+    },
+    "60-140-170-200": {
+      "mencao": 60,
+      "bronze": 140,
+      "prata": 170,
+      "ouro": 200
+    },
+    "30-70-85-100": {
+      "mencao": 30,
+      "bronze": 70,
+      "prata": 85,
+      "ouro": 100
+    },
+    "90-210-255-300": {
+      "mencao": 90,
+      "bronze": 210,
+      "prata": 255,
+      "ouro": 300
+    },
+    "270-630-765-900": {
+      "mencao": 270,
+      "bronze": 630,
+      "prata": 765,
+      "ouro": 900
+    },
+    "120-280-340-400": {
+      "mencao": 120,
+      "bronze": 280,
+      "prata": 340,
+      "ouro": 400
+    },
+    "x-92-57-28": {
+      "bronze": 92,
+      "prata": 57,
+      "ouro": 28
+    },
+    "30-75-85-100": {
+      "mencao": 30,
+      "bronze": 75,
+      "prata": 85,
+      "ouro": 100
+    },
+    "80-90-95-100": {
+      "mencao": 80,
+      "bronze": 90,
+      "prata": 95,
+      "ouro": 100
+    },
+    "75-85-90-95": {
+      "mencao": 75,
+      "bronze": 85,
+      "prata": 90,
+      "ouro": 95
+    },
+    "70-80-85-90": {
+      "mencao": 70,
+      "bronze": 80,
+      "prata": 85,
+      "ouro": 90
+    },
+    "60-70-75-80": {
+      "mencao": 60,
+      "bronze": 70,
+      "prata": 75,
+      "ouro": 80
+    },
+    "50-60-65-70": {
+      "mencao": 50,
+      "bronze": 60,
+      "prata": 65,
+      "ouro": 70
+    },
+    "40-50-55-60": {
+      "mencao": 40,
+      "bronze": 50,
+      "prata": 55,
+      "ouro": 60
+    },
+    "30-40-45-50": {
+      "mencao": 30,
+      "bronze": 40,
+      "prata": 45,
+      "ouro": 50
+    },
+    "20-30-35-40": {
+      "mencao": 20,
+      "bronze": 30,
+      "prata": 35,
+      "ouro": 40
+    },
+    "180-140-170-200": {
+      "mencao": 180,
+      "bronze": 140,
+      "prata": 170,
+      "ouro": 200
+    },
+    "125-140-145-150": {
+      "mencao": 125,
+      "bronze": 140,
+      "prata": 145,
+      "ouro": 150
+    },
+    "115-125-140-145": {
+      "mencao": 115,
+      "bronze": 125,
+      "prata": 140,
+      "ouro": 145
+    },
+    "100-115-125-140": {
+      "mencao": 100,
+      "bronze": 115,
+      "prata": 125,
+      "ouro": 140
+    },
+    "60-100-110-120": {
+      "mencao": 60,
+      "bronze": 100,
+      "prata": 110,
+      "ouro": 120
+    },
+    "50-75-90-105": {
+      "mencao": 50,
+      "bronze": 75,
+      "prata": 90,
+      "ouro": 105
+    },
+    "30-50-60-75": {
+      "mencao": 30,
+      "bronze": 50,
+      "prata": 60,
+      "ouro": 75
+    },
+    "50-100-110-120": {
+      "mencao": 50,
+      "bronze": 100,
+      "prata": 110,
+      "ouro": 120
+    },
+    "50-70-90-120": {
+      "mencao": 50,
+      "bronze": 70,
+      "prata": 90,
+      "ouro": 120
+    },
+    "60-80-100-120": {
+      "mencao": 60,
+      "bronze": 80,
+      "prata": 100,
+      "ouro": 120
+    },
+    "150-390-480-570": {
+      "mencao": 150,
+      "bronze": 390,
+      "prata": 480,
+      "ouro": 570
+    },
+    "160-400-490-580": {
+      "mencao": 160,
+      "bronze": 400,
+      "prata": 490,
+      "ouro": 580
+    },
+    "160-400-500-500": {
+      "mencao": 160,
+      "bronze": 400,
+      "prata": 500,
+      "ouro": 500
+    },
+    "140-300-490-400": {
+      "mencao": 140,
+      "bronze": 300,
+      "prata": 490,
+      "ouro": 400
+    },
+    "40-100-150-150": {
+      "mencao": 40,
+      "bronze": 100,
+      "prata": 150,
+      "ouro": 150
+    },
+    "15-30-40-50": {
+      "mencao": 15,
+      "bronze": 30,
+      "prata": 40,
+      "ouro": 50
+    },
+    "60-100-150-200": {
+      "mencao": 60,
+      "bronze": 100,
+      "prata": 150,
+      "ouro": 200
+    },
+    "180-420-500-600": {
+      "mencao": 180,
+      "bronze": 420,
+      "prata": 500,
+      "ouro": 600
+    },
+    "160-400-450-500": {
+      "mencao": 160,
+      "bronze": 400,
+      "prata": 450,
+      "ouro": 500
+    }
+  },
+  "desempate": [
+    "ter cursado todo o ensino médio em escola pública",
+    "bônus de 20% para premiações de 2026 e 10% para as de 2025",
+    "maior idade"
+  ],
+  "desempateEscolaPublica": true,
+  "cursos": [
+    {
+      "id": "crateus-ciencia-da-computacao-bacharelado-integral",
+      "nome": "Ciência da Computação (Bacharelado)",
+      "campus": "Crateús",
+      "cidade": "Crateús",
+      "turno": "Integral (vespertino e nortuno",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obrl",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "crateus-engenharia-ambiental-e-sanitaria-bacharelado-integral",
+      "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+      "campus": "Crateús",
+      "cidade": "Crateús",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "crateus-engenharia-civil-bacharelado-integral",
+      "nome": "Engenharia Civil (Bacharelado)",
+      "campus": "Crateús",
+      "cidade": "Crateús",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "crateus-engenharia-de-minas-bacharelado-integral",
+      "nome": "Engenharia De Minas (Bacharelado)",
+      "campus": "Crateús",
+      "cidade": "Crateús",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ciiq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obec",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimp",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "crateus-sistemas-de-informacao-bacharelado-vespertino",
+      "nome": "Sistemas de Informação (Bacharelado)",
+      "campus": "Crateús",
+      "cidade": "Crateús",
+      "turno": "Vespertino e noturno",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "90-210-255-300"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "270-630-765-900"
+        }
+      ]
+    },
+    {
+      "id": "itapaje-analise-e-desenvolvimento-de-sistemas-tecnologo-integral",
+      "nome": "Análise e Desenvolvimento de Sistemas (Tecnólogo)",
+      "campus": "Itapajé",
+      "cidade": "Itapajé",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obrl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "itapaje-seguranca-da-informacao-tecnologo-matutino",
+      "nome": "Segurança da Informação (Tecnólogo)",
+      "campus": "Itapajé",
+      "cidade": "Itapajé",
+      "turno": "Matutino",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obec",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onsc",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "quixada-ciencia-da-computacao-bacharelado-integral",
+      "nome": "Ciência da Computação (Bacharelado)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        }
+      ]
+    },
+    {
+      "id": "quixada-engenharia-de-computacao-bacharelado-integral",
+      "nome": "Engenharia de Computação (Bacharelado)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        }
+      ]
+    },
+    {
+      "id": "quixada-engenharia-de-software-bacharelado-integral",
+      "nome": "Engenharia de Software (Bacharelado)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        }
+      ]
+    },
+    {
+      "id": "quixada-inteligencia-artificial-bacharelado-integral",
+      "nome": "Inteligência Artificial (Bacharelado)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        },
+        {
+          "olimpiadaId": "onia",
+          "tabela": "x-92-57-28"
+        }
+      ]
+    },
+    {
+      "id": "quixada-redes-de-computadores-tecnologo-integral",
+      "nome": "Redes de Computadores (Tecnólogo)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        }
+      ]
+    },
+    {
+      "id": "quixada-sistemas-de-informacao-bacharelado-integral",
+      "nome": "Sistemas de Informação (Bacharelado)",
+      "campus": "Quixadá",
+      "cidade": "Quixadá",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "120-280-340-400"
+        }
+      ]
+    },
+    {
+      "id": "russas-ciencia-da-computacao-bacharelado-integral",
+      "nome": "Ciência da Computação (Bacharelado)",
+      "campus": "Russas",
+      "cidade": "Russas",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "270-630-765-900"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "90-210-255-300"
+        },
+        {
+          "olimpiadaId": "omif",
+          "tabela": "90-210-255-300"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "russas-engenharia-civil-bacharelado-integral",
+      "nome": "Engenharia Civil (Bacharelado)",
+      "campus": "Russas",
+      "cidade": "Russas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "russas-engenharia-de-software-bacharelado-integral",
+      "nome": "Engenharia de Software (Bacharelado)",
+      "campus": "Russas",
+      "cidade": "Russas",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "270-630-765-900"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "90-210-255-300"
+        },
+        {
+          "olimpiadaId": "omif",
+          "tabela": "90-210-255-300"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "sobral-ciencias-economicas-bacharelado-noturno",
+      "nome": "Ciências Econômicas (Bacharelado)",
+      "campus": "Sobral",
+      "cidade": "Sobral",
+      "turno": "Noturno",
+      "area": "sociais",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "sobral-engenharia-eletrica-bacharelado-integral",
+      "nome": "Engenharia Elétrica (Bacharelado)",
+      "campus": "Sobral",
+      "cidade": "Sobral",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obrl",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "sobral-financas-bacharelado-noturno",
+      "nome": "Finanças (Bacharelado)",
+      "campus": "Sobral",
+      "cidade": "Sobral",
+      "turno": "Noturno",
+      "area": "sociais",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "sobral-odontologia-bacharelado-integral",
+      "nome": "Odontologia (Bacharelado)",
+      "campus": "Sobral",
+      "cidade": "Sobral",
+      "turno": "Integral (matutino e vespertino",
+      "area": "saude",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-biblioteconomia-bacharelado-vespertino",
+      "nome": "Biblioteconomia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Vespertino e noturno",
+      "area": "sociais",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "oche",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obli",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "olp",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obsociologia",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onfil",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oboch",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obliteratura",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-ciencias-biologicas-bacharelado-integral",
+      "nome": "Ciências Biológicas (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "biologicas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obict",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-ciencias-biologicas-licenciatura-integral",
+      "nome": "Ciências Biológicas (Licenciatura)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "biologicas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obict",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-ciencias-ambientais-bacharelado-integral",
+      "nome": "Ciências Ambientais (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "biologicas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-ciencia-da-computacao-bacharelado-integral",
+      "nome": "Ciência da Computação (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "cf-obi",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-ciencia-de-dados-bacharelado-integral",
+      "nome": "Ciência de Dados (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino",
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-comunicacao-social-publicidade-e-propaganda-bacharelado-integral",
+      "nome": "Comunicação Social - Publicidade e Propaganda (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "sociais",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obgp",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obli",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obne",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "olp",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-design-bacharelado-integral",
+      "nome": "Design (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (vespertino e nortuno",
+      "area": "linguagens-artes",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obrac",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oche",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obgp",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-engenharia-de-alimentos-bacharelado-integral",
+      "nome": "Engenharia De Alimentos (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimp",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obap",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onneq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obbiotec",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-engenharia-civil-bacharelado-integral",
+      "nome": "Engenharia Civil (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oqep",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocerp",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ciiq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-engenharia-eletrica-bacharelado-integral",
+      "nome": "Engenharia Elétrica (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-engenharia-metalurgica-bacharelado-integral",
+      "nome": "Engenharia Metalúrgica (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obofe",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obgp",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obli",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obne",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "olp",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oqep",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oche",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocef",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obbiotec",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obrac",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obrl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-engenharia-de-producao-bacharelado-integral",
+      "nome": "Engenharia de Produção (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmf",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-estatistica-bacharelado-integral",
+      "nome": "Estatística (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-farmacia-bacharelado-integral",
+      "nome": "Farmácia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "saude",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-75-85-100"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-fisica-bacharelado-integral",
+      "nome": "Física (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "80-90-95-100"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "50-60-65-70"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-40-45-50"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "20-30-35-40"
+        },
+        {
+          "olimpiadaId": "eupho",
+          "tabela": "80-90-95-100"
+        },
+        {
+          "olimpiadaId": "apho",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "tbf",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "ocerp",
+          "tabela": "20-30-35-40"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-fisica-licenciatura-vespertino-noturno",
+      "nome": "Física (Licenciatura)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Vespertino/noturno",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "80-90-95-100"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "70-80-85-90"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "50-60-65-70"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "40-50-55-60"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-40-45-50"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "20-30-35-40"
+        },
+        {
+          "olimpiadaId": "eupho",
+          "tabela": "80-90-95-100"
+        },
+        {
+          "olimpiadaId": "apho",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "tbf",
+          "tabela": "75-85-90-95"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "60-70-75-80"
+        },
+        {
+          "olimpiadaId": "ocerp",
+          "tabela": "20-30-35-40"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-geografia-bacharelado-integral",
+      "nome": "Geografia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "humanas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obg",
+          "tabela": "180-140-170-200"
+        },
+        {
+          "olimpiadaId": "obgp",
+          "tabela": "180-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-geologia-bacharelado-integral",
+      "nome": "Geologia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-matematica-bacharelado-integral",
+      "nome": "Matemática (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "125-140-145-150"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "115-125-140-145"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-100-110-120"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "60-100-110-120"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-50-60-75"
+        },
+        {
+          "olimpiadaId": "apmo",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "omrn",
+          "tabela": "60-100-110-120"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "60-100-110-120"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "60-100-110-120"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "50-75-90-105"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-matematica-licenciatura-vespertino",
+      "nome": "Matemática (Licenciatura)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Vespertino e noturno",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "125-140-145-150"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "115-125-140-145"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "50-100-110-120"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "50-100-110-120"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "50-75-90-105"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-50-60-75"
+        },
+        {
+          "olimpiadaId": "apmo",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "100-115-125-140"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "50-70-90-120"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "60-80-100-120"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "60-80-100-120"
+        },
+        {
+          "olimpiadaId": "omerj",
+          "tabela": "30-70-85-100"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-oceanografia-bacharelado-integral",
+      "nome": "Oceanografia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "biologicas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-psicologia-bacharelado-integral",
+      "nome": "Psicologia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "humanas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obrl",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oimsf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "olp",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "omifce",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oche",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oimp",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onfil",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obsociologia",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocharme",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocam",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ibpho",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "apmo",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-quimica-bacharelado-integral",
+      "nome": "Quimica (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (vespertino e nortuno",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "150-390-480-570"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "imcho",
+          "tabela": "160-400-490-580"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-quimica-licenciatura-integral",
+      "nome": "Química (Licenciatura)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (vespertino e nortuno",
+      "area": "exatas",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "160-400-500-500"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "140-300-490-400"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "140-300-490-400"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "40-100-150-150"
+        },
+        {
+          "olimpiadaId": "oqep",
+          "tabela": "15-30-40-50"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "40-100-150-150"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "40-100-150-150"
+        },
+        {
+          "olimpiadaId": "obqjr",
+          "tabela": "60-100-150-200"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "60-100-150-200"
+        },
+        {
+          "olimpiadaId": "onneq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "imcho",
+          "tabela": "180-420-500-600"
+        },
+        {
+          "olimpiadaId": "arbicho",
+          "tabela": "160-400-450-500"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-sistemas-e-midias-digitais-bacharelado-integral",
+      "nome": "Sistemas e Mídias Digitais (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-sistemas-e-midias-digitais-bacharelado-noturno",
+      "nome": "Sistemas e Mídias Digitais (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Noturno",
+      "area": "computacao",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    },
+    {
+      "id": "fortaleza-zootecnia-bacharelado-integral",
+      "nome": "Zootecnia (Bacharelado)",
+      "campus": "Fortaleza",
+      "cidade": "Fortaleza",
+      "turno": "Integral (matutino e vespertino",
+      "area": "agrarias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "obmep-jr",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "60-140-170-200"
+        },
+        {
+          "olimpiadaId": "oci",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocf",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocm",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "ocq",
+          "tabela": "30-70-85-100"
+        },
+        {
+          "olimpiadaId": "olp",
+          "tabela": "180-420-510-600"
+        },
+        {
+          "olimpiadaId": "obap",
+          "tabela": "60-140-170-200"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/10/edital-38-2026-olimpiadas-do-conhecimento.assinado.pdf",
+      "pagina": "Edital nº 38/2026: itens 1 a 4, Anexos II e III",
+      "oficial": true
+    },
+    {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/termo-aditivo-no-01-de-09-de-dezembro-de-2026-versao-final.pdf",
+      "pagina": "Termo aditivo nº 1 (calendário)",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

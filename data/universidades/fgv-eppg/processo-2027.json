@@ -1,0 +1,173 @@
+{
+  "universidadeId": "fgv-eppg",
+  "ingresso": 2027,
+  "estrategia": "melhor",
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "inscricao": {
+    "abre": "2026-07-27T00:00-03:00",
+    "fecha": "2026-12-18T18:00-03:00",
+    "url": "https://vestibular.fgv.br"
+  },
+  "desempate": [
+    "maior pontuação na melhor medalha",
+    "segunda melhor medalha",
+    "maior idade"
+  ],
+  "anosAceitos": {
+    "de": 2023,
+    "ate": 2026
+  },
+  "maxCursos": 2,
+  "tabelas": {
+    "imo": {
+      "ouro": 141,
+      "prata": 125,
+      "bronze": 109
+    },
+    "ipho": {
+      "ouro": 140,
+      "prata": 124,
+      "bronze": 108
+    },
+    "ieo": {
+      "ouro": 138,
+      "prata": 123,
+      "bronze": 107
+    },
+    "obp": {
+      "ouro": 131,
+      "prata": 110,
+      "bronze": 91
+    },
+    "obm": {
+      "ouro": 98,
+      "prata": 90,
+      "bronze": 78
+    },
+    "obf": {
+      "ouro": 84,
+      "prata": 76,
+      "bronze": 64
+    },
+    "obecon": {
+      "ouro": 74,
+      "prata": 66,
+      "bronze": 54
+    },
+    "obmep": {
+      "ouro": 74,
+      "prata": 66,
+      "bronze": 54
+    },
+    "obfep": {
+      "ouro": 54,
+      "prata": 46,
+      "bronze": 34
+    }
+  },
+  "cursos": [
+    {
+      "id": "administracao-brasilia-integral",
+      "nome": "Administração",
+      "campus": null,
+      "cidade": "Brasília",
+      "turno": "Integral",
+      "area": "sociais",
+      "vagas": 15,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "imo"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "ipho"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "ieo"
+        },
+        {
+          "olimpiadaId": "obp",
+          "tabela": "obp"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "obm"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "obf"
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "obecon"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "obmep"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "obfep"
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica-brasilia-integral",
+      "nome": "Administração Pública",
+      "campus": null,
+      "cidade": "Brasília",
+      "turno": "Integral",
+      "area": "sociais",
+      "vagas": 20,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "imo"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "ipho"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "ieo"
+        },
+        {
+          "olimpiadaId": "obp",
+          "tabela": "obp"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "obm"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "obf"
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "obecon"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "obmep"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "obfep"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://vestibular.fgv.br/sites/default/files/2026-07/materiais/edital-unificado_01-2027.pdf",
+      "pagina": "itens 2.1 e 2.6",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

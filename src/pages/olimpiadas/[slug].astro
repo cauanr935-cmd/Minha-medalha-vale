@@ -1,0 +1,46 @@
+---
+import { carregarSite } from '../../dados/carregar';
+import Base from '../../layouts/Base.astro';
+import { CICLO_ATUAL } from '../../motor/config';
+import { PREMIOS } from '../../motor/esquema';
+import { avisoEditalAntigo, NOME_PREMIO, num } from '../../motor/textos';
+
+export function getStaticPaths() {
+  const s = carregarSite();
+  return s.olimpiadas.map((o) => ({
+    params: { slug: o.id },
+    props: {
+      o,
+      onde: s.universidades.map((d) => ({
+        ...d, cursos: d.processo.cursos.filter((c) => c.aceitas.some((a) => a.olimpiadaId === o.id)),
+      })).filter((d) => d.cursos.length),
+    },
+  }));
+}
+
+const { o, onde } = Astro.props;
+const pontos = (tabela: Partial<Record<(typeof PREMIOS)[number], number>>) =>
+  PREMIOS.filter((x) => tabela[x] !== undefined).map((x) => `${NOME_PREMIO[x].toLowerCase()} ${num(tabela[x]!)}`).join(', ') || 'pontos ainda não confirmados';
+---
+<Base titulo={`Onde a ${o.sigla} é aceita · Minha Medalha Vale`}
+  descricao={`Universidades e cursos que aceitam a ${o.nome} em vagas olímpicas.`}
+  imagem={`/og/olimpiadas-${o.id}.png`}>
+  <h1 class="text-3xl">Onde a {o.sigla} é aceita</h1>
+  <p>{o.nome}</p>
+  {onde.length === 0 && (
+    <p class="cartao mt-4">A {o.sigla} não aparece em nenhum edital que conferimos até agora. A sua conquista continua valendo como conquista.</p>
+  )}
+  {onde.map(({ universidade: u, processo: p, cursos }) => (
+    <section class="mt-6">
+      <h2 class="text-xl"><a href={`/universidades/${u.id}`}>{u.sigla}</a>, edital de {p.ingresso}</h2>
+      {p.ingresso < CICLO_ATUAL && <p class="text-sm font-bold">{avisoEditalAntigo(p.ingresso, CICLO_ATUAL)}</p>}
+      <ul class="list-disc pl-5">
+        {cursos.map((c) => {
+          const tabela = c.aceitas.find((a) => a.olimpiadaId === o.id)!.tabela;
+          return <li>{c.nome}{c.cidade && `, ${c.cidade}`}{c.turno && `, ${c.turno}`}: {pontos(p.tabelas[tabela]!)}</li>;
+        })}
+      </ul>
+    </section>
+  ))}
+  <p class="mt-6"><a class="botao botao-principal" href="/">Pendurar minha medalha</a></p>
+</Base>

@@ -1,0 +1,44 @@
+# Estado do projeto (23/12/2026)
+
+## Etapas da especificação (seção 10)
+
+| Etapa | Situação | Como foi verificada |
+|---|---|---|
+| 1. Motor e esquema | pronta | os 14 testes obrigatórios e casos de borda |
+| 2. Dados (10 processos) | rascunho pronto, **falta conferir** | validação Zod; soma de vagas igual à dos editais |
+| 3. Quadro e resultado | pronta | Playwright em 360 px e desktop; axe |
+| 4. Lançamento | **depende do Cauã** | — |
+| 5. Compartilhamento e páginas | pronta | Playwright (link, imagem 1080×1920, páginas, sitemap) |
+| 6. Comunidade | pronta, faltam dados do GitHub | exemplo do guia validado por teste |
+| 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech e FGV incluídas como rascunho; cortes em pontos de UFC 2027 e UFABC 2026 |
+
+## O que só o Cauã pode fazer
+
+### Antes de publicar (prazos: Unesp 03/01, Unicamp 08/01, USP 15/01/2027)
+1. Conferir pelo menos duas universidades e marcar `publicado`: ver `docs/conferencia/README.md`.
+2. Responder as dúvidas de regra:
+   - USP: documento oficial com os pontos por medalha; as medalhas somam?
+   - Unicamp: quais olimpíadas são "Escola Pública"? Quanto valem OMU, JJ e PE?
+   - UFC: confirmar as inconsistências do edital e o caso de "participação".
+3. Testar com cinco alunos ou ex-olímpicos, no celular de cada um.
+4. Checar o nome, o domínio e a marca.
+5. Criar o repositório no GitHub, preencher `.github/CODEOWNERS`, `REPO_URL` e, se quiser, `CONTATO_URL`.
+6. Criar o projeto na Cloudflare, definir `SITE_URL` e `CF_ANALYTICS_TOKEN`.
+
+### Documentos que o acesso automático não alcança
+- Histórico de posições da Unicamp (site da Comvest): salvar em `fontes/unicamp/`.
+- Tabela de pontos da USP, se só estiver no jornal.usp.br ou em documento interno.
+
+### Próximos passos possíveis
+- Cortes da UFMS 2026 (resultado final, Edital 93/2026, em ingresso.ufms.br): guardar só o corte por curso.
+- Avisar na tela quando há outra etapa além das medalhas (FGV: redação; IMPA Tech: entrevistas).
+
+## Pendências técnicas
+- `npm audit` acusa 6 alertas em dependências do Astro usadas só no build. A correção automática rebaixaria o Astro para a versão 5; aguardar atualização.
+- Cortes de UFC e UFABC aparecem no site só depois de conferidos (`conferidoPor` em cada `fonte`).
+- BC&H São Bernardo noturno (UFABC) está sem corte: um convocado não consta na classificação geral.
+
+## Visual novo (23/12/2026)
+- Identidade refeita (spec, seção 7): cantinho com trilhos, medalhas em SVG por olimpíada, imagem exportada nova.
+- Medalhas redesenhadas a partir das fotos em `fontes/medalhas/` (23 olimpíadas). Sem foto: OBB, OBL, OBN e Ibero-americana de Matemática.
+- Conferir: OBQ (fotos de 2021), OBG ouro (usado o modelo oficial), IBO e Ibero de Biologia (baixa resolução).

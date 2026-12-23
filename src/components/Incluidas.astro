@@ -1,0 +1,18 @@
+---
+import { carregarSite } from '../dados/carregar';
+
+const { universidades, emBreve } = carregarSite();
+---
+<section class="mt-8 text-sm" aria-labelledby="incluidas">
+  <h2 id="incluidas" class="text-lg">Universidades</h2>
+  {universidades.length ? (
+    <p>
+      Já incluídas: {universidades.map((d, i) => (
+        <>{i > 0 && ', '}<a href={`/universidades/${d.universidade.id}`}>{d.universidade.sigla}</a></>
+      ))}.
+    </p>
+  ) : (
+    <p>Nenhuma universidade foi conferida ainda. Os dados estão em revisão.</p>
+  )}
+  {emBreve.length > 0 && <p>A seguir: {emBreve.map((u) => u.sigla).join(', ')}.</p>}
+</section>

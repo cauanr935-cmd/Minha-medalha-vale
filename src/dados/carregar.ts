@@ -1,0 +1,85 @@
+/** Leitura e validação dos JSON de `data/`. Só roda no build e nos scripts (Node). */
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { z } from 'zod';
+import { Corte, Olimpiada, Processo, Universidade } from '../motor/esquema';
+
+export type DadosUniversidade = { universidade: Universidade; processo: Processo; cortes: Corte[] };
+export type Dados = { olimpiadas: Olimpiada[]; universidades: DadosUniversidade[] };
+
+function ler<T>(arquivo: string, esquema: z.ZodType<T>): T {
+  let bruto: unknown;
+  try {
+    bruto = JSON.parse(readFileSync(arquivo, 'utf8'));
+  } catch (e) {
+    throw new Error(`${arquivo}: JSON ilegível (${(e as Error).message})`);
+  }
+  const r = esquema.safeParse(bruto);
+  if (!r.success) throw new Error(`${arquivo}:\n${z.prettifyError(r.error)}`);
+  return r.data;
+}
+
+const repetidos = (ids: string[]) => ids.filter((x, i) => ids.indexOf(x) !== i);
+
+function conferir(dir: string, u: Universidade, p: Processo, cortes: Corte[], olimpiadas: Set<string>) {
+  const erros: string[] = [];
+  if (p.universidadeId !== u.id) erros.push(`universidadeId "${p.universidadeId}" não é "${u.id}"`);
+  for (const r of repetidos(p.cursos.map((c) => c.id))) erros.push(`curso repetido: ${r}`);
+  for (const c of p.cursos) {
+    for (const r of repetidos(c.aceitas.map((a) => a.olimpiadaId))) erros.push(`${c.id}: olimpíada repetida ${r}`);
+    for (const a of c.aceitas) {
+      if (!olimpiadas.has(a.olimpiadaId)) erros.push(`${c.id}: olimpíada sem cadastro ${a.olimpiadaId}`);
+      if (!(a.tabela in p.tabelas)) erros.push(`${c.id}: tabela inexistente ${a.tabela}`);
+    }
+  }
+  const cursos = new Set(p.cursos.map((c) => c.id));
+  for (const c of cortes) if (!cursos.has(c.cursoId) && c.ingresso === p.ingresso) erros.push(`corte de curso inexistente: ${c.cursoId}`);
+  if (p.anosAceitos && p.anosAceitos.de > p.anosAceitos.ate) erros.push('anosAceitos invertido');
+  if (p.status === 'publicado') {
+    for (const f of p.fontes) {
+      if (!f.oficial) erros.push(`publicado com fonte não oficial: ${f.url}`);
+      if (!f.conferidoEm || !f.conferidoPor) erros.push(`publicado sem conferência humana: ${f.url}`);
+    }
+  }
+  if (erros.length) throw new Error(`${dir}:\n  - ${erros.join('\n  - ')}`);
+}
+
+export const pastaDeDados = () => resolve(process.env.DADOS_DIR ?? 'data');
+
+/** Valida tudo, inclusive rascunhos. Lança erro na primeira pasta inválida. */
+export function carregarTudo(pasta = pastaDeDados()): Dados {
+  const olimpiadas = ler(join(pasta, 'olimpiadas.json'), z.array(Olimpiada));
+  const ids = new Set(olimpiadas.map((o) => o.id));
+  if (ids.size !== olimpiadas.length) throw new Error(`olimpíada repetida: ${repetidos(olimpiadas.map((o) => o.id))}`);
+
+  const raiz = join(pasta, 'universidades');
+  const universidades: DadosUniversidade[] = [];
+  for (const slug of existsSync(raiz) ? readdirSync(raiz).sort() : []) {
+    const dir = join(raiz, slug);
+    const arquivos = existsSync(dir) ? readdirSync(dir).filter((f) => /^processo-\d{4}\.json$/.test(f)).sort() : [];
+    if (!arquivos.length) continue;
+    const universidade = ler(join(dir, 'universidade.json'), Universidade);
+    const cortes = existsSync(join(dir, 'cortes.json')) ? ler(join(dir, 'cortes.json'), z.array(Corte)) : [];
+    const processos = arquivos.map((f) => ler(join(dir, f), Processo));
+    for (const p of processos) conferir(dir, universidade, p, cortes, ids);
+    universidades.push({ universidade, processo: processos.at(-1)!, cortes });
+  }
+  return { olimpiadas, universidades };
+}
+
+export const incluirRascunhos = () => process.env.INCLUIR_RASCUNHOS === '1';
+
+/** O que vai para o site: processos publicados (ou rascunhos, em pré-visualização). */
+export function carregarSite(): Dados & { emBreve: Universidade[] } {
+  const tudo = carregarTudo();
+  const entra = (d: DadosUniversidade) => d.processo.status === 'publicado' || incluirRascunhos();
+  return {
+    olimpiadas: tudo.olimpiadas,
+    universidades: tudo.universidades.filter(entra).map((d) => ({
+      ...d,
+      // Corte só aparece em processo publicado depois de conferido por uma pessoa.
+      cortes: d.processo.status === 'publicado' ? d.cortes.filter((c) => c.fonte.oficial && c.fonte.conferidoPor) : d.cortes,
+    })),
+    emBreve: tudo.universidades.filter((d) => !entra(d)).map((d) => d.universidade),
+  };
+}

@@ -1,0 +1,556 @@
+[
+  {
+    "cursoId": "crateus-ciencia-da-computacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 370,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 3",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "crateus-engenharia-ambiental-e-sanitaria-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 400,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 9",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "crateus-engenharia-civil-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1130,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 10",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "crateus-engenharia-de-minas-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 540,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 14",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "crateus-sistemas-de-informacao-bacharelado-vespertino",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 310,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 37",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-biblioteconomia-bacharelado-vespertino",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 600,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 2",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-ciencia-da-computacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1520,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 4",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-ciencia-de-dados-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 370,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 5",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-ciencias-ambientais-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 5",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-ciencias-biologicas-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 400,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 5",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-ciencias-biologicas-licenciatura-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 340,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 5",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-comunicacao-social-publicidade-e-propaganda-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 720,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 6",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-design-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 450,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 8",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-engenharia-civil-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1310,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 11",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-engenharia-de-alimentos-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 260,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 13",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-engenharia-de-producao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1710,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 15",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-engenharia-eletrica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 540,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 16",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-engenharia-metalurgica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 2760,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 17",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-estatistica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 3300,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 22",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-farmacia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 620,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 24",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-fisica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 150,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 25",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-fisica-licenciatura-vespertino-noturno",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 220,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 25",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-geografia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1010,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 26",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-geologia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 380,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 28",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-matematica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 165,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 29",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-matematica-licenciatura-vespertino",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 115,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 29",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-oceanografia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 29",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-psicologia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 30",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-quimica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 225,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 36",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-quimica-licenciatura-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 460,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 36",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-sistemas-e-midias-digitais-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 170,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 37",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-sistemas-e-midias-digitais-bacharelado-noturno",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 37",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "fortaleza-zootecnia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 37",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "itapaje-analise-e-desenvolvimento-de-sistemas-tecnologo-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 1110,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 1",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "itapaje-seguranca-da-informacao-tecnologo-matutino",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 340,
+    "vagasSobrando": 1,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 36",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "quixada-ciencia-da-computacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 400,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 4",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "quixada-engenharia-de-computacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 820,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 14",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "quixada-engenharia-de-software-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 320,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 16",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "quixada-inteligencia-artificial-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 29",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "quixada-sistemas-de-informacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 450,
+    "vagasSobrando": 1,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 37",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "russas-ciencia-da-computacao-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 430,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 4",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "russas-engenharia-civil-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 2310,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 12",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "russas-engenharia-de-software-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 16",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "sobral-ciencias-economicas-bacharelado-noturno",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 140,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 6",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "sobral-engenharia-eletrica-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 480,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 17",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "sobral-odontologia-bacharelado-integral",
+    "ingresso": 2027,
+    "chamada": 1,
+    "tipo": "pontos",
+    "valor": 140,
+    "fonte": {
+      "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/resultado-final.pdf",
+      "pagina": "p. 30",
+      "oficial": true
+    }
+  }
+]

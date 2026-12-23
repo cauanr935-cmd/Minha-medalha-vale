@@ -1,0 +1,31 @@
+name: Nova olimpíada
+description: Uma olimpíada que o site não reconhece
+title: "Nova olimpíada: "
+body:
+  - type: markdown
+    attributes:
+      value: "Não escreva nomes, inscrições ou documentos de candidatos."
+  - type: input
+    id: olimpiada
+    attributes:
+      label: "Nome e sigla"
+    validations:
+      required: true
+  - type: textarea
+    id: onde
+    attributes:
+      label: "Em qual edital ela aparece"
+    validations:
+      required: false
+  - type: input
+    id: fonte
+    attributes:
+      label: "Link da fonte oficial (edital ou manual da universidade)"
+    validations:
+      required: true
+  - type: input
+    id: pagina
+    attributes:
+      label: "Página ou anexo"
+    validations:
+      required: false

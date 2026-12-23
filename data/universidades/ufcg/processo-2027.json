@@ -1,0 +1,1976 @@
+{
+  "universidadeId": "ufcg",
+  "ingresso": 2027,
+  "estrategia": "soma",
+  "umaPorEdicao": true,
+  "anosAceitos": {
+    "de": 2024,
+    "ate": 2026
+  },
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "maxCursos": 2,
+  "inscricao": {
+    "abre": "2026-12-02T00:00-03:00",
+    "fecha": "2027-01-11T23:59-03:00",
+    "url": "https://sisps.ufcg.edu.br"
+  },
+  "tabelas": {
+    "internacional": {
+      "ouro": 600,
+      "prata": 510,
+      "bronze": 420
+    },
+    "iberoamericana": {
+      "ouro": 400,
+      "prata": 340,
+      "bronze": 280
+    },
+    "sul-americana": {
+      "ouro": 270,
+      "prata": 240,
+      "bronze": 210
+    },
+    "nacional": {
+      "ouro": 200,
+      "prata": 170,
+      "bronze": 140
+    }
+  },
+  "desempate": [
+    "mais medalhas de ouro",
+    "mais medalhas de prata",
+    "mais medalhas de bronze",
+    "maior idade"
+  ],
+  "cursos": [
+    {
+      "id": "engenharia-de-materiais-campina-grande",
+      "nome": "Engenharia de Materiais",
+      "campus": "CCT",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-producao-campina-grande",
+      "nome": "Engenharia de Produção",
+      "campus": "CCT",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "estatistica-campina-grande",
+      "nome": "Estatística",
+      "campus": "CCT",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "fisica-licenciatura-campina-grande",
+      "nome": "Física (Licenciatura)",
+      "campus": "CCT",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "agronomia-pombal",
+      "nome": "Agronomia",
+      "campus": "CCTA",
+      "cidade": "Pombal",
+      "turno": null,
+      "area": "agrarias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-civil-pombal",
+      "nome": "Engenharia Civil",
+      "campus": "CCTA",
+      "cidade": "Pombal",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-biotecnologia-e-bioprocessos-sume",
+      "nome": "Engenharia de Biotecnologia e Bioprocessos",
+      "campus": "CDSA",
+      "cidade": "Sumé",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "tecnologia-em-gestao-publica-sume",
+      "nome": "Tecnologia em Gestão Pública",
+      "campus": "CDSA",
+      "cidade": "Sumé",
+      "turno": null,
+      "area": "sociais",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencia-da-computacao-campina-grande",
+      "nome": "Ciência da Computação",
+      "campus": "CEEI",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "computacao",
+      "vagas": 9,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-eletrica-campina-grande",
+      "nome": "Engenharia Elétrica",
+      "campus": "CEEI",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 10,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas-licenciatura-cuite-diurno",
+      "nome": "Ciências Biológicas (Licenciatura)",
+      "campus": "CES",
+      "cidade": "Cuité",
+      "turno": "Diurno",
+      "area": "biologicas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "fisica-licenciatura-cuite-diurno",
+      "nome": "Física (Licenciatura)",
+      "campus": "CES",
+      "cidade": "Cuité",
+      "turno": "Diurno",
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "fisica-licenciatura-cuite-noturno",
+      "nome": "Física (Licenciatura)",
+      "campus": "CES",
+      "cidade": "Cuité",
+      "turno": "Noturno",
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "nutricao-cuite",
+      "nome": "Nutrição",
+      "campus": "CES",
+      "cidade": "Cuité",
+      "turno": null,
+      "area": "saude",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "fisica-licenciatura-cajazeiras",
+      "nome": "Física (Licenciatura)",
+      "campus": "CFP",
+      "cidade": "Cajazeiras",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "letras-lingua-inglesa-cajazeiras",
+      "nome": "Letras: Língua Inglesa",
+      "campus": "CFP",
+      "cidade": "Cajazeiras",
+      "turno": null,
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "letras-lingua-portuguesa-cajazeiras-noturno",
+      "nome": "Letras: Língua Portuguesa",
+      "campus": "CFP",
+      "cidade": "Cajazeiras",
+      "turno": "Noturno",
+      "area": "linguagens-artes",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "matematica-licenciatura-cajazeiras",
+      "nome": "Matemática (Licenciatura)",
+      "campus": "CFP",
+      "cidade": "Cajazeiras",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "quimica-licenciatura-cajazeiras",
+      "nome": "Química (Licenciatura)",
+      "campus": "CFP",
+      "cidade": "Cajazeiras",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "administracao-campina-grande-noturno",
+      "nome": "Administração",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": "Noturno",
+      "area": "sociais",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-economicas-campina-grande-matutino",
+      "nome": "Ciências Econômicas",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": "Matutino",
+      "area": "sociais",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-sociais-bacharelado-campina-grande",
+      "nome": "Ciências Sociais (Bacharelado)",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-sociais-licenciatura-campina-grande",
+      "nome": "Ciências Sociais (Licenciatura)",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "humanas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "geografia-licenciatura-campina-grande-matutino",
+      "nome": "Geografia (Licenciatura)",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": "Matutino",
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "geografia-licenciatura-campina-grande-noturno",
+      "nome": "Geografia (Licenciatura)",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": "Noturno",
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "letras-lingua-inglesa-campina-grande",
+      "nome": "Letras: Língua Inglesa",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "pedagogia-campina-grande-matutino",
+      "nome": "Pedagogia",
+      "campus": "CH",
+      "cidade": "Campina Grande",
+      "turno": "Matutino",
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas-licenciatura-patos-diurno",
+      "nome": "Ciências Biológicas (Licenciatura)",
+      "campus": "CSTR",
+      "cidade": "Patos",
+      "turno": "Diurno",
+      "area": "biologicas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas-licenciatura-patos-noturno",
+      "nome": "Ciências Biológicas (Licenciatura)",
+      "campus": "CSTR",
+      "cidade": "Patos",
+      "turno": "Noturno",
+      "area": "biologicas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-florestal-patos",
+      "nome": "Engenharia Florestal",
+      "campus": "CSTR",
+      "cidade": "Patos",
+      "turno": null,
+      "area": "agrarias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "medicina-veterinaria-patos",
+      "nome": "Medicina Veterinária",
+      "campus": "CSTR",
+      "cidade": "Patos",
+      "turno": null,
+      "area": "saude",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-alimentos-campina-grande",
+      "nome": "Engenharia de Alimentos",
+      "campus": "CTRN",
+      "cidade": "Campina Grande",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "iol",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egmo",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "omcplp",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "pagmo",
+          "tabela": "sul-americana"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obest",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "obef",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacional"
+        },
+        {
+          "olimpiadaId": "tm2",
+          "tabela": "nacional"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://comprov.ufcg.edu.br/phocadownload/PSVO/2027/SEI_7105207_Edital_73_2026.pdf",
+      "pagina": "Edital 73/2026; Anexos I, II e III",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

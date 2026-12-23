@@ -1,0 +1,34 @@
+[
+  {
+    "id": "obmep",
+    "sigla": "OBMEP",
+    "nome": "Olimpíada Brasileira de Matemática das Escolas Públicas",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obf",
+    "sigla": "OBF",
+    "nome": "Olimpíada Brasileira de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "canguru",
+    "sigla": "Canguru",
+    "nome": "Concurso Canguru de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "mandacaru",
+    "sigla": "Mandacaru",
+    "nome": "Olimpíada Mandacaru",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  }
+]

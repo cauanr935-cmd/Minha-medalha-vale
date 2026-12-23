@@ -1,0 +1,6 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist", "dist-e2e", "dist-lighthouse", "dist-rascunhos", "node_modules", "fontes", "test-results", "playwright-report"],
+  "compilerOptions": { "jsx": "react-jsx", "jsxImportSource": "react" }
+}

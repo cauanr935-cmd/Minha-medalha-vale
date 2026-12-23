@@ -1,0 +1,134 @@
+[
+  {
+    "cursoId": "bch-sao-bernardo-do-campo-matutino",
+    "ingresso": 2026,
+    "chamada": 4,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_4.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "bct-santo-andre-matutino",
+    "ingresso": 2026,
+    "chamada": 6,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_6.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "bct-santo-andre-noturno",
+    "ingresso": 2026,
+    "chamada": 4,
+    "tipo": "pontos",
+    "valor": 170,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_4.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "bct-sao-bernardo-do-campo-matutino",
+    "ingresso": 2026,
+    "chamada": 6,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_6.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "bct-sao-bernardo-do-campo-noturno",
+    "ingresso": 2026,
+    "chamada": 4,
+    "tipo": "pontos",
+    "valor": 170,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_4.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "lch-sao-bernardo-do-campo-matutino",
+    "ingresso": 2026,
+    "chamada": 3,
+    "tipo": "pontos",
+    "valor": 140,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_3.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "lch-sao-bernardo-do-campo-noturno",
+    "ingresso": 2026,
+    "chamada": 4,
+    "tipo": "pontos",
+    "valor": 140,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_4.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "lcne-santo-andre-matutino",
+    "ingresso": 2026,
+    "chamada": 6,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_6.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "lcne-santo-andre-noturno",
+    "ingresso": 2026,
+    "chamada": 4,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_4.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "leila-santo-andre-matutino",
+    "ingresso": 2026,
+    "chamada": 2,
+    "tipo": "pontos",
+    "valor": 200,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_2.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  },
+  {
+    "cursoId": "leila-santo-andre-noturno",
+    "ingresso": 2026,
+    "chamada": 2,
+    "tipo": "pontos",
+    "valor": 140,
+    "fonte": {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_vagas_olimpicas_convocados_chamada_2.pdf",
+      "pagina": "pontos pela classificação geral final",
+      "oficial": true
+    }
+  }
+]

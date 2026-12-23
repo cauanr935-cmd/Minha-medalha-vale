@@ -1,0 +1,1964 @@
+{
+  "universidadeId": "ufabc",
+  "ingresso": 2026,
+  "estrategia": "melhor",
+  "anosAceitos": {
+    "de": 2023,
+    "ate": 2025
+  },
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "maxCursos": 4,
+  "maxPremiacoes": 6,
+  "inscricao": {
+    "abre": "2026-01-12T16:00-03:00",
+    "fecha": "2026-02-10T23:59-03:00",
+    "url": "https://prograd.ufabc.edu.br/vagas-olimpicas-principal"
+  },
+  "tabelas": {
+    "geral": {
+      "ouro": 200,
+      "prata": 170,
+      "bronze": 140
+    }
+  },
+  "desempate": [
+    "bônus de 30% nas premiações conquistadas enquanto estudava em escola pública",
+    "soma de todas as premiações (com esse bônus)",
+    "maior idade"
+  ],
+  "desempateEscolaPublica": true,
+  "cursos": [
+    {
+      "id": "bct-santo-andre-matutino",
+      "nome": "Bacharelado em Ciência e Tecnologia (BC&T)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Matutino",
+      "area": "interdisciplinar",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "bct-santo-andre-noturno",
+      "nome": "Bacharelado em Ciência e Tecnologia (BC&T)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Noturno",
+      "area": "interdisciplinar",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "bct-sao-bernardo-do-campo-matutino",
+      "nome": "Bacharelado em Ciência e Tecnologia (BC&T)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Matutino",
+      "area": "interdisciplinar",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "bct-sao-bernardo-do-campo-noturno",
+      "nome": "Bacharelado em Ciência e Tecnologia (BC&T)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Noturno",
+      "area": "interdisciplinar",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "bch-sao-bernardo-do-campo-matutino",
+      "nome": "Bacharelado em Ciências e Humanidades (BC&H)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Matutino",
+      "area": "humanas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "bch-sao-bernardo-do-campo-noturno",
+      "nome": "Bacharelado em Ciências e Humanidades (BC&H)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Noturno",
+      "area": "humanas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "lcne-santo-andre-matutino",
+      "nome": "Licenciatura em Ciências Naturais e Exatas (LCNE)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Matutino",
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "lcne-santo-andre-noturno",
+      "nome": "Licenciatura em Ciências Naturais e Exatas (LCNE)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Noturno",
+      "area": "exatas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "lch-sao-bernardo-do-campo-matutino",
+      "nome": "Licenciatura em Ciências Humanas (LCH)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Matutino",
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "lch-sao-bernardo-do-campo-noturno",
+      "nome": "Licenciatura em Ciências Humanas (LCH)",
+      "campus": "São Bernardo do Campo",
+      "cidade": "São Bernardo do Campo",
+      "turno": "Noturno",
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "leila-santo-andre-matutino",
+      "nome": "Licenciatura em Educação das Infâncias, Linguagens e Artes (LEILA)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Matutino",
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    },
+    {
+      "id": "leila-santo-andre-noturno",
+      "nome": "Licenciatura em Educação das Infâncias, Linguagens e Artes (LEILA)",
+      "campus": "Santo André",
+      "cidade": "Santo André",
+      "turno": "Noturno",
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "cjpjm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipo-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "obs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "tfm",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "ciiacom",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "quimeninas",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "geral"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "geral"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_ingresso_vagas_olimpicas_2026.pdf",
+      "pagina": "Edital nº 58/2025: itens 1 a 5",
+      "oficial": true
+    },
+    {
+      "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-i.pdf",
+      "pagina": "Anexo I (vagas)",
+      "oficial": true
+    },
+    {
+      "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-ii.pdf",
+      "pagina": "Anexo II (olimpíadas)",
+      "oficial": true
+    },
+    {
+      "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-iii.pdf",
+      "pagina": "Anexo III (pontos)",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

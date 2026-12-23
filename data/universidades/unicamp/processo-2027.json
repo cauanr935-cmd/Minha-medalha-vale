@@ -1,0 +1,2607 @@
+{
+  "universidadeId": "unicamp",
+  "ingresso": 2027,
+  "estrategia": "uma_por_opcao",
+  "anosAceitos": {
+    "de": 2025,
+    "ate": 2026
+  },
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": false,
+  "maxCursos": 2,
+  "inscricao": {
+    "abre": "2026-12-01T09:00-03:00",
+    "fecha": "2027-01-08T17:00-03:00",
+    "url": "https://www.comvest.unicamp.br"
+  },
+  "tabelas": {
+    "brasileira": {
+      "ouro": 200,
+      "prata": 170,
+      "bronze": 140
+    },
+    "brasileira-ouro-prata": {
+      "ouro": 200,
+      "prata": 170
+    },
+    "escola-publica": {
+      "ouro": 100,
+      "prata": 85,
+      "bronze": 70
+    },
+    "escola-publica-ouro-prata": {
+      "ouro": 100,
+      "prata": 85
+    },
+    "afim": {
+      "ouro": 100,
+      "prata": 85,
+      "bronze": 70
+    },
+    "afim-ouro-prata": {
+      "ouro": 100,
+      "prata": 85
+    },
+    "iberoamericana": {
+      "ouro": 400,
+      "prata": 340,
+      "bronze": 280,
+      "participacao": 240
+    },
+    "internacional": {
+      "ouro": 600,
+      "prata": 510,
+      "bronze": 420,
+      "participacao": 360
+    },
+    "a-confirmar": {}
+  },
+  "desempate": [
+    "prioridade da olimpíada no curso",
+    "nota de Linguagens no Enem 2026",
+    "nota de Matemática",
+    "nota de Ciências da Natureza",
+    "nota de Ciências Humanas",
+    "maior idade"
+  ],
+  "cursos": [
+    {
+      "id": "administracao-noturno",
+      "nome": "Administração",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Noturno",
+      "area": "sociais",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 5
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica-noturno",
+      "nome": "Administração Pública",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Noturno",
+      "area": "sociais",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "ciencia-da-computacao-noturno",
+      "nome": "Ciência da Computação",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "computacao",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "afim",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 10
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas-licenciatura-noturno",
+      "nome": "Ciências Biológicas - Licenciatura",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "biologicas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "afim",
+          "prioridade": 14
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas-integral",
+      "nome": "Ciências Biológicas",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "biologicas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "afim",
+          "prioridade": 14
+        }
+      ]
+    },
+    {
+      "id": "ciencias-do-esporte-integral",
+      "nome": "Ciências do Esporte",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "saude",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "pe",
+          "tabela": "a-confirmar",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "jj",
+          "tabela": "a-confirmar",
+          "prioridade": 2
+        }
+      ]
+    },
+    {
+      "id": "engenharia-fisica-fisica-fisica-medica-e-biomedica-matematic",
+      "nome": "Engenharia Física / Física / Física Médica e Biomédica / Matemática / Matemática Aplicada e Computacional",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "exatas",
+      "vagas": 15,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "afim",
+          "prioridade": 15
+        }
+      ]
+    },
+    {
+      "id": "enfermagem-integral",
+      "nome": "Enfermagem",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "saude",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obc",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 2
+        }
+      ]
+    },
+    {
+      "id": "engenharia-agricola-integral",
+      "nome": "Engenharia Agrícola",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "agrarias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 11
+        }
+      ]
+    },
+    {
+      "id": "engenharia-ambiental-noturno",
+      "nome": "Engenharia Ambiental",
+      "campus": "Faculdade de Tecnologia",
+      "cidade": "Limeira",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 12
+        }
+      ]
+    },
+    {
+      "id": "engenharia-civil-integral",
+      "nome": "Engenharia Civil",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "afim",
+          "prioridade": 15
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-alimentos-integral",
+      "nome": "Engenharia de Alimentos",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 15
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 16
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-alimentos-noturno",
+      "nome": "Engenharia de Alimentos",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 15
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 16
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-computacao-integral",
+      "nome": "Engenharia de Computação",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "computacao",
+      "vagas": 9,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "afim",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 10
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-controle-e-automacao-noturno",
+      "nome": "Engenharia de Controle e Automação",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 13
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-manufatura-integral",
+      "nome": "Engenharia de Manufatura",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 4
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-producao-integral",
+      "nome": "Engenharia de Produção",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 4
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-telecomunicacoes-integral",
+      "nome": "Engenharia de Telecomunicações",
+      "campus": "Faculdade de Tecnologia",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 15
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "afim",
+          "prioridade": 16
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-transportes-noturno",
+      "nome": "Engenharia de Transportes",
+      "campus": "Faculdade de Tecnologia",
+      "cidade": "Limeira",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        }
+      ]
+    },
+    {
+      "id": "engenharia-eletrica-integral",
+      "nome": "Engenharia Elétrica",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 7,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "afim",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "afim",
+          "prioridade": 15
+        }
+      ]
+    },
+    {
+      "id": "engenharia-eletrica-noturno",
+      "nome": "Engenharia Elétrica",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "afim",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "afim",
+          "prioridade": 15
+        }
+      ]
+    },
+    {
+      "id": "engenharia-mecanica-integral",
+      "nome": "Engenharia Mecânica",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 7,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "afim",
+          "prioridade": 13
+        }
+      ]
+    },
+    {
+      "id": "engenharia-quimica-integral",
+      "nome": "Engenharia Química",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        }
+      ]
+    },
+    {
+      "id": "engenharia-quimica-noturno",
+      "nome": "Engenharia Química",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 10
+        }
+      ]
+    },
+    {
+      "id": "estatistica-integral",
+      "nome": "Estatística",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "exatas",
+      "vagas": 7,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 13
+        }
+      ]
+    },
+    {
+      "id": "estudos-literarios-integral",
+      "nome": "Estudos Literários",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "linguagens-artes",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 15
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 16
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 17
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 18
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 19
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 20
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica-ouro-prata",
+          "prioridade": 21
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 22
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 23
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "afim-ouro-prata",
+          "prioridade": 24
+        }
+      ]
+    },
+    {
+      "id": "farmacia-integral",
+      "nome": "Farmácia",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "saude",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 14
+        }
+      ]
+    },
+    {
+      "id": "fisica-licenciatura-noturno",
+      "nome": "Física - Licenciatura",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "exatas",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "afim",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "afim",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "afim",
+          "prioridade": 15
+        }
+      ]
+    },
+    {
+      "id": "geologia-integral",
+      "nome": "Geologia",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "exatas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 14
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 15
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 16
+        }
+      ]
+    },
+    {
+      "id": "historia-integral",
+      "nome": "História",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "humanas",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira-ouro-prata",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "id": "letras-licenciatura-integral",
+      "nome": "Letras - Licenciatura",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira",
+          "prioridade": 2
+        }
+      ]
+    },
+    {
+      "id": "letras-licenciatura-noturno",
+      "nome": "Letras - Licenciatura",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira",
+          "prioridade": 2
+        }
+      ]
+    },
+    {
+      "id": "linguistica-integral",
+      "nome": "Linguística",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "linguagens-artes",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 3
+        }
+      ]
+    },
+    {
+      "id": "matematica-licenciatura-noturno",
+      "nome": "Matemática - Licenciatura",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "exatas",
+      "vagas": 7,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 5
+        }
+      ]
+    },
+    {
+      "id": "nutricao-integral",
+      "nome": "Nutrição",
+      "campus": "Faculdade de Ciências Aplicadas",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "saude",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 3
+        }
+      ]
+    },
+    {
+      "id": "odontologia-integral",
+      "nome": "Odontologia",
+      "campus": "Piracicaba",
+      "cidade": "Piracicaba",
+      "turno": "Integral",
+      "area": "saude",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        }
+      ]
+    },
+    {
+      "id": "quimica-integral",
+      "nome": "Química",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Integral",
+      "area": "exatas",
+      "vagas": 7,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 9
+        }
+      ]
+    },
+    {
+      "id": "quimica-tecnologica-noturno",
+      "nome": "Química Tecnológica",
+      "campus": "Campinas",
+      "cidade": "Campinas",
+      "turno": "Noturno",
+      "area": "exatas",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 9
+        }
+      ]
+    },
+    {
+      "id": "sistemas-de-informacao-integral",
+      "nome": "Sistemas de Informação",
+      "campus": "Faculdade de Tecnologia",
+      "cidade": "Limeira",
+      "turno": "Integral",
+      "area": "computacao",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "afim",
+          "prioridade": 14
+        }
+      ]
+    },
+    {
+      "id": "tecnologia-em-analise-e-desenvolvimento-de-sistemas-noturno",
+      "nome": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+      "campus": "Faculdade de Tecnologia",
+      "cidade": "Limeira",
+      "turno": "Noturno",
+      "area": "computacao",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacional",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "a-confirmar",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 13
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "afim",
+          "prioridade": 14
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://www.pg.unicamp.br/norma/32458/0",
+      "pagina": "Deliberação CEPE-A-014/2026: arts. 1º a 8º, Anexos I a III",
+      "oficial": true
+    },
+    {
+      "url": "https://www.pg.unicamp.br/norma/32393/0",
+      "pagina": "Resolução GR-022/2026, Anexo III (campus dos cursos)",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}
