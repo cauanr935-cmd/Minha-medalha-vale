@@ -295,6 +295,7 @@ Use como ponto de partida. **Tudo precisa de conferência no documento oficial a
 - **Hospedagem:** Cloudflare, plano gratuito, com deploy a partir da branch principal.
 - **Medalhas salvas** em `localStorage`, com `try/catch` e botão "Apagar tudo". Se falhar, o site segue funcionando em memória.
 - **Métricas:** Cloudflare Web Analytics, sem cookies. O número de uso é o de visitas a `/resultado`. Nenhuma medalha é enviada, e a URL registrada não pode conter o fragmento.
+- **Resultado curto** (pedido do Cauã em 23/12/2026): até 8 cursos em destaque (inscrição aberta, maior faixa, prazo mais próximo, 2 por universidade quando há variedade; mínimo de 5) e o restante recolhido por universidade. Os filtros ficam na URL.
 - **Contador público** (pedido do Cauã em 23/12/2026): o rodapé mostra quantos aparelhos já acessaram, via GoatCounter (`GOATCOUNTER_URL`), sem cookies. Cada navegador é contado uma vez, por uma marca no `localStorage`. Só o caminho fixo `/aparelho` é enviado.
 - **Desempenho:** Lighthouse mobile de 95 ou mais em desempenho e acessibilidade. O JSON de uma universidade só carrega se for necessário.
 - **Licença:** MIT para o código e CC BY 4.0 para os dados.

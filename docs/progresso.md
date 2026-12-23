@@ -13,7 +13,7 @@
 | 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech, FGV, UENF, Inteli e Facens incluídas como rascunho (falta o Insper); cortes em pontos de UFC 2027 e UFABC 2026 |
 
 ## Pedido de 23/12: fases de melhoria
-Seis fases, uma branch por fase, parando para aprovação ao fim de cada uma. **Fase 1 (branch `fase-1`)**: URL de produção, `robots.txt`, USP sem pontos confirmados, prazos na página inicial e inscrições abertas primeiro no resultado. USP publicada pelo Cauã. Falta: aprovação e push. Próxima: Fase 2 (clareza da ferramenta).
+Seis fases, uma branch por fase, parando para aprovação ao fim de cada uma. **Fase 1 (branch `fase-1`)**: URL de produção, `robots.txt`, USP sem pontos confirmados, prazos na página inicial e inscrições abertas primeiro no resultado. USP publicada pelo Cauã. Falta: aprovação e push. **Fase 2 (branch `fase-2`)**: resultado com destaques e o resto recolhido, filtros na URL, "Sem nota de corte para comparar", nomes legíveis das tabelas, índices, página 404 e medalha da OBMEP de 2025. Falta: aprovação e push. Próxima: Fase 3 (plano de inscrição).
 
 ## O que só o Cauã pode fazer
 
