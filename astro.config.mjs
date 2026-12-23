@@ -7,7 +7,8 @@ import { defineConfig } from 'astro/config';
 if (existsSync('.env')) process.loadEnvFile('.env');
 
 export default defineConfig({
-  site: process.env.SITE_URL || 'http://localhost:4321',
+  // Endereço de produção: único lugar. SITE_URL substitui (outro domínio ou cópia do projeto).
+  site: process.env.SITE_URL || 'https://minha-medalha-vale.vercel.app',
   outDir: process.env.OUT_DIR || 'dist',
   integrations: [react(), sitemap()],
   vite: { plugins: [tailwindcss()] },
