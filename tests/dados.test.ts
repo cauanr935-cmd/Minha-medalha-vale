@@ -13,7 +13,7 @@ describe('dados reais', () => {
     ['usp', 233], ['ufc', 127], ['unicamp', 136], ['ufabc', 20], ['unesp', 461],
     ['ufcg', 70], ['impa-tech', 90], ['fgv-eppg', 35], ['fgv-eesp', 4],
     // 180 no edital; as 10 de Gestão Comercial ficam de fora (ver docs/divergencias.md).
-    ['ufms', 170],
+    ['ufms', 170], ['uenf', 41],
   ])('%s: a soma das vagas é a do edital (%i)', (id, total) => {
     expect(de(id).processo.cursos.reduce((s, c) => s + c.vagas!, 0)).toBe(total);
   });
@@ -23,7 +23,8 @@ describe('dados reais', () => {
   });
 
   it('um ouro na OBMEP abre cursos em todas as universidades, sem quebrar o motor', () => {
-    for (const d of dados.universidades) {
+    // O edital do Inteli não lista a OBMEP entre as olimpíadas aceitas.
+    for (const d of dados.universidades.filter((u) => u.universidade.id !== 'inteli')) {
       const r = avaliarProcesso(d.processo, [
         { id: 'm', olimpiadaId: 'obmep', ano: 2025, premio: 'ouro', ensinoMedio: true },
       ], d.cortes);

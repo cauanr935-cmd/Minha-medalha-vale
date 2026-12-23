@@ -1,0 +1,654 @@
+{
+  "universidadeId": "uenf",
+  "ingresso": 2027,
+  "estrategia": "uma_por_opcao",
+  "anosAceitos": {
+    "de": 2025,
+    "ate": 2026
+  },
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": true,
+  "maxCursos": 2,
+  "inscricao": {
+    "abre": "2026-10-19T00:00-03:00",
+    "fecha": "2026-11-15T23:00-03:00",
+    "url": "https://uenf.br/graduacao"
+  },
+  "tabelas": {
+    "escola-publica": {
+      "ouro": 100,
+      "prata": 85,
+      "bronze": 70,
+      "mencao": 40
+    },
+    "brasileira": {
+      "ouro": 200,
+      "prata": 170,
+      "bronze": 140,
+      "mencao": 100
+    },
+    "iberoamericana": {
+      "ouro": 400,
+      "prata": 340,
+      "bronze": 280,
+      "mencao": 240,
+      "participacao": 200
+    },
+    "internacional": {
+      "ouro": 600,
+      "prata": 510,
+      "bronze": 420,
+      "mencao": 360,
+      "participacao": 300
+    }
+  },
+  "desempate": [
+    "pontos da premiação com bônus pela prioridade da olimpíada no curso",
+    "maior pontuação na modalidade da olimpíada",
+    "bônus de 30% para premiação obtida em escola pública",
+    "maior média do histórico do ensino médio",
+    "soma das demais premiações",
+    "maior idade"
+  ],
+  "desempateEscolaPublica": true,
+  "cursos": [
+    {
+      "id": "administracao-publica",
+      "nome": "Administração Pública",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "sociais",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 3
+        }
+      ]
+    },
+    {
+      "id": "agronomia",
+      "nome": "Agronomia",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "agrarias",
+      "vagas": 3,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        }
+      ]
+    },
+    {
+      "id": "ciencias-biologicas",
+      "nome": "Ciências Biológicas (Bacharelado)",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "biologicas",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 3
+        }
+      ]
+    },
+    {
+      "id": "ciencia-da-computacao",
+      "nome": "Ciência da Computação",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "computacao",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obi",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacional",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "ciencias-sociais",
+      "nome": "Ciências Sociais",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "humanas",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obecon",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "of-sapientia",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "ipo",
+          "tabela": "internacional",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "engenharia-civil",
+      "nome": "Engenharia Civil",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "iberoamericana",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "iberoamericana",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oii",
+          "tabela": "iberoamericana",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacional",
+          "prioridade": 7
+        },
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacional",
+          "prioridade": 8
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacional",
+          "prioridade": 9
+        },
+        {
+          "olimpiadaId": "egoi",
+          "tabela": "internacional",
+          "prioridade": 10
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 11
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "brasileira",
+          "prioridade": 12
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 13
+        }
+      ]
+    },
+    {
+      "id": "engenharia-metalurgica",
+      "nome": "Engenharia Metalúrgica e de Materiais",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-alimentos",
+      "nome": "Engenharia de Alimentos",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-producao",
+      "nome": "Engenharia de Produção",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 5
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "nome": "Física (Licenciatura)",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 4,
+      "aceitas": [
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 6
+        }
+      ]
+    },
+    {
+      "id": "matematica",
+      "nome": "Matemática (Licenciatura)",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "exatas",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 4
+        }
+      ]
+    },
+    {
+      "id": "medicina-veterinaria",
+      "nome": "Medicina Veterinária",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "agrarias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obb",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obn",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 4
+        }
+      ]
+    },
+    {
+      "id": "pedagogia",
+      "nome": "Pedagogia (Licenciatura)",
+      "campus": "Campus Leonel Brizola",
+      "cidade": "Campos dos Goytacazes",
+      "turno": null,
+      "area": "humanas",
+      "vagas": 1,
+      "aceitas": [
+        {
+          "olimpiadaId": "obl",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "op",
+          "tabela": "brasileira",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 4
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-petroleo",
+      "nome": "Engenharia de Produção e Exploração de Petróleo",
+      "campus": "Campus Professor Carlos Alberto Dias",
+      "cidade": "Macaé",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 2,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 7
+        }
+      ]
+    },
+    {
+      "id": "engenharia-meteorologica",
+      "nome": "Engenharia Meteorológica",
+      "campus": "Campus Professor Carlos Alberto Dias",
+      "cidade": "Macaé",
+      "turno": null,
+      "area": "engenharias",
+      "vagas": 5,
+      "aceitas": [
+        {
+          "olimpiadaId": "obm",
+          "tabela": "brasileira",
+          "prioridade": 1
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "escola-publica",
+          "prioridade": 2
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "brasileira",
+          "prioridade": 3
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "brasileira",
+          "prioridade": 4
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "brasileira",
+          "prioridade": 5
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "brasileira",
+          "prioridade": 6
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "brasileira",
+          "prioridade": 7
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://uenf.br/portal/wp-content/uploads/2026/10/UENF-OLIMPICA-2027.pdf",
+      "pagina": "Edital UENF Olímpica nº 01/2026: arts. 6º a 10 e Anexos I a V",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

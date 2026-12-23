@@ -1319,5 +1319,181 @@
     ],
     "area": "linguagens",
     "abrangencia": "regional"
+  },
+  {
+    "id": "jacob-palis",
+    "sigla": "Jacob Palis",
+    "nome": "Competição Jacob Palis Jr. de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "oam",
+    "sigla": "OAM",
+    "nome": "Olimpíada Alagoana de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omeba",
+    "sigla": "OMEBA",
+    "nome": "Olimpíada de Matemática do Estado da Bahia",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omdf",
+    "sigla": "OMDF",
+    "nome": "Olimpíada de Matemática do Distrito Federal",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omeg",
+    "sigla": "OMEG",
+    "nome": "Olimpíada de Matemática do Estado de Goiás",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "omma",
+    "sigla": "OMMa",
+    "nome": "Olimpíada Maranhense de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "opm-pb",
+    "sigla": "OPM (PB)",
+    "nome": "Olimpíada Paraibana de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "oprm",
+    "sigla": "OPRM",
+    "nome": "Olimpíada Paranaense de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "opemat",
+    "sigla": "OPEMAT",
+    "nome": "Olimpíada Pernambucana de Matemática",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "orm-poa",
+    "sigla": "ORM Grande PoA",
+    "nome": "Olimpíada Regional de Matemática da Grande Porto Alegre",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "orm-sc",
+    "sigla": "ORM SC",
+    "nome": "Olimpíada Regional de Matemática de Santa Catarina",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "rioplatense",
+    "sigla": "Rioplatense",
+    "nome": "Olimpíada Matemática Rioplatense",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "internacional"
+  },
+  {
+    "id": "opf",
+    "sigla": "OPF",
+    "nome": "Olimpíada Paulista de Física",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "regional"
+  },
+  {
+    "id": "tvq",
+    "sigla": "TVQ",
+    "nome": "Torneio Virtual de Química",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obct",
+    "sigla": "OBCT",
+    "nome": "Olimpíada Brasileira de Ciências da Terra",
+    "apelidos": [],
+    "area": "ciencias",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "obt",
+    "sigla": "OBT",
+    "nome": "Olimpíada Brasileira de Tecnologia",
+    "apelidos": [],
+    "area": "outra",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "theorem",
+    "sigla": "Theorem",
+    "nome": "Theorem (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "matematica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "principia",
+    "sigla": "Principia",
+    "nome": "Principia (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "fisica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "celestia",
+    "sigla": "Celestia",
+    "nome": "Celestia (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "astronomia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "carbon",
+    "sigla": "Carbon",
+    "nome": "Carbon (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "quimica",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "species",
+    "sigla": "Species",
+    "nome": "Species (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "biologia",
+    "abrangencia": "nacional"
+  },
+  {
+    "id": "review",
+    "sigla": "Review",
+    "nome": "Review (olimpíada do Medalhei)",
+    "apelidos": [],
+    "area": "humanas",
+    "abrangencia": "nacional"
   }
 ]

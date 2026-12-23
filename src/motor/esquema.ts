@@ -74,6 +74,10 @@ export const Processo = z.strictObject({
   exigeMedalha: z.boolean(),
   maxCursos: z.number().int().positive(),
   maxPremiacoes: z.number().int().positive().optional(),
+  /** A medalha é só parte da seleção: o que mais o candidato precisa fazer (ou o que muda na vaga). */
+  outrasEtapas: z.array(z.string().min(1)).min(1).optional(),
+  /** Quando o edital não mede a medalha em pontos (Inteli: acertos equivalentes na prova). */
+  unidade: z.literal('acertos').optional(),
   /** De cada competição e edição, só a premiação de maior pontuação conta. */
   umaPorEdicao: z.boolean().optional(),
   inscricao: z.strictObject({ abre: instante.optional(), fecha: instante.optional(), url: z.url() }),

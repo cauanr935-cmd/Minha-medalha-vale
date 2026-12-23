@@ -4,6 +4,10 @@
   "estrategia": "melhor",
   "exigeEnsinoMedio": true,
   "exigeMedalha": true,
+  "outrasEtapas": [
+    "Depois da pontuação das medalhas há uma redação online.",
+    "A redação é eliminatória: faltar ou tirar zero elimina."
+  ],
   "inscricao": {
     "abre": "2026-07-27T00:00-03:00",
     "fecha": "2026-12-18T18:00-03:00",

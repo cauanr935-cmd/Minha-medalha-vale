@@ -29,7 +29,16 @@ O documento de pesquisa do Cauã ("Regras e Cortes") serviu de pista; os dados v
 | UFMS: 180 vagas | Gestão Comercial (10 vagas) não tem lista de olimpíadas no Anexo III e ficou de fora: 170 no site. |
 | Pesquisa: OMU, JJ e PE da Unicamp seriam "Brasileiras" | A Deliberação CEPE-A-014/2026 não classifica essas três. Continuam "a confirmar". |
 | Pesquisa: estimar faixas para USP, Unicamp e Unesp a partir de posições e cartilhas | Não implementado: contraria "nunca converter posição em pontos" e "nunca estimar dado". Depende de decisão do Cauã. |
+| UENF anuncia 43 vagas (37 + 6) | As tabelas dos Anexos II e III somam 41 (34 + 7). O site usa as tabelas. |
+| UENF: art. 7º exige medalha | O Anexo V também pontua honra ao mérito e participação. Cadastrado como "exige medalha"; conferir. |
+| Unifei teria vagas olímpicas | A própria Unifei informa que a modalidade foi extinta; o último processo foi para ingresso em 2024. Não incluir. |
+| UEPB (Edital 012/2026) | Publica vagas e pontos, mas não a lista de olimpíadas nem o grupo de afinidade (fator 1, 2 ou 3) de cada curso. Sem isso não há como calcular. Fora até ter a lista. A Resolução 015/2025 fala em uma única olimpíada; o edital soma. |
+| Spec: só vagas decididas pelas medalhas | A pedido do Cauã (23/12/2026), entram também seleções em que a medalha é uma parte (Inteli, Facens, IMPA Tech, FGV), com `outrasEtapas` destacado na tela. |
+| Facens: "até 5 bolsas" | A tabela de cursos mostra 5 vagas por curso. Vagas cadastradas como não informadas. |
 
 ## Ainda fora
-- Insper, Inteli e UniFacens: a via olímpica tem outras etapas e não usa tabela de pontos comparável.
-- UNIFEI, IFSULDEMINAS, UECE, UFAM: a pesquisa não achou edital 2027 de vagas olímpicas.
+- Insper: o site bloqueia acesso automático; salvar o edital em `fontes/insper/`.
+- UNIFEI: modalidade extinta.
+- UEPB: falta a lista de olimpíadas por curso (cpvo.prograd@setor.uepb.edu.br).
+- IFSULDEMINAS: o site bloqueia acesso automático; se houver edital, salvar em `fontes/ifsuldeminas/`.
+- UECE, UFAM: a pesquisa não achou edital de vagas olímpicas.

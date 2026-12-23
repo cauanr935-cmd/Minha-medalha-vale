@@ -1,0 +1,2496 @@
+{
+  "universidadeId": "facens",
+  "ingresso": 2026,
+  "estrategia": "soma",
+  "maxPremiacoes": 2,
+  "anosAceitos": null,
+  "exigeEnsinoMedio": true,
+  "exigeMedalha": false,
+  "maxCursos": 1,
+  "outrasEtapas": [
+    "As medalhas valem 70 e uma redação online vale 30.",
+    "O prêmio é uma bolsa de 25%, 50% ou 100% da mensalidade, não uma vaga em universidade gratuita. O edital fala em até 5 bolsas.",
+    "Só para quem concluiu o ensino médio no ano anterior ao ingresso."
+  ],
+  "inscricao": {
+    "abre": "2026-01-08T00:00-03:00",
+    "fecha": "2026-01-29T23:59-03:00",
+    "url": "https://facens.br/vagas-olimpicas/"
+  },
+  "tabelas": {
+    "internacionais": {
+      "ouro": 500,
+      "prata": 420,
+      "bronze": 340,
+      "mencao": 250,
+      "participacao": 200
+    },
+    "nacionais-1": {
+      "ouro": 200,
+      "prata": 160,
+      "bronze": 130,
+      "mencao": 100
+    },
+    "nacionais-2": {
+      "ouro": 100,
+      "prata": 80,
+      "bronze": 65,
+      "mencao": 50
+    },
+    "nacionais-3": {
+      "ouro": 50,
+      "prata": 40,
+      "bronze": 33,
+      "mencao": 25
+    }
+  },
+  "desempate": [
+    "histórico escolar do ensino médio"
+  ],
+  "cursos": [
+    {
+      "id": "ads-presencial",
+      "nome": "Análise e Desenvolvimento de Sistemas (presencial)",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "computacao",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "ads-ead",
+      "nome": "Análise e Desenvolvimento de Sistemas (a distância)",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": null,
+      "area": "computacao",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "ads-semipresencial",
+      "nome": "Análise e Desenvolvimento de Sistemas (semipresencial)",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": null,
+      "area": "computacao",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "arquitetura-e-urbanismo",
+      "nome": "Arquitetura e Urbanismo",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Matutino",
+      "area": "sociais",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-civil",
+      "nome": "Engenharia Civil",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-computacao",
+      "nome": "Engenharia de Computação",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-de-producao",
+      "nome": "Engenharia de Produção",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-eletrica",
+      "nome": "Engenharia Elétrica",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-mecanica",
+      "nome": "Engenharia Mecânica",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-mecatronica",
+      "nome": "Engenharia Mecatrônica",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "engenharia-quimica",
+      "nome": "Engenharia Química",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": "Noturno",
+      "area": "engenharias",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    },
+    {
+      "id": "gestao-da-ti",
+      "nome": "Gestão da Tecnologia da Informação (semipresencial)",
+      "campus": null,
+      "cidade": "Sorocaba",
+      "turno": null,
+      "area": "computacao",
+      "vagas": null,
+      "aceitas": [
+        {
+          "olimpiadaId": "imo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ipho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioi",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ibo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "icho",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ioaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "iypt",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "igeo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieso",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ieo",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "olaa",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oim",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oibf",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiab",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ciic",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "oiaq",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omcs",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "omaio",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "ric",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "rioplatense",
+          "tabela": "internacionais"
+        },
+        {
+          "olimpiadaId": "obm",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obf",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obq",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obc",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "onhb",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obg",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "iypt-br",
+          "tabela": "nacionais-1"
+        },
+        {
+          "olimpiadaId": "obmep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opm",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "omu",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "theorem",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obfep",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "opf",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "principia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "celestia",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "carbon",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "tvq",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obi",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "obct",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "species",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "review",
+          "tabela": "nacionais-2"
+        },
+        {
+          "olimpiadaId": "oba",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obt",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "obr",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "canguru",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "onc",
+          "tabela": "nacionais-3"
+        },
+        {
+          "olimpiadaId": "mobfog",
+          "tabela": "nacionais-3"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "url": "https://facens.br/wp-content/uploads/2026/01/Edital-Vagas-Olimpicas-20261.pdf",
+      "pagina": "Edital 01/2026: itens 3 a 9 e Anexo I",
+      "oficial": true
+    }
+  ],
+  "status": "rascunho"
+}

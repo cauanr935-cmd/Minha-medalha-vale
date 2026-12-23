@@ -5,7 +5,7 @@ import type { Indice } from '../lib/modelo';
 import type { Avaliada } from '../lib/resumo';
 import type { Curso, Fonte, Olimpiada } from '../motor/esquema';
 import {
-  avisoEditalAntigo, frase, fraseEscolaPublica, NOME_ESTRATEGIA, NOME_FAIXA, NOME_MOTIVO, num,
+  avisoEditalAntigo, frase, fraseEscolaPublica, NOME_ESTRATEGIA, NOME_FAIXA, NOME_MOTIVO, num, pts, TITULO_OUTRAS_ETAPAS,
 } from '../motor/textos';
 import type { Faixa, Medalha, ResultadoCurso } from '../motor/tipos';
 import { rotulo } from './Medalha';
@@ -20,6 +20,15 @@ export const COR_FAIXA: Record<Faixa, string> = {
 };
 
 export const dataBr = (dia: string) => dia.split('-').reverse().join('/');
+
+export function OutrasEtapas({ etapas }: { etapas: string[] }) {
+  return (
+    <div className="rounded-xl border-2 border-dashed border-[#ffd84d] p-3 text-sm">
+      <p className="font-bold text-[#ffd84d]">{TITULO_OUTRAS_ETAPAS}</p>
+      <ul className="list-disc pl-5">{etapas.map((e) => <li key={e}>{e}</li>)}</ul>
+    </div>
+  );
+}
 
 export function LinkFonte({ fonte, children }: { fonte: Fonte; children: React.ReactNode }) {
   return (
@@ -66,6 +75,9 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
       <p className="text-sm text-suave">
         {lugar || 'Cidade e turno não informados'} · {curso.vagas === null ? 'vagas não informadas' : `${curso.vagas} ${curso.vagas === 1 ? 'vaga' : 'vagas'}`}
       </p>
+      {processo.outrasEtapas && (
+        <p className="mt-1 text-sm font-bold text-[#ffd84d]">+ outras etapas além da medalha</p>
+      )}
       <p className="mt-2">{frase(processo, r)}</p>
       <details className="mt-2" onToggle={(e) => setAberta(e.currentTarget.open)}>
         <summary className="cursor-pointer font-bold">Ver a conta<span className="sr-only">: {curso.nome}</span></summary>
@@ -76,9 +88,9 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
               <div>
                 <p className="font-bold">Medalhas na conta</p>
                 <ul className="list-disc pl-5">
-                  {r.usadas.map((p) => <li key={p.medalha.id}>{nome(p.medalha)}: {num(p.pontos)} pontos</li>)}
+                  {r.usadas.map((p) => <li key={p.medalha.id}>{nome(p.medalha)}: {pts(p.pontos, processo.unidade)}</li>)}
                 </ul>
-                {r.pontos !== null && <p>Total: <strong>{num(r.pontos)} pontos</strong></p>}
+                {r.pontos !== null && <p>Total: <strong>{pts(r.pontos, processo.unidade)}</strong></p>}
               </div>
             )}
             {r.reservas.length > 0 && (
@@ -89,6 +101,7 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
                 {excluidas.map((e) => <li key={e.medalha.id}>{nome(e.medalha)} não conta: {NOME_MOTIVO[e.motivo]}.</li>)}
               </ul>
             )}
+            {processo.outrasEtapas && <OutrasEtapas etapas={processo.outrasEtapas} />}
             <div>
               <p className="font-bold">Regra aplicada</p>
               <p>

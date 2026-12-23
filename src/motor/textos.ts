@@ -24,7 +24,10 @@ export const NOME_MOTIVO: Record<Motivo, string> = {
 };
 
 export const num = (n: number) => n.toLocaleString('pt-BR');
-const pts = (n: number) => `${num(n)} ${n === 1 ? 'ponto' : 'pontos'}`;
+export const pts = (n: number, unidade: Processo['unidade'] | 'pontos' = 'pontos') =>
+  `${num(n)} ${n === 1 ? unidade.slice(0, -1) : unidade}`;
+
+export const TITULO_OUTRAS_ETAPAS = 'A medalha é só uma parte da seleção';
 
 export const avisoEditalAntigo = (ingresso: number, ciclo: number) =>
   `Estimativa baseada no edital de ${ingresso}. O de ${ciclo} ainda não está aqui e pode mudar.`;
@@ -44,7 +47,8 @@ export function textoRequisito(r: Requisito): string {
 }
 
 function voce(processo: Processo, pontos: number): string {
-  return processo.estrategia === 'soma' ? `você soma ${pts(pontos)}` : `sua melhor premiação vale ${pts(pontos)}`;
+  const v = processo.unidade === 'acertos' ? `${pts(pontos, 'acertos')} na prova` : pts(pontos);
+  return processo.estrategia === 'soma' ? `você soma ${v}` : `sua melhor premiação vale ${v}`;
 }
 
 /** A frase curta do cartão de curso, com o porquê da faixa. */
@@ -53,7 +57,8 @@ export function frase(processo: Processo, r: ResultadoCurso): string {
   const pontos = r.pontos!;
   if (r.faixa === 'pode-concorrer') {
     const v = voce(processo, pontos);
-    const base = `Você cumpre os requisitos. ${v[0]!.toUpperCase()}${v.slice(1)}, mas não temos corte em pontos para comparar.`;
+    const inicioBase = processo.outrasEtapas ? 'Sua premiação conta, mas há outras etapas.' : 'Você cumpre os requisitos.';
+    const base = `${inicioBase} ${v[0]!.toUpperCase()}${v.slice(1)}, mas não temos corte em pontos para comparar.`;
     const p = r.posicoes[0];
     return p ? `${base} Em ${p.ingresso}, a lista andou até o ${num(p.valor)}º colocado.` : base;
   }

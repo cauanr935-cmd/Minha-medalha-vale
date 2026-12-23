@@ -6,7 +6,7 @@ import { periodo } from '../../lib/inscricao';
 import { CICLO_ATUAL } from '../../motor/config';
 import { PREMIOS } from '../../motor/esquema';
 import { janelaDeAnos } from '../../motor/calcular';
-import { avisoEditalAntigo, NOME_ESTRATEGIA, NOME_PREMIO, num } from '../../motor/textos';
+import { avisoEditalAntigo, NOME_ESTRATEGIA, NOME_PREMIO, num, TITULO_OUTRAS_ETAPAS } from '../../motor/textos';
 
 export function getStaticPaths() {
   const s = carregarSite();
@@ -29,6 +29,12 @@ const contato = process.env.CONTATO_URL;
   <h1 class="text-3xl">Vagas olímpicas na {u.sigla}</h1>
   <p>{u.nome}. Edital de {p.ingresso}. <a href={u.site}>Site oficial</a>.</p>
   {antigo && <p class="my-3 rounded-xl bg-[#ffd84d] p-3 font-bold text-noite">{avisoEditalAntigo(p.ingresso, CICLO_ATUAL)}</p>}
+  {p.outrasEtapas && (
+    <div class="my-3 rounded-xl border-2 border-dashed border-[#ffd84d] p-3">
+      <h2 class="text-lg text-[#ffd84d]">{TITULO_OUTRAS_ETAPAS}</h2>
+      <ul class="list-disc pl-5">{p.outrasEtapas.map((e) => <li>{e}</li>)}</ul>
+    </div>
+  )}
 
   <h2 class="mt-6 text-xl">Datas</h2>
   {antigo
@@ -45,7 +51,7 @@ const contato = process.env.CONTATO_URL;
     <li>Desempate, nesta ordem: {p.desempate.join('; ')}.</li>
   </ul>
 
-  <h2 class="mt-6 text-xl">Pontos</h2>
+  <h2 class="mt-6 text-xl">{p.unidade === 'acertos' ? 'Acertos equivalentes na prova' : 'Pontos'}</h2>
   <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
     <table class="w-full text-sm">
       <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>

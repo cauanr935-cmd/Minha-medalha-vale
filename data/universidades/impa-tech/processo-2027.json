@@ -6,6 +6,10 @@
   "exigeEnsinoMedio": true,
   "exigeMedalha": true,
   "maxCursos": 2,
+  "outrasEtapas": [
+    "As medalhas servem para a 1ª fase.",
+    "2ª fase: atividades em grupo e individuais, online e ao vivo, avaliadas por uma banca do IMPA (até 3 horas)."
+  ],
   "inscricao": {
     "abre": "2026-11-03T09:00-03:00",
     "fecha": "2026-12-23T12:00-03:00",

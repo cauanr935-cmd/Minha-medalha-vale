@@ -27,6 +27,8 @@ Estas proibições valem para a v1 e para qualquer versão futura, salvo decisã
 ### Fora da v1 (ideias para depois)
 Planejador de medalhas para 1º e 2º ano, calendário de olimpíadas, mural de oportunidades, treino de questões, alertas de edital, outros idiomas. Não crie telas, rotas ou código de preparação para isso.
 
+**Medalha como parte da seleção** (pedido do Cauã em 23/12/2026): entram também instituições em que a medalha é só uma etapa. O campo `outrasEtapas` lista o resto e aparece em destaque no cartão do curso e na página da universidade. `unidade: "acertos"` vale para editais que não usam pontos (Inteli).
+
 ## 2. Fatos do domínio que definem a arquitetura
 
 Cada universidade tem uma regra diferente. **Não existe uma fórmula única.** O motor precisa ser guiado por dados.

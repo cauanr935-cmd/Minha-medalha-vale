@@ -10,7 +10,7 @@
 | 4. Lançamento | **depende do Cauã** | — |
 | 5. Compartilhamento e páginas | pronta | Playwright (link, imagem 1080×1920, páginas, sitemap) |
 | 6. Comunidade | pronta, faltam dados do GitHub | exemplo do guia validado por teste |
-| 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech e FGV incluídas como rascunho; cortes em pontos de UFC 2027 e UFABC 2026 |
+| 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech, FGV, UENF, Inteli e Facens incluídas como rascunho (falta o Insper); cortes em pontos de UFC 2027 e UFABC 2026 |
 
 ## O que só o Cauã pode fazer
 
@@ -26,12 +26,13 @@
 6. Criar o projeto na Cloudflare, definir `SITE_URL` e `CF_ANALYTICS_TOKEN`.
 
 ### Documentos que o acesso automático não alcança
+- UEPB: pedir à CPVO (cpvo.prograd@setor.uepb.edu.br) a lista de olimpíadas por curso e o grupo de cada uma.
+- IFSULDEMINAS: se houver edital de vagas olímpicas, salvar em `fontes/ifsuldeminas/`.
 - Histórico de posições da Unicamp (site da Comvest): salvar em `fontes/unicamp/`.
 - Tabela de pontos da USP, se só estiver no jornal.usp.br ou em documento interno.
 
 ### Próximos passos possíveis
 - Cortes da UFMS 2026 (resultado final, Edital 93/2026, em ingresso.ufms.br): guardar só o corte por curso.
-- Avisar na tela quando há outra etapa além das medalhas (FGV: redação; IMPA Tech: entrevistas).
 
 ## Pendências técnicas
 - `npm audit` acusa 6 alertas em dependências do Astro usadas só no build. A correção automática rebaixaria o Astro para a versão 5; aguardar atualização.
