@@ -335,7 +335,7 @@ function Bloco({ faixa, a, cursos, indice, ciclo, porId, quadro }: {
   const visiveis = todos ? cursos : cursos.slice(0, 8);
   return (
     <section aria-labelledby={id}>
-      <h4 id={id} className="text-lg">{universidade.sigla}</h4>
+      <h4 id={id} className="font-titulo text-lg font-bold">{universidade.sigla}</h4>
       <p className="font-bold">{situacao.texto}</p>
       {situacao.anterior && <p className="text-sm">{situacao.anterior}</p>}
       <p className="text-sm">

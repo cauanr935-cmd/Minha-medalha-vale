@@ -5,7 +5,7 @@ import type { Indice } from '../lib/modelo';
 import type { Avaliada } from '../lib/resumo';
 import type { Curso, Fonte, Olimpiada } from '../motor/esquema';
 import {
-  avisoEditalAntigo, frase, fraseEscolaPublica, minimoSemPontos, NOME_ESTRATEGIA, NOME_FAIXA, NOME_MOTIVO, num, pts, SEM_PONTOS, TITULO_OUTRAS_ETAPAS,
+  avisoEditalAntigo, frase, fraseEscolaPublica, minimoSemPontos, NOME_ESTRATEGIA, NOME_FAIXA, NOME_MOTIVO, num, pts, semPontosEm, TITULO_OUTRAS_ETAPAS,
 } from '../motor/textos';
 import type { Faixa, Medalha, ResultadoCurso } from '../motor/tipos';
 import { rotulo } from './Medalha';
@@ -109,7 +109,7 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
             <div>
               <p className="font-bold">Regra aplicada</p>
               <p>
-                {semPontos ? `A ${universidade.sigla}: ${SEM_PONTOS}` : NOME_ESTRATEGIA[processo.estrategia]}{' '}
+                {semPontos ? semPontosEm(universidade.sigla) : NOME_ESTRATEGIA[processo.estrategia]}{' '}
                 {resultado.janela ? `Anos aceitos: ${resultado.janela.de} a ${resultado.janela.ate}.` : 'O edital não limita o ano.'}
                 {processo.exigeEnsinoMedio && ' Só valem premiações do ensino médio.'}
                 {processo.exigeMedalha && ' É preciso ao menos uma medalha de ouro, prata ou bronze.'}

@@ -79,7 +79,7 @@ describe('prazos no fuso de São Paulo', () => {
 
   it('não inventa horário que o edital não dá', () => {
     const sem = { ...p, inscricao: { ...p.inscricao, fecha: '2027-02-13T23:59-03:00', horarioNaoInformado: true } };
-    expect(prazoRestante(sem, em('2027-02-13T10:00-03:00'))).toBe('Termina hoje, (o edital não informa o horário)');
+    expect(prazoRestante(sem, em('2027-02-13T10:00-03:00'))).toBe('Termina hoje (o edital não informa o horário)');
   });
 
   it('abertura', () => {

@@ -2,11 +2,11 @@
 import { carregarSite } from '../../dados/carregar';
 import Base from '../../layouts/Base.astro';
 import { linkDeIssue } from '../../lib/correcao';
-import { periodo } from '../../lib/inscricao';
+import { horarioLimite, periodo } from '../../lib/inscricao';
 import { CICLO_ATUAL } from '../../motor/config';
 import { PREMIOS } from '../../motor/esquema';
 import { janelaDeAnos } from '../../motor/calcular';
-import { avisoEditalAntigo, NOME_ESTRATEGIA, SEM_PONTOS, NOME_PREMIO, num, TITULO_OUTRAS_ETAPAS } from '../../motor/textos';
+import { avisoEditalAntigo, NOME_ESTRATEGIA, semPontosEm, NOME_PREMIO, num, TITULO_OUTRAS_ETAPAS } from '../../motor/textos';
 
 export function getStaticPaths() {
   const s = carregarSite();
@@ -40,6 +40,7 @@ const contato = process.env.CONTATO_URL;
   {antigo
     ? <p>Data de inscrição ainda não publicada. No ano passado foi de {periodo(p)}.</p>
     : <p>Inscrições: {periodo(p)}. <a href={p.inscricao.url}>Página oficial de inscrição</a>.</p>}
+  {!antigo && horarioLimite(p) && <p>No último dia, as inscrições fecham às {horarioLimite(p)}.</p>}
 
   <h2 class="mt-6 text-xl">Regras</h2>
   <ul class="list-disc pl-5">
@@ -54,7 +55,7 @@ const contato = process.env.CONTATO_URL;
   {p.pontuacaoConfirmada === false ? (
     <>
       <h2 class="mt-6 text-xl">Pontos</h2>
-      <p>A {u.sigla}: {SEM_PONTOS} Alguns cursos pedem uma pontuação mínima, que aparece na lista de cursos.</p>
+      <p>{semPontosEm(u.sigla)} Alguns cursos pedem uma pontuação mínima, que aparece na lista de cursos.</p>
     </>
   ) : (
     <>

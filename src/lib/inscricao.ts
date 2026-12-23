@@ -31,15 +31,19 @@ export function estadoDaInscricao(p: Datas, ciclo: number, agora = new Date()): 
 }
 
 const ateQuando = (p: Datas) =>
-  p.inscricao.horarioNaoInformado ? '(o edital não informa o horário)' : `às ${hora(p.inscricao.fecha!)}`;
+  p.inscricao.horarioNaoInformado ? ' (o edital não informa o horário)' : `, às ${hora(p.inscricao.fecha!)}`;
+
+/** Horário limite do último dia; null se o edital não informa. */
+export const horarioLimite = (p: Datas) =>
+  p.inscricao.fecha && !p.inscricao.horarioNaoInformado ? hora(p.inscricao.fecha) : null;
 
 /** Contagem regressiva de uma inscrição aberta: "Termina hoje, às 17h". */
 export function prazoRestante(p: Datas, agora = new Date()): string {
   const fecha = p.inscricao.fecha!;
   const dias = diasAte(fecha, agora);
-  if (dias === 0) return `Termina hoje, ${ateQuando(p)}`;
-  if (dias === 1) return `Termina amanhã, ${fmt(fecha, false)}, ${ateQuando(p)}`;
-  return `Faltam ${dias} dias: até ${fmt(fecha, false)}, ${ateQuando(p)}`;
+  if (dias === 0) return `Termina hoje${ateQuando(p)}`;
+  if (dias === 1) return `Termina amanhã, ${fmt(fecha, false)}${ateQuando(p)}`;
+  return `Faltam ${dias} dias: até ${fmt(fecha, false)}${ateQuando(p)}`;
 }
 
 /** Quando abre uma inscrição futura. Meia-noite não é anunciada como horário. */

@@ -27,7 +27,7 @@ export const num = (n: number) => n.toLocaleString('pt-BR');
 export const pts = (n: number, unidade: Processo['unidade'] | 'pontos' = 'pontos') =>
   `${num(n)} ${n === 1 ? unidade.slice(0, -1) : unidade}`;
 
-export const SEM_PONTOS = 'ainda não confirmamos quantos pontos cada medalha vale aqui.';
+export const semPontosEm = (sigla: string) => `Ainda não confirmamos quantos pontos cada medalha vale na ${sigla}.`;
 
 /** Aviso do mínimo que não dá para conferir sem a tabela de pontos. */
 export const minimoSemPontos = (minimo: number) => `O curso exige no mínimo ${pts(minimo)}: confira no edital se você alcança.`;
@@ -60,7 +60,7 @@ function voce(processo: Processo, pontos: number): string {
 export function frase(processo: Processo, r: ResultadoCurso): string {
   if (r.faixa === 'nao-elegivel') return r.requisitos.map(textoRequisito).join(' ');
   if (processo.pontuacaoConfirmada === false) {
-    return `Sua medalha é de uma olimpíada aceita, mas ${SEM_PONTOS}`;
+    return 'Sua medalha é de uma olimpíada aceita, mas ainda não confirmamos quantos pontos ela vale aqui.';
   }
   const pontos = r.pontos!;
   if (r.faixa === 'pode-concorrer') {
