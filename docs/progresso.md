@@ -12,6 +12,9 @@
 | 6. Comunidade | pronta, faltam dados do GitHub | exemplo do guia validado por teste |
 | 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech, FGV, UENF, Inteli e Facens incluídas como rascunho (falta o Insper); cortes em pontos de UFC 2027 e UFABC 2026 |
 
+## Pedido de 23/12: fases de melhoria
+Seis fases, uma branch por fase, parando para aprovação ao fim de cada uma. **Fase 1 (branch `fase-1`)**: URL de produção, `robots.txt`, USP sem pontos confirmados, prazos na página inicial e inscrições abertas primeiro no resultado. Falta: aprovação, push e conferência da USP. Próxima: Fase 2 (clareza da ferramenta).
+
 ## O que só o Cauã pode fazer
 
 ### Antes de publicar (prazos: Unesp 03/01, Unicamp 08/01, USP 15/01/2027)
