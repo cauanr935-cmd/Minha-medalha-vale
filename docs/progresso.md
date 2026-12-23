@@ -5,7 +5,7 @@
 | Etapa | Situação | Como foi verificada |
 |---|---|---|
 | 1. Motor e esquema | pronta | os 14 testes obrigatórios e casos de borda |
-| 2. Dados (13 processos) | 12 conferidos e publicados pelo Cauã em 23/12; **falta a USP** (fonte não oficial) | validação Zod; soma de vagas igual à dos editais |
+| 2. Dados (13 processos) | 13 conferidos e publicados pelo Cauã em 23/12; a USP sem pontos por medalha (não confirmados) | validação Zod; soma de vagas igual à dos editais |
 | 3. Quadro e resultado | pronta | Playwright em 360 px e desktop; axe |
 | 4. Lançamento | **depende do Cauã** | — |
 | 5. Compartilhamento e páginas | pronta | Playwright (link, imagem 1080×1920, páginas, sitemap) |
@@ -13,7 +13,7 @@
 | 7. Mais universidades e cortes | parcial | UFMS, UFCG, IMPA Tech, FGV, UENF, Inteli e Facens incluídas como rascunho (falta o Insper); cortes em pontos de UFC 2027 e UFABC 2026 |
 
 ## Pedido de 23/12: fases de melhoria
-Seis fases, uma branch por fase, parando para aprovação ao fim de cada uma. **Fase 1 (branch `fase-1`)**: URL de produção, `robots.txt`, USP sem pontos confirmados, prazos na página inicial e inscrições abertas primeiro no resultado. Falta: aprovação, push e conferência da USP. Próxima: Fase 2 (clareza da ferramenta).
+Seis fases, uma branch por fase, parando para aprovação ao fim de cada uma. **Fase 1 (branch `fase-1`)**: URL de produção, `robots.txt`, USP sem pontos confirmados, prazos na página inicial e inscrições abertas primeiro no resultado. USP publicada pelo Cauã. Falta: aprovação e push. Próxima: Fase 2 (clareza da ferramenta).
 
 ## O que só o Cauã pode fazer
 

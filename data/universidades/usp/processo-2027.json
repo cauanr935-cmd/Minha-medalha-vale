@@ -13365,15 +13365,19 @@
     {
       "url": "https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf",
       "pagina": "Edital PRG/DIVACAD nº 1/2026: itens 2, 4, Anexos I a IV; retificação do item 2.3 (DOE de 17/12/2026)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     },
     {
       "url": "https://leginf.usp.br/resolucoes/resolucao-no-8815-de-03-de-junho-de-2025/",
       "pagina": "Arts. 2º a 6º",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "pontuacaoConfirmada": false,
   "taxa": {
     "valor": 50,
