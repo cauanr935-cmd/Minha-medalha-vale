@@ -2608,6 +2608,6 @@
     }
   ],
   "documentos": ["Comprovante da premiação usada na 1ª opção de curso", "Se indicar 2ª opção: o comprovante da premiação usada nela (no máximo 2 comprovantes, legíveis; anexação parcial indefere a inscrição)"],
-  "fontePlano": {"url": "https://www.pg.unicamp.br/norma/32458/0", "pagina": "Deliberação CEPE-A-014/2026: art. 2º, §§ 3º, 4º, 6º e 8º", "oficial": true},
+  "fontePlano": {"url": "https://www.pg.unicamp.br/norma/32458/0", "pagina": "Deliberação CEPE-A-014/2026: art. 2º, §§ 3º, 4º, 6º e 8º", "oficial": true, "conferidoEm": "2026-12-23", "conferidoPor": "Cauã"},
   "status": "publicado"
 }
