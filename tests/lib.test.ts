@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { carregarTudo } from '../src/dados/carregar';
 import { buscar } from '../src/lib/busca';
 import { linkDeIssue } from '../src/lib/correcao';
-import { situacaoDaInscricao } from '../src/lib/inscricao';
+import { estadoDaInscricao, prazoRestante, quandoAbre, situacaoDaInscricao } from '../src/lib/inscricao';
 import { codificar, decodificar, mesmaMedalha } from '../src/lib/medalhas';
 import { medalha, processo } from './motor/ficticios';
 
@@ -58,5 +58,37 @@ describe('achou um erro', () => {
   it('preenche o modelo', () => {
     expect(linkDeIssue('https://github.com/a/b', 'corrigir-dado', { curso: 'x' }))
       .toBe('https://github.com/a/b/issues/new?template=corrigir-dado.yml&curso=x');
+  });
+});
+
+describe('prazos no fuso de São Paulo', () => {
+  const p = processo({ inscricao: { abre: '2027-01-04T08:00-03:00', fecha: '2027-01-15T12:00-03:00', url: 'https://x.invalid' } });
+  const em = (iso: string) => new Date(iso);
+
+  it.each([
+    ['2027-01-04T07:59-03:00', 'futura'], ['2027-01-04T08:00-03:00', 'aberta'],
+    ['2027-01-15T12:00-03:00', 'aberta'], ['2027-01-15T12:01-03:00', 'encerrada'],
+  ])('%s é %s', (agora, estado) => expect(estadoDaInscricao(p, 2027, em(agora))).toBe(estado));
+
+  it('conta dias de calendário, mesmo perto da meia-noite em UTC', () => {
+    expect(prazoRestante(p, em('2027-01-13T23:30-03:00'))).toBe('Faltam 2 dias: até 15/01, às 12h');
+    expect(prazoRestante(p, em('2027-01-14T00:30-03:00'))).toBe('Termina amanhã, 15/01, às 12h');
+    expect(prazoRestante(p, em('2027-01-15T01:00Z'))).toBe('Termina amanhã, 15/01, às 12h');
+    expect(prazoRestante(p, em('2027-01-15T09:00-03:00'))).toBe('Termina hoje, às 12h');
+  });
+
+  it('não inventa horário que o edital não dá', () => {
+    const sem = { ...p, inscricao: { ...p.inscricao, fecha: '2027-02-13T23:59-03:00', horarioNaoInformado: true } };
+    expect(prazoRestante(sem, em('2027-02-13T10:00-03:00'))).toBe('Termina hoje, (o edital não informa o horário)');
+  });
+
+  it('abertura', () => {
+    expect(quandoAbre(p, em('2026-12-23T10:00-03:00'))).toBe('Abre em 04/01, às 8h');
+    expect(quandoAbre(p, em('2027-01-04T07:00-03:00'))).toBe('Abre hoje, às 8h');
+  });
+
+  it('sem data publicada', () => {
+    expect(estadoDaInscricao(processo(), 2027, em('2027-01-10T10:00-03:00'))).toBe('sem-data');
+    expect(estadoDaInscricao({ ...p, ingresso: 2026 }, 2027, em('2027-01-10T10:00-03:00'))).toBe('sem-data');
   });
 });

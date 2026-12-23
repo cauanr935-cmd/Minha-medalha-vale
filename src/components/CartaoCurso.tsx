@@ -68,7 +68,7 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
   return (
     <article className="cartao border-l-4" style={{ borderLeftColor: COR_FAIXA[r.faixa] }}>
       <div className="flex flex-wrap items-start justify-between gap-2">
-        <h4 className="text-lg font-bold wrap-anywhere">{curso.nome}</h4>
+        <h5 className="text-lg font-bold wrap-anywhere">{curso.nome}</h5>
         <span className={`rounded-full px-3 py-0.5 text-sm font-bold ${COR[r.faixa]}`}>
           <span className="sr-only">Faixa: </span>{NOME_FAIXA[r.faixa]}
         </span>

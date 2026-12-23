@@ -2,10 +2,9 @@
 import { avaliarProcesso } from '../motor/calcular';
 import type { Olimpiada } from '../motor/esquema';
 import { NOME_MOTIVO } from '../motor/textos';
-import type { Faixa, Medalha, ResultadoCurso, ResultadoProcesso } from '../motor/tipos';
+import type { Medalha, ResultadoCurso, ResultadoProcesso } from '../motor/tipos';
+import type { EstadoInscricao } from './inscricao';
 import type { ArquivoUniversidade, Indice } from './modelo';
-
-export const ORDEM_FAIXA: Faixa[] = ['alta', 'media', 'baixa', 'pode-concorrer', 'nao-elegivel'];
 
 export type Avaliada = ArquivoUniversidade & { resultado: ResultadoProcesso };
 
@@ -25,10 +24,26 @@ export function contar(avaliadas: Avaliada[]) {
   };
 }
 
-export const fraseResumo = ({ universidades, cursos }: { universidades: number; cursos: number }) =>
-  cursos === 0
-    ? 'Ainda não achamos curso em que suas medalhas entrem.'
-    : `Suas medalhas abrem portas em ${universidades} ${universidades === 1 ? 'universidade' : 'universidades'} e ${cursos} ${cursos === 1 ? 'curso' : 'cursos'}.`;
+export type Contagem = ReturnType<typeof contar>;
+
+const cursosDe = ({ universidades, cursos }: Contagem) =>
+  `${cursos} ${cursos === 1 ? 'curso' : 'cursos'} de ${universidades} ${universidades === 1 ? 'universidade' : 'universidades'}`;
+
+/** Título do resultado: o que dá para fazer agora vem separado do resto. */
+export function fraseResumo(c: Record<EstadoInscricao, Contagem>): string {
+  if (c.aberta.cursos) return `Você pode se inscrever agora em ${cursosDe(c.aberta)}.`;
+  if (c.futura.cursos + c['sem-data'].cursos + c.encerrada.cursos === 0) return 'Ainda não achamos curso em que suas medalhas entrem.';
+  return 'Nenhuma inscrição está aberta agora para as suas medalhas.';
+}
+
+/** O resto da conta, abaixo do título. */
+export function fraseDepois(c: Record<EstadoInscricao, Contagem>): string {
+  return [
+    c.futura.cursos && `Abrem em breve: ${cursosDe(c.futura)}.`,
+    c['sem-data'].cursos && `Ainda sem data: ${cursosDe(c['sem-data'])}.`,
+    c.encerrada.cursos && `Já encerrados: ${cursosDe(c.encerrada)}.`,
+  ].filter(Boolean).join(' ');
+}
 
 export type NaoContou = { medalha: Medalha; motivos: string[]; desconhecida: boolean };
 

@@ -1,9 +1,9 @@
 import { startTransition, useEffect, useMemo, useState } from 'react';
 import { normalizar } from '../lib/busca';
-import { situacaoDaInscricao } from '../lib/inscricao';
+import { estadoDaInscricao, situacaoDaInscricao, type EstadoInscricao } from '../lib/inscricao';
 import { carregarQuadro, codificar, decodificar, type Quadro } from '../lib/medalhas';
 import type { ArquivoUniversidade, Indice } from '../lib/modelo';
-import { avaliar, contar, elegivel, fraseResumo, naoContaram, ORDEM_FAIXA, precisaCarregar, type Avaliada } from '../lib/resumo';
+import { avaliar, contar, elegivel, fraseDepois, fraseResumo, naoContaram, precisaCarregar, type Avaliada } from '../lib/resumo';
 import { AREAS_CURSO } from '../motor/esquema';
 import { avisoEditalAntigo, frase, RODAPE_ESTIMATIVA } from '../motor/textos';
 import type { Faixa, ResultadoCurso } from '../motor/tipos';
@@ -25,6 +25,14 @@ const SECOES: { faixa: Exclude<Faixa, 'nao-elegivel'>; titulo: string; explicaca
     faixa: 'pode-concorrer', titulo: 'Pode concorrer',
     explicacao: 'Estar aqui não quer dizer que você não tem chance. É que não temos dado público de nota de corte em pontos para estes cursos, então não dá para comparar.',
   },
+];
+
+/** O que dá para fazer primeiro: inscrições abertas, depois as futuras. Encerradas ficam recolhidas. */
+const GRUPOS: { estado: EstadoInscricao; titulo: string }[] = [
+  { estado: 'aberta', titulo: 'Inscrições abertas agora' },
+  { estado: 'futura', titulo: 'Abrem em breve' },
+  { estado: 'sem-data', titulo: 'Ainda sem data publicada' },
+  { estado: 'encerrada', titulo: 'Inscrições encerradas' },
 ];
 
 type Item = { r: ResultadoCurso; curso: Avaliada['processo']['cursos'][number] };
@@ -87,6 +95,11 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
     );
   }
 
+  const agora = new Date();
+  const estadoDe = (a: Avaliada) => estadoDaInscricao(a.processo, ciclo, agora);
+  const porEstado = Object.fromEntries(
+    GRUPOS.map((g) => [g.estado, contar(avaliadas.filter((a) => estadoDe(a) === g.estado))]),
+  ) as Record<EstadoInscricao, ReturnType<typeof contar>>;
   const totais = contar(avaliadas);
   const perdidas = naoContaram(indice, avaliadas, quadro.medalhas, porId);
   const semNada = indice.universidades.filter((u) => !avaliadas.some((a) => a.universidade.id === u.id));
@@ -109,15 +122,29 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
 
   const lista = avaliadas
     .filter((a) => !filtro.universidade || a.universidade.id === filtro.universidade)
-    .filter((a) => !filtro.abertas || situacaoDaInscricao(a.processo, ciclo).aberta)
+    .filter((a) => !filtro.abertas || estadoDe(a) === 'aberta')
     .map((a) => ({ a, cursos: visiveis(a) }))
     .filter((x) => x.cursos.length > 0);
-  const secoes = SECOES.map((s) => ({
-    ...s,
-    grupos: lista
-      .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => c.r.faixa === s.faixa) }))
-      .filter((g) => g.cursos.length > 0),
-  })).filter((s) => s.grupos.length > 0);
+  const quando = (a: Avaliada) =>
+    Date.parse((estadoDe(a) === 'futura' ? a.processo.inscricao.abre : a.processo.inscricao.fecha) ?? '');
+  const grupos = GRUPOS.map((g) => {
+    const doGrupo = lista.filter(({ a }) => estadoDe(a) === g.estado).sort((x, y) => quando(x.a) - quando(y.a));
+    const secoes = SECOES.map((s) => ({
+      ...s,
+      universidades: doGrupo
+        .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => c.r.faixa === s.faixa) }))
+        .filter((u) => u.cursos.length > 0),
+    })).filter((s) => s.universidades.length > 0);
+    return { ...g, secoes };
+  }).filter((g) => g.secoes.length > 0);
+  const total = (us: { cursos: Item[] }[]) => us.reduce((n, u) => n + u.cursos.length, 0);
+  // Os cartões de faixa contam o que ainda dá para disputar.
+  const faixas = SECOES.map((s) => {
+    const vivos = grupos.filter((g) => g.estado !== 'encerrada');
+    const onde = vivos.find((g) => g.secoes.some((x) => x.faixa === s.faixa));
+    const n = vivos.reduce((t, g) => t + total(g.secoes.find((x) => x.faixa === s.faixa)?.universidades ?? []), 0);
+    return { ...s, n, ancora: onde && `f-${onde.estado}-${s.faixa}` };
+  }).filter((s) => s.n > 0);
   const recusados = lista
     .map(({ a, cursos }) => ({ a, cursos: cursos.filter((c) => !elegivel(c.r)) }))
     .filter((g) => g.cursos.length > 0);
@@ -164,8 +191,9 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
 
       <section aria-labelledby="resumo">
         <h1 id="resumo" className="text-2xl sm:text-3xl" data-testid="resumo">
-          {indice.universidades.length ? fraseResumo(totais) : 'Ainda não há universidade conferida para calcular.'}
+          {indice.universidades.length ? fraseResumo(porEstado) : 'Ainda não há universidade conferida para calcular.'}
         </h1>
+        {fraseDepois(porEstado) && <p className="mt-2 text-suave" data-testid="depois">{fraseDepois(porEstado)}</p>}
         <ul className="cantinho grade mt-4" aria-label="Medalhas consideradas">
           {quadro.medalhas.map((m) => (
             <li key={m.id}>
@@ -189,13 +217,11 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
         ))}
       </section>
 
-      {secoes.length > 0 && (
+      {faixas.length > 0 && (
         <nav aria-label="Ir para a faixa" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          {secoes.map((s) => (
-            <a key={s.faixa} href={`#f-${s.faixa}`} className="cartao no-underline" style={{ borderTop: `4px solid ${COR_FAIXA[s.faixa]}` }}>
-              <span className="block font-titulo text-3xl" style={{ color: COR_FAIXA[s.faixa] }}>
-                {s.grupos.reduce((n, g) => n + g.cursos.length, 0)}
-              </span>
+          {faixas.map((s) => (
+            <a key={s.faixa} href={`#${s.ancora}`} className="cartao no-underline" style={{ borderTop: `4px solid ${COR_FAIXA[s.faixa]}` }}>
+              <span className="block font-titulo text-3xl" style={{ color: COR_FAIXA[s.faixa] }}>{s.n}</span>
               <span className="text-sm font-bold">{s.titulo}</span>
             </a>
           ))}
@@ -234,17 +260,29 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
 
       {avaliadas.length > 0 && lista.length === 0 && <p>Nenhum curso com esses filtros.</p>}
 
-      {comCursos && secoes.map((s) => (
-        <section key={s.faixa} aria-labelledby={`f-${s.faixa}`} className="space-y-4">
-          <div className="border-b-4 pb-2" style={{ borderColor: COR_FAIXA[s.faixa] }}>
-            <h2 id={`f-${s.faixa}`} className="text-2xl">{s.titulo}</h2>
-            <p>{s.explicacao}</p>
-          </div>
-          {s.grupos.map(({ a, cursos }) => (
-            <Bloco key={a.universidade.id} faixa={s.faixa} a={a} cursos={cursos} indice={indice} ciclo={ciclo} porId={porId} quadro={quadro} />
-          ))}
-        </section>
-      ))}
+      {comCursos && grupos.map((g) => {
+        const faixasDoGrupo = g.secoes.map((s) => (
+          <section key={s.faixa} aria-labelledby={`f-${g.estado}-${s.faixa}`} className="space-y-4">
+            <div className="border-b-4 pb-2" style={{ borderColor: COR_FAIXA[s.faixa] }}>
+              <h3 id={`f-${g.estado}-${s.faixa}`} className="text-xl">{s.titulo}</h3>
+              <p>{s.explicacao}</p>
+            </div>
+            {s.universidades.map(({ a, cursos }) => (
+              <Bloco key={a.universidade.id} faixa={s.faixa} a={a} cursos={cursos} indice={indice} ciclo={ciclo} porId={porId} quadro={quadro} />
+            ))}
+          </section>
+        ));
+        return g.estado === 'encerrada' ? (
+          <Encerradas key={g.estado} titulo={g.titulo} n={g.secoes.reduce((t, s) => t + total(s.universidades), 0)}>
+            {faixasDoGrupo}
+          </Encerradas>
+        ) : (
+          <section key={g.estado} aria-labelledby={`g-${g.estado}`} className="space-y-4">
+            <h2 id={`g-${g.estado}`} className="text-2xl">{g.titulo}</h2>
+            {faixasDoGrupo}
+          </section>
+        );
+      })}
 
       {recusados.length > 0 && (
         <section aria-labelledby="recusados">
@@ -297,7 +335,7 @@ function Bloco({ faixa, a, cursos, indice, ciclo, porId, quadro }: {
   const visiveis = todos ? cursos : cursos.slice(0, 8);
   return (
     <section aria-labelledby={id}>
-      <h3 id={id} className="text-xl">{universidade.sigla}</h3>
+      <h4 id={id} className="text-lg">{universidade.sigla}</h4>
       <p className="font-bold">{situacao.texto}</p>
       {situacao.anterior && <p className="text-sm">{situacao.anterior}</p>}
       <p className="text-sm">
@@ -323,6 +361,16 @@ function Bloco({ faixa, a, cursos, indice, ciclo, porId, quadro }: {
         </button>
       )}
     </section>
+  );
+}
+
+function Encerradas({ titulo, n, children }: { titulo: string; n: number; children: React.ReactNode }) {
+  const [aberto, setAberto] = useState(false);
+  return (
+    <details className="cartao" onToggle={(e) => { if (e.target === e.currentTarget) setAberto(e.currentTarget.open); }}>
+      <summary className="cursor-pointer text-xl font-bold">{titulo} ({n} {n === 1 ? 'curso' : 'cursos'})</summary>
+      {aberto && <div className="mt-4 space-y-4">{children}</div>}
+    </details>
   );
 }
 

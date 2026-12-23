@@ -34,22 +34,24 @@ test('adiciona 3 medalhas, vê o resultado, recarrega e mantém', async ({ page 
   await expect(medalhas(page)).toHaveCount(3);
 
   await page.getByRole('link', { name: 'Ver onde elas entram' }).click();
-  await expect(page.getByTestId('resumo')).toHaveText('Suas medalhas abrem portas em 2 universidades e 3 cursos.');
+  await expect(page.getByTestId('resumo')).toHaveText('Você pode se inscrever agora em 2 cursos de 1 universidade.');
   await expect(page.getByText('Chance alta: você soma 340 pontos')).toBeVisible();
   await expect(page.getByTestId('rodape-estimativa')).toBeVisible();
   // Maior chance no topo; sem nota de corte por último, com a explicação.
-  const titulos = await page.getByRole('heading', { level: 2 }).allInnerTexts();
+  const grupos = await page.getByRole('heading', { level: 2 }).allInnerTexts();
+  expect(grupos.filter((t) => /^(Inscrições|Abrem|Ainda sem)/.test(t))).toEqual(['Inscrições abertas agora', 'Ainda sem data publicada']);
+  const titulos = await page.getByRole('region', { name: 'Inscrições abertas agora' }).getByRole('heading', { level: 3 }).allInnerTexts();
   const secoes = titulos.filter((t) => /^(Chance|Pode concorrer)/.test(t));
   expect(secoes[0]).toBe('Chance alta');
   expect(secoes.at(-1)).toBe('Pode concorrer');
-  await expect(page.getByText('não quer dizer que você não tem chance')).toBeVisible();
+  await expect(page.getByText('não quer dizer que você não tem chance').first()).toBeVisible();
   await semRolagemLateral(page);
   await page.getByText('Ver a conta').first().click();
   await expect(page.getByText('Medalhas na conta')).toBeVisible();
   await page.getByText(/por que não outros cursos\? \(1\)/).click();
   await expect(page.getByText(/faltam 700 pontos/)).toBeVisible();
   await page.reload();
-  await expect(page.getByTestId('resumo')).toContainText('3 cursos');
+  await expect(page.getByTestId('resumo')).toContainText('2 cursos');
 });
 
 test('medalha idêntica pede confirmação; editar, remover e apagar tudo', async ({ page }) => {
@@ -80,12 +82,12 @@ test('link compartilhado não apaga as medalhas salvas e sai da URL', async ({ p
   await tresMedalhas(page);
   await page.goto('/resultado#m=obf.2024.o.1');
   await expect(page.getByText('medalhas de um link compartilhado')).toBeVisible();
-  await expect(page.getByTestId('resumo')).toContainText('1 universidade e 2 cursos');
+  await expect(page.getByTestId('resumo')).toContainText('2 cursos de 1 universidade');
   expect(page.url()).not.toContain('#');
   await page.reload();
   await expect(page.getByText('medalhas de um link compartilhado')).toBeVisible();
   await page.getByRole('button', { name: 'Ver o meu resultado' }).click();
-  await expect(page.getByTestId('resumo')).toContainText('3 cursos');
+  await expect(page.getByTestId('resumo')).toContainText('2 cursos de 1 universidade');
 });
 
 test('medalha não reconhecida e não aceita aparecem no quadro e em "não contaram"', async ({ page }) => {
@@ -142,7 +144,7 @@ test('fluxo completo só com o teclado', async ({ page }) => {
   await expect(page.getByRole('combobox', { name: 'Olimpíada' })).toBeFocused();
   await tabAte('Ver onde ela entra', 'link');
   await page.keyboard.press('Enter');
-  await expect(page.getByTestId('resumo')).toContainText('2 universidades');
+  await expect(page.getByTestId('resumo')).toContainText('1 curso de 1 universidade');
   await page.getByText('Ver a conta').first().focus();
   await page.keyboard.press('Enter');
   await expect(page.getByText('Medalhas na conta')).toBeVisible();
