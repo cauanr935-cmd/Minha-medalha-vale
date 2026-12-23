@@ -1974,5 +1974,7 @@
       "conferidoPor": "Cauã"
     }
   ],
+  "documentos": ["Certificado, declaração oficial da organizadora ou outro documento que comprove cada premiação, em PDF", "Histórico escolar do ensino médio, em PDF", "Certificado de conclusão do ensino médio ou declaração de provável conclusão até o cadastramento, em PDF", "Conta gov.br para acessar o sistema de inscrição"],
+  "fontePlano": {"url": "https://comprov.ufcg.edu.br/phocadownload/PSVO/2027/SEI_7105207_Edital_73_2026.pdf", "pagina": "Edital 73/2026: item 3.5", "oficial": true},
   "status": "publicado"
 }

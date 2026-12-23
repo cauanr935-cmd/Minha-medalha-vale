@@ -69,6 +69,13 @@ export function carregarTudo(pasta = pastaDeDados()): Dados {
 
 export const incluirRascunhos = () => process.env.INCLUIR_RASCUNHOS === '1';
 
+/** Documentos e taxa só aparecem num processo publicado depois de conferidos por uma pessoa. */
+export function semPlanoNaoConferido(p: Processo): Processo {
+  if (incluirRascunhos() || p.status !== 'publicado' || !p.fontePlano || (p.fontePlano.oficial && p.fontePlano.conferidoPor)) return p;
+  const { documentos: _d, taxa: _t, fontePlano: _f, ...resto } = p;
+  return resto;
+}
+
 /** O que vai para o site: processos publicados (ou rascunhos, em pré-visualização). */
 export function carregarSite(): Dados & { emBreve: Universidade[] } {
   const tudo = carregarTudo();
@@ -77,6 +84,7 @@ export function carregarSite(): Dados & { emBreve: Universidade[] } {
     olimpiadas: tudo.olimpiadas,
     universidades: tudo.universidades.filter(entra).map((d) => ({
       ...d,
+      processo: semPlanoNaoConferido(d.processo),
       // Corte só aparece em processo publicado depois de conferido por uma pessoa.
       cortes: d.processo.status === 'publicado' ? d.cortes.filter((c) => c.fonte.oficial && c.fonte.conferidoPor) : d.cortes,
     })),

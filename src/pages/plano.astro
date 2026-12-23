@@ -1,0 +1,11 @@
+---
+import PlanoApp from '../components/PlanoApp';
+import Base from '../layouts/Base.astro';
+import { CICLO_ATUAL } from '../motor/config';
+---
+<Base titulo="Meu plano de inscrição · Minha Medalha Vale"
+  descricao="Prazos, documentos e taxas dos cursos que você salvou, com calendário. Fica só no seu aparelho.">
+  <h1 class="mb-3 text-2xl sm:text-3xl">Meu plano</h1>
+  <noscript><p>Para ver o seu plano, o site precisa de JavaScript.</p></noscript>
+  <PlanoApp client:load ciclo={CICLO_ATUAL} />
+</Base>

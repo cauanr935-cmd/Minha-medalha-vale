@@ -88,5 +88,7 @@
       "conferidoPor": "teste"
     }
   ],
+  "documentos": ["Certificado fictício"],
+  "taxa": { "valor": 0, "isencao": [] },
   "status": "publicado"
 }

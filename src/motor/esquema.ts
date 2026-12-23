@@ -82,7 +82,12 @@ export const Processo = z.strictObject({
   pontuacaoConfirmada: z.literal(false).optional(),
   /** Documentos pedidos na inscrição, como o edital descreve. */
   documentos: z.array(z.string().min(1)).min(1).optional(),
-  taxa: z.strictObject({ valor: z.number().positive(), pagarAte: dia.optional(), isencao: z.array(z.string().min(1)) }).optional(),
+  taxa: z.strictObject({ valor: z.number().nonnegative(), pagarAte: dia.optional(), isencao: z.array(z.string().min(1)) }).optional(),
+  /**
+   * Fonte de `documentos` e `taxa` quando entraram depois da conferência do processo.
+   * Sem `conferidoPor`, os dois ficam fora do site. Ausente: valem as `fontes` do processo.
+   */
+  fontePlano: Fonte.optional(),
   /** De cada competição e edição, só a premiação de maior pontuação conta. */
   umaPorEdicao: z.boolean().optional(),
   inscricao: z.strictObject({

@@ -11030,5 +11030,8 @@
       "conferidoPor": "Cauã"
     }
   ],
+  "documentos": ["Documento oficial de identidade com foto, frente e verso (RG, CNH ou equivalente), em PDF de até 10 MB", "Histórico escolar do ensino médio completo, todas as páginas, legível, com assinatura e carimbo ou assinatura eletrônica verificável, em PDF de até 10 MB", "Um comprovante de premiação ou participação para cada opção de curso, em PDF de até 10 MB (impressão de tela não vale)"],
+  "taxa": {"valor": 0, "isencao": []},
+  "fontePlano": {"url": "https://ingresso.ufms.br/files/2026/11/edital_prograd_-431.pdf", "pagina": "Edital 431/2026: itens 1.2, 5.3 e 5.4", "oficial": true},
   "status": "publicado"
 }

@@ -14200,5 +14200,8 @@
       "conferidoPor": "Cauã"
     }
   ],
+  "documentos": ["Comprovante da premiação (ou participação) da olimpíada indicada na 1ª opção de curso, em PDF, PNG ou JPG de até 500 KB, frente e verso quando houver", "Se indicar 2ª opção: o comprovante da olimpíada indicada nela (envie de novo, mesmo que seja a mesma)"],
+  "taxa": {"valor": 0, "isencao": []},
+  "fontePlano": {"url": "https://vestibular.unesp.br/Home/2027/manualolimpiadascientificasunesp202711122026.pdf", "pagina": "Manual do Candidato: p. 16 (inscrição e upload); Resolução Unesp nº 161/2026, art. 7º", "oficial": true},
   "status": "publicado"
 }

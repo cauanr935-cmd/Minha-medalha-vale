@@ -84,6 +84,9 @@ Cartão de curso:
 - **Imagem:** PNG vertical (1080×1920) gerado no navegador, com o quadro de medalhas e o número de universidades e cursos. Sem nome do aluno e sem faixas de chance.
 - **Link:** as medalhas vão codificadas no fragmento da URL (`#m=...`), que não é enviado ao servidor. Quem abre vê o resultado, sem sobrescrever as medalhas que já tinha salvas.
 
+### 3.5 Meu plano (`/plano`, pedido do Cauã em 23/12/2026)
+O aluno salva cursos pelo cartão do resultado. Ficam só no aparelho (`minha-medalha-vale:plano:v1`, separado das medalhas). Por universidade: prazo, link oficial, limite de cursos com aviso, documentos marcáveis, taxa e isenção. Botão de calendário `.ics` (abertura e fim, lembretes 7 dias e 1 dia antes; nada de data de ano anterior) e versão para impressão. Documentos e taxa só aparecem depois de conferidos por uma pessoa (`fontePlano`).
+
 ### 3.4 Páginas de conteúdo
 Geradas dos mesmos dados, para quem chega pelo Google:
 - `/universidades/[slug]`: regras, cursos, olimpíadas aceitas, datas e fontes.

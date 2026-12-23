@@ -8,6 +8,7 @@ import {
   avisoEditalAntigo, frase, fraseEscolaPublica, minimoSemPontos, NOME_ESTRATEGIA, NOME_FAIXA, NOME_MOTIVO, num, pts, semPontosEm, TITULO_OUTRAS_ETAPAS,
 } from '../motor/textos';
 import type { Faixa, Medalha, ResultadoCurso } from '../motor/tipos';
+import BotaoPlano from './BotaoPlano';
 import { rotulo } from './Medalha';
 
 const COR: Record<Faixa, string> = {
@@ -85,6 +86,9 @@ export default function CartaoCurso({ avaliada, curso, r, indice, ciclo, porId, 
       <p className="mt-2">{frase(processo, r)}</p>
       {semPontos && curso.pontuacaoMinima !== undefined && r.faixa !== 'nao-elegivel' && (
         <p className="mt-1 text-sm font-bold text-[#ffd84d]">{minimoSemPontos(curso.pontuacaoMinima)}</p>
+      )}
+      {r.faixa !== 'nao-elegivel' && (
+        <BotaoPlano universidade={universidade.id} sigla={universidade.sigla} curso={curso.id} nome={curso.nome} max={processo.maxCursos} />
       )}
       <details className="mt-2" onToggle={(e) => setAberta(e.currentTarget.open)}>
         <summary className="cursor-pointer font-bold">Ver a conta<span className="sr-only">: {curso.nome}</span></summary>

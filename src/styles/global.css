@@ -63,3 +63,13 @@ button.medalha:hover:not(.nova), button.medalha:focus-visible:not(.nova) { anima
 }
 
 .cartao-curso { content-visibility: auto; contain-intrinsic-size: auto 230px; }
+
+/* "Meu plano" no papel: preto no branco, sem menus nem botões. */
+@media print {
+  :root { color-scheme: light; --color-noite: #fff; --color-painel: #fff; --color-borda: #999; --color-tinta: #000; --color-suave: #333; }
+  body { background: #fff; }
+  header, footer, .nao-imprimir, .botao { display: none !important; }
+  [class*="text-[#"] { color: #000 !important; }
+  .cartao { break-inside: avoid; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.75rem; overflow-wrap: anywhere; }
+}
