@@ -4,9 +4,10 @@ Status: **rascunho**. Marque cada item depois de conferir no documento oficial.
 
 ## Dúvidas e pontos de atenção
 
-- [ ] **Pontos por medalha (o mais importante).** O edital e a Resolução 8815 não trazem a tabela; ela é definida pelo Conselho de Graduação. Usei nacional 1/2/3 e internacional e ibero-americana 4/5/6 (bronze/prata/ouro), da notícia do Jornal da USP, marcada como fonte **não oficial**. O site jornal.usp.br bloqueia automação. Obter o documento oficial (PRG-USP ou Fuvest).
-- [ ] **As medalhas somam?** Nenhum texto diz. Usei soma, porque o desempate é "maior quantidade de premiações" e há cursos com mínimo 6,00. Confirmar.
-- [ ] Participação vale 0,5? Um resultado de busca sugere que sim; não incluí.
+- [ ] **Pontos por medalha: não confirmados.** O edital (Anexo IV) traz só o mínimo por curso, e a Resolução 8815 não traz a tabela. O site mostra "pode concorrer" sem pontos. A notícia do Jornal da USP saiu das fontes.
+- [ ] Menção honrosa e participação não contam enquanto não houver tabela: confirmar.
+- [ ] Taxa (item 2.2), isenção (item 2.3, com a retificação de 17/12/2026) e documentos (itens 2.4.4 e 2.5): conferir.
+- [ ] O site da Fuvest responde com certificado incompleto para acesso automático; conferir no navegador se saiu tabela de pontos.
 - [ ] Anos: o edital 2027 só exige premiação "durante o Ensino Médio" (o de 2025 limitava a 2 anos). Ficou sem janela.
 - [ ] A Resolução 9088/2026 retirou a exigência de pontuação mínima *na inscrição*, mas o edital mantém o Anexo IV. Mantive o mínimo.
 - [ ] Cidade: preenchida só quando o nome da unidade diz (Ribeirão Preto, São Carlos, Lorena, Bauru). Preencher as demais.
@@ -17,14 +18,12 @@ Status: **rascunho**. Marque cada item depois de conferir no documento oficial.
   Edital PRG/DIVACAD nº 1/2026: itens 2, 4, Anexos I, II, IV
 - [ ] https://leginf.usp.br/resolucoes/resolucao-no-8815-de-03-de-junho-de-2025/  
   Arts. 2º a 6º
-- [ ] https://jornal.usp.br/institucional/usp-oferece-234-vagas-para-medalhistas-de-olimpiadas-do-conhecimento/  
-  Pontos por medalha (notícia; conferir) (**não oficial**)
 
 ## Regras
 
 | Campo | Valor | Conferido |
 |---|---|---|
-| Como pontua | soma | [ ] |
+| Como pontua | não confirmado | [ ] |
 | Anos aceitos | sem limite | [ ] |
 | Exige ensino médio | sim | [ ] |
 | Exige medalha | não | [ ] |
@@ -36,10 +35,7 @@ Status: **rascunho**. Marque cada item depois de conferir no documento oficial.
 
 ## Tabelas de pontos
 
-| Tabela | Ouro | Prata | Bronze | Menção | Participação | Conferido |
-|---|---|---|---|---|---|---|
-| nacional | 3 | 2 | 1 | - | - | [ ] |
-| internacional | 6 | 5 | 4 | - | - | [ ] |
+Não confirmadas.
 
 ## Cursos
 

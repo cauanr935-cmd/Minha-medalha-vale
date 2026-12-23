@@ -12,16 +12,8 @@
     "url": "https://www.fuvest.br/olimpiadas"
   },
   "tabelas": {
-    "nacional": {
-      "ouro": 3,
-      "prata": 2,
-      "bronze": 1
-    },
-    "internacional": {
-      "ouro": 6,
-      "prata": 5,
-      "bronze": 4
-    }
+    "nacional": {},
+    "internacional": {}
   },
   "desempate": [
     "maior quantidade de premiações",
@@ -13372,19 +13364,28 @@
   "fontes": [
     {
       "url": "https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf",
-      "pagina": "Edital PRG/DIVACAD nº 1/2026: itens 2, 4, Anexos I, II, IV",
+      "pagina": "Edital PRG/DIVACAD nº 1/2026: itens 2, 4, Anexos I a IV; retificação do item 2.3 (DOE de 17/12/2026)",
       "oficial": true
     },
     {
       "url": "https://leginf.usp.br/resolucoes/resolucao-no-8815-de-03-de-junho-de-2025/",
       "pagina": "Arts. 2º a 6º",
       "oficial": true
-    },
-    {
-      "url": "https://jornal.usp.br/institucional/usp-oferece-234-vagas-para-medalhistas-de-olimpiadas-do-conhecimento/",
-      "pagina": "Pontos por medalha (notícia; conferir)",
-      "oficial": false
     }
   ],
-  "status": "rascunho"
+  "status": "rascunho",
+  "pontuacaoConfirmada": false,
+  "taxa": {
+    "valor": 50,
+    "pagarAte": "2027-01-18",
+    "isencao": [
+      "teve isenção da taxa no vestibular FUVEST 2027",
+      "é de família de baixa renda inscrita no CadÚnico e informa o NIS"
+    ]
+  },
+  "documentos": [
+    "Histórico ou resumo escolar do ensino médio (parcial ou final), de escola brasileira ou com equivalência reconhecida",
+    "Comprovantes das premiações em um único arquivo PDF",
+    "Só valem certificados, diplomas ou declarações de premiação individual em olimpíadas com prova presencial"
+  ]
 }

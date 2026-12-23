@@ -78,9 +78,18 @@ export const Processo = z.strictObject({
   outrasEtapas: z.array(z.string().min(1)).min(1).optional(),
   /** Quando o edital não mede a medalha em pontos (Inteli: acertos equivalentes na prova). */
   unidade: z.literal('acertos').optional(),
+  /** false: o edital não diz quanto vale cada medalha. Mostra quem pode concorrer, sem pontos. */
+  pontuacaoConfirmada: z.literal(false).optional(),
+  /** Documentos pedidos na inscrição, como o edital descreve. */
+  documentos: z.array(z.string().min(1)).min(1).optional(),
+  taxa: z.strictObject({ valor: z.number().positive(), pagarAte: dia.optional(), isencao: z.array(z.string().min(1)) }).optional(),
   /** De cada competição e edição, só a premiação de maior pontuação conta. */
   umaPorEdicao: z.boolean().optional(),
-  inscricao: z.strictObject({ abre: instante.optional(), fecha: instante.optional(), url: z.url() }),
+  inscricao: z.strictObject({
+    abre: instante.optional(), fecha: instante.optional(), url: z.url(),
+    /** O edital dá o dia de encerramento, mas não o horário. */
+    horarioNaoInformado: z.boolean().optional(),
+  }),
   tabelas: z.record(z.string(), z.partialRecord(Premio, z.number().nonnegative())),
   desempate: z.array(z.string()).min(1),
   /** O desempate deste edital leva em conta escola pública. */

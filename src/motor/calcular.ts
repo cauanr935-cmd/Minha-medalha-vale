@@ -24,6 +24,12 @@ function filtrarEPontuar(processo: Processo, curso: Curso, medalhas: Medalha[], 
     if (!aceita) { excluir('nao-aceita'); continue; }
     if (janela && (medalha.ano < janela.de || medalha.ano > janela.ate)) { excluir('ano'); continue; }
     if (processo.exigeEnsinoMedio && !medalha.ensinoMedio) { excluir('nivel'); continue; }
+    if (processo.pontuacaoConfirmada === false) {
+      // Sem tabela de pontos, só ouro, prata e bronze são certamente premiação.
+      if (medalha.premio === 'mencao' || medalha.premio === 'participacao') { excluir('sem-pontuacao-confirmada'); continue; }
+      validas.push({ medalha, pontos: 0, prioridade: aceita.prioridade });
+      continue;
+    }
     const tabela = processo.tabelas[aceita.tabela] ?? {};
     if (Object.keys(tabela).length === 0) { excluir('sem-pontuacao-confirmada'); continue; }
     const pontos = tabela[medalha.premio];
@@ -80,6 +86,15 @@ function avaliarCurso(
   janela: Janela | null, ciclo: number,
 ): ResultadoCurso {
   const { validas, excluidas } = filtrarEPontuar(processo, curso, medalhas, janela);
+  if (processo.pontuacaoConfirmada === false) {
+    // Sem pontos não há conta, mínimo conferido nem comparação com corte.
+    return {
+      cursoId: curso.id, faixa: validas.length ? 'pode-concorrer' : 'nao-elegivel', pontos: null,
+      usadas: validas, reservas: [], excluidas,
+      requisitos: validas.length ? [] : [{ tipo: 'sem-premiacao-valida' }],
+      cortes: [], posicoes: [], empate: false,
+    };
+  }
   const { usadas, reservas, pontos } = combinar(processo, validas);
 
   const requisitos: Requisito[] = [];

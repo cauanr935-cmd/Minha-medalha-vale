@@ -6,7 +6,7 @@ import { periodo } from '../../lib/inscricao';
 import { CICLO_ATUAL } from '../../motor/config';
 import { PREMIOS } from '../../motor/esquema';
 import { janelaDeAnos } from '../../motor/calcular';
-import { avisoEditalAntigo, NOME_ESTRATEGIA, NOME_PREMIO, num, TITULO_OUTRAS_ETAPAS } from '../../motor/textos';
+import { avisoEditalAntigo, NOME_ESTRATEGIA, SEM_PONTOS, NOME_PREMIO, num, TITULO_OUTRAS_ETAPAS } from '../../motor/textos';
 
 export function getStaticPaths() {
   const s = carregarSite();
@@ -43,7 +43,7 @@ const contato = process.env.CONTATO_URL;
 
   <h2 class="mt-6 text-xl">Regras</h2>
   <ul class="list-disc pl-5">
-    <li>{NOME_ESTRATEGIA[p.estrategia]}</li>
+    {p.pontuacaoConfirmada !== false && <li>{NOME_ESTRATEGIA[p.estrategia]}</li>}
     <li>{janela ? `Premiações de ${janela.de} a ${janela.ate}.` : 'O edital não limita o ano da premiação.'}</li>
     {p.exigeEnsinoMedio && <li>Só valem premiações conquistadas no ensino médio.</li>}
     {p.exigeMedalha && <li>É preciso ao menos uma medalha de ouro, prata ou bronze.</li>}
@@ -51,17 +51,40 @@ const contato = process.env.CONTATO_URL;
     <li>Desempate, nesta ordem: {p.desempate.join('; ')}.</li>
   </ul>
 
-  <h2 class="mt-6 text-xl">{p.unidade === 'acertos' ? 'Acertos equivalentes na prova' : 'Pontos'}</h2>
-  <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
-    <table class="pontos w-full text-sm">
-      <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>
-      <tbody>
-        {Object.entries(p.tabelas).map(([nome, t]) => (
-          <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class:list={['px-2', { vazio: t[x] === undefined }]} data-premio={NOME_PREMIO[x]}>{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
+  {p.pontuacaoConfirmada === false ? (
+    <>
+      <h2 class="mt-6 text-xl">Pontos</h2>
+      <p>A {u.sigla}: {SEM_PONTOS} Alguns cursos pedem uma pontuação mínima, que aparece na lista de cursos.</p>
+    </>
+  ) : (
+    <>
+      <h2 class="mt-6 text-xl">{p.unidade === 'acertos' ? 'Acertos equivalentes na prova' : 'Pontos'}</h2>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Tabelas de pontos">
+        <table class="pontos w-full text-sm">
+          <thead><tr class="text-left"><th scope="col">Tabela</th>{PREMIOS.map((x) => <th scope="col" class="px-2">{NOME_PREMIO[x]}</th>)}</tr></thead>
+          <tbody>
+            {Object.entries(p.tabelas).map(([nome, t]) => (
+              <tr class="border-t border-borda"><th scope="row" class="text-left font-normal">{nome}</th>{PREMIOS.map((x) => <td class:list={['px-2', { vazio: t[x] === undefined }]} data-premio={NOME_PREMIO[x]}>{t[x] === undefined ? '–' : num(t[x])}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
+  {p.taxa && (
+    <>
+      <h2 class="mt-6 text-xl">Taxa de inscrição</h2>
+      <p>R$ {num(p.taxa.valor)}{p.taxa.pagarAte && `, com pagamento até ${p.taxa.pagarAte.split('-').reverse().join('/')}`}.</p>
+      {p.taxa.isencao.length > 0 && <><p>Não paga quem:</p><ul class="list-disc pl-5">{p.taxa.isencao.map((x) => <li>{x}</li>)}</ul></>}
+    </>
+  )}
+  {p.documentos && (
+    <>
+      <h2 class="mt-6 text-xl">Documentos da inscrição</h2>
+      <ul class="list-disc pl-5">{p.documentos.map((d) => <li>{d}</li>)}</ul>
+    </>
+  )}
 
   <h2 class="mt-6 text-xl">Cursos ({p.cursos.length})</h2>
   <ul class="space-y-2">

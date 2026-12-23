@@ -42,3 +42,5 @@ O documento de pesquisa do Cauã ("Regras e Cortes") serviu de pista; os dados v
 - UEPB: falta a lista de olimpíadas por curso (cpvo.prograd@setor.uepb.edu.br).
 - IFSULDEMINAS: o site bloqueia acesso automático; se houver edital, salvar em `fontes/ifsuldeminas/`.
 - UECE, UFAM: a pesquisa não achou edital de vagas olímpicas.
+| USP não publica os pontos por medalha no edital | Campo `pontuacaoConfirmada: false`: o site mostra quem pode concorrer, sem pontos nem faixa. |
+| UFMS não informa o horário de encerramento (e usa o fuso de MS) | Campo `inscricao.horarioNaoInformado`: o site mostra só o dia. |

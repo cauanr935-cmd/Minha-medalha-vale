@@ -12,7 +12,8 @@
   "inscricao": {
     "abre": "2026-11-20T00:00-03:00",
     "fecha": "2027-02-13T23:59-03:00",
-    "url": "https://queroser.ufms.br"
+    "url": "https://queroser.ufms.br",
+    "horarioNaoInformado": true
   },
   "tabelas": {
     "estadual": {
