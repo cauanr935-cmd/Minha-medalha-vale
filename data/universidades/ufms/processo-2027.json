@@ -11024,8 +11024,10 @@
     {
       "url": "https://ingresso.ufms.br/files/2026/11/edital_prograd_-431.pdf",
       "pagina": "Edital 431/2026; Anexos I, III, IV e V",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

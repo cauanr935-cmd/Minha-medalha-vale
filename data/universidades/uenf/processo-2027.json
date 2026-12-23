@@ -647,8 +647,10 @@
     {
       "url": "https://uenf.br/portal/wp-content/uploads/2026/10/UENF-OLIMPICA-2027.pdf",
       "pagina": "Edital UENF Olímpica nº 01/2026: arts. 6º a 10 e Anexos I a V",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

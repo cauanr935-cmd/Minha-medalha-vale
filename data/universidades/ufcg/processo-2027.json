@@ -1969,8 +1969,10 @@
     {
       "url": "https://comprov.ufcg.edu.br/phocadownload/PSVO/2027/SEI_7105207_Edital_73_2026.pdf",
       "pagina": "Edital 73/2026; Anexos I, II e III",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

@@ -3453,13 +3453,17 @@
     {
       "url": "https://prograd.ufc.br/wp-content/uploads/2026/10/edital-38-2026-olimpiadas-do-conhecimento.assinado.pdf",
       "pagina": "Edital nº 38/2026: itens 1 a 4, Anexos II e III",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     },
     {
       "url": "https://prograd.ufc.br/wp-content/uploads/2026/12/termo-aditivo-no-01-de-09-de-dezembro-de-2026-versao-final.pdf",
       "pagina": "Termo aditivo nº 1 (calendário)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

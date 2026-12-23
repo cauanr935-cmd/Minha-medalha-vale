@@ -170,8 +170,10 @@
     {
       "url": "https://vestibular.fgv.br/sites/default/files/2026-07/materiais/edital-unificado_01-2027.pdf",
       "pagina": "itens 2.1 e 2.6",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

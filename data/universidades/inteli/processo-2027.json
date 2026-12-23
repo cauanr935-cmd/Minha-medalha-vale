@@ -559,8 +559,10 @@
     {
       "url": "https://www.inteli.edu.br/wp-content/uploads/2026/10/Inteli-Edital-Processo-Seletivo-Inteli-Graduacao-2027-4.pdf",
       "pagina": "itens 1, 3, 5.1.7.6, 8.3.7, 8.4 e 10.2",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

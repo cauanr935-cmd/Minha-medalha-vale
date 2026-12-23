@@ -5,7 +5,7 @@
 | Etapa | Situação | Como foi verificada |
 |---|---|---|
 | 1. Motor e esquema | pronta | os 14 testes obrigatórios e casos de borda |
-| 2. Dados (10 processos) | rascunho pronto, **falta conferir** | validação Zod; soma de vagas igual à dos editais |
+| 2. Dados (13 processos) | 12 conferidos e publicados pelo Cauã em 23/12; **falta a USP** (fonte não oficial) | validação Zod; soma de vagas igual à dos editais |
 | 3. Quadro e resultado | pronta | Playwright em 360 px e desktop; axe |
 | 4. Lançamento | **depende do Cauã** | — |
 | 5. Compartilhamento e páginas | pronta | Playwright (link, imagem 1080×1920, páginas, sitemap) |

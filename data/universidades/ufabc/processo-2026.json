@@ -1942,23 +1942,31 @@
     {
       "url": "https://prograd.ufabc.edu.br/pdf/edital_58_2025_ingresso_vagas_olimpicas_2026.pdf",
       "pagina": "Edital nº 58/2025: itens 1 a 5",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     },
     {
       "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-i.pdf",
       "pagina": "Anexo I (vagas)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     },
     {
       "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-ii.pdf",
       "pagina": "Anexo II (olimpíadas)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     },
     {
       "url": "https://www.ufabc.edu.br/images/stories/comunicacao/Boletim/prograd_edital_58_anexo-iii.pdf",
       "pagina": "Anexo III (pontos)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

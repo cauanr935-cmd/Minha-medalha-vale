@@ -2489,8 +2489,10 @@
     {
       "url": "https://facens.br/wp-content/uploads/2026/01/Edital-Vagas-Olimpicas-20261.pdf",
       "pagina": "Edital 01/2026: itens 3 a 9 e Anexo I",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }

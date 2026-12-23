@@ -14195,8 +14195,10 @@
     {
       "url": "https://vestibular.unesp.br/Home/2027/manualolimpiadascientificasunesp202711122026.pdf",
       "pagina": "Resolução Unesp nº 161/2026 no manual: p. 31 a 39 (regras, vagas, olimpíadas e pontos) e Anexo III (por curso)",
-      "oficial": true
+      "oficial": true,
+      "conferidoEm": "2026-12-23",
+      "conferidoPor": "Cauã"
     }
   ],
-  "status": "rascunho"
+  "status": "publicado"
 }
