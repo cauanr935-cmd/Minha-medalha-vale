@@ -1,0 +1,52 @@
+{
+  "olimpiadaId": "oba",
+  "site": "https://site.oba.org.br/",
+  "edicao": 2026,
+  "series": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": null,
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "Gratuita.",
+    "url": "https://site.oba.org.br/inscricoes",
+    "onde": "Inscrições"
+  },
+  "paraQuem": {
+    "texto": "Alunos do 1º ano do fundamental ao fim do ensino médio, em escola cadastrada. Quem inscreve é o professor representante.",
+    "url": "https://site.oba.org.br/o-que-e-a-oba",
+    "onde": "O que é a OBA; Inscrições"
+  },
+  "comoFunciona": {
+    "texto": "Prova na escola com 10 questões de astronomia e astronáutica. Quem vai muito bem no 9º ano e no médio pode ser chamado para as seletivas das equipes internacionais.",
+    "url": "https://site.oba.org.br/o-que-e-a-oba",
+    "onde": "O que é a OBA"
+  },
+  "premiacao": {
+    "texto": "Medalhas de ouro, prata e bronze. As notas de corte mudam a cada ano.",
+    "url": "https://site.oba.org.br/o-que-e-a-oba",
+    "onde": "O que é a OBA"
+  },
+  "datas": [
+    {
+      "tipo": "inscricao",
+      "nome": "Fim das inscrições (prazo prorrogado)",
+      "de": "2026-05-08",
+      "url": "https://site.oba.org.br/inscricoes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Prova, na escola",
+      "de": "2026-05-15",
+      "url": "https://site.oba.org.br/inscricoes"
+    }
+  ],
+  "provas": "https://site.oba.org.br/provas-e-gabaritos",
+  "materiais": []
+}

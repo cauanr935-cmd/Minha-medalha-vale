@@ -118,3 +118,28 @@ export const Corte = z.strictObject({
   fonte: Fonte,
 });
 export type Corte = z.infer<typeof Corte>;
+
+/** Guia de uma olimpíada (calendário e página). Links e paráfrases; nada de provas ou apostilas copiadas. */
+export const SERIES = ['6ef', '7ef', '8ef', '9ef', '1em', '2em', '3em'] as const;
+const Bloco = z.strictObject({ texto: z.string().min(1), url: z.url(), onde: z.string().min(1) });
+export const Guia = z.strictObject({
+  olimpiadaId: id,
+  site: z.url(),
+  /** Ano da edição a que as informações se referem. */
+  edicao: z.number().int().min(2020),
+  series: z.array(z.enum(SERIES)).min(1),
+  rede: z.array(z.enum(['publica', 'privada'])).min(1).nullable(),
+  custo: Bloco.extend({ tipo: z.enum(['gratuita', 'paga', 'depende']) }).nullable(),
+  paraQuem: Bloco.nullable(),
+  comoFunciona: Bloco.nullable(),
+  premiacao: Bloco.nullable(),
+  datas: z.array(z.strictObject({
+    tipo: z.enum(['inscricao', 'prova', 'resultado']), nome: z.string().min(1), de: dia, ate: dia.optional(), url: z.url(),
+  })),
+  provas: z.url().nullable(),
+  materiais: z.array(z.strictObject({ titulo: z.string().min(1), url: z.url() })),
+  // Só existem depois que uma pessoa conferiu.
+  conferidoEm: dia.optional(),
+  conferidoPor: z.string().min(1).optional(),
+});
+export type Guia = z.infer<typeof Guia>;

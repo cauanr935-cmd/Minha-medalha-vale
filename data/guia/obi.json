@@ -1,0 +1,109 @@
+{
+  "olimpiadaId": "obi",
+  "site": "https://olimpiada.ic.unicamp.br/",
+  "edicao": 2026,
+  "series": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": null,
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "Gratuita para escolas e competidores.",
+    "url": "https://olimpiada.ic.unicamp.br/",
+    "onde": "página inicial"
+  },
+  "paraQuem": {
+    "texto": "Alunos do ensino fundamental, médio e técnico, e quem cursa pela 1ª vez o 1º ano da graduação. Quem inscreve é o coordenador da escola.",
+    "url": "https://olimpiada.ic.unicamp.br/info/como_participar_aluno/",
+    "onde": "Inscrição de competidores; Quem pode participar"
+  },
+  "comoFunciona": {
+    "texto": "Três fases. Modalidade Iniciação: prova no papel, de múltipla escolha. Modalidade Programação: prova no computador.",
+    "url": "https://olimpiada.ic.unicamp.br/info/como_participar_aluno/",
+    "onde": "Provas"
+  },
+  "premiacao": {
+    "texto": "Os melhores da fase nacional ganham medalhas de ouro, prata e bronze.",
+    "url": "https://olimpiada.ic.unicamp.br/info/como_participar_aluno/",
+    "onde": "Premiação"
+  },
+  "datas": [
+    {
+      "tipo": "inscricao",
+      "nome": "Inscrições abrem",
+      "de": "2026-03-06",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "inscricao",
+      "nome": "Fim das inscrições, Iniciação (18h)",
+      "de": "2026-05-26",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "inscricao",
+      "nome": "Fim das inscrições, Programação (18h)",
+      "de": "2026-06-08",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 1, Iniciação",
+      "de": "2026-05-27",
+      "ate": "2026-05-29",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 1, Programação",
+      "de": "2026-06-10",
+      "ate": "2026-06-12",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 2, Iniciação",
+      "de": "2026-08-06",
+      "ate": "2026-08-07",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 2, Programação",
+      "de": "2026-08-20",
+      "ate": "2026-08-21",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 3, Iniciação",
+      "de": "2026-09-26",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "prova",
+      "nome": "Fase 3, Programação",
+      "de": "2026-10-03",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/datas_importantes"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Resultado final",
+      "de": "2026-10-22",
+      "url": "https://olimpiada.ic.unicamp.br/calendario/"
+    }
+  ],
+  "provas": "https://olimpiada.ic.unicamp.br/passadas/",
+  "materiais": [
+    {
+      "titulo": "Cursos de programação gratuitos (SACI)",
+      "url": "https://olimpiada.ic.unicamp.br/saci/cursos"
+    }
+  ]
+}

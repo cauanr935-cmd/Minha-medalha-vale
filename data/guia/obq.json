@@ -1,0 +1,45 @@
+{
+  "olimpiadaId": "obq",
+  "site": "https://obquimica.org",
+  "edicao": 2026,
+  "series": [
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": [
+    "publica",
+    "privada"
+  ],
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "A participação é gratuita. Pedir revisão de prova tem taxa, com isenção para escola pública.",
+    "url": "https://obquimica.org",
+    "onde": "Perguntas frequentes; Regulamento 2026, art. 20"
+  },
+  "paraQuem": {
+    "texto": "Estudantes do ensino médio de escolas públicas e privadas, em estados com coordenação estadual. A entrada é pelas olimpíadas estaduais.",
+    "url": "https://obquimica.org/olimpiada/olimpiada-brasileira-de-quimica",
+    "onde": "Regulamento 2026, art. 4º"
+  },
+  "comoFunciona": {
+    "texto": "Prova teórica presencial de 4 horas. Os medalhistas da 1ª e 2ª séries seguem para fases que definem as equipes internacionais.",
+    "url": "https://obquimica.org/olimpiada/olimpiada-brasileira-de-quimica",
+    "onde": "Regulamento 2026, arts. 6º, 9º e 14 a 16"
+  },
+  "premiacao": {
+    "texto": "Medalhas de ouro, prata e bronze e menção honrosa (nota acima de 49,99).",
+    "url": "https://obquimica.org/olimpiada/olimpiada-brasileira-de-quimica",
+    "onde": "Regulamento 2026, art. 23"
+  },
+  "datas": [
+    {
+      "tipo": "resultado",
+      "nome": "Resultado final",
+      "de": "2026-11-13",
+      "url": "https://obquimica.org/noticias/resultado-obq-2026"
+    }
+  ],
+  "provas": "https://obquimica.org/olimpiada/olimpiada-brasileira-de-quimica",
+  "materiais": []
+}

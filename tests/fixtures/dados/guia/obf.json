@@ -1,0 +1,36 @@
+{
+  "olimpiadaId": "obf",
+  "site": "https://exemplo.invalid/obf",
+  "edicao": 2026,
+  "series": [
+    "1em"
+  ],
+  "rede": [
+    "publica"
+  ],
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "Custo fictício.",
+    "url": "https://exemplo.invalid/r",
+    "onde": "item 1"
+  },
+  "paraQuem": {
+    "texto": "Público fictício.",
+    "url": "https://exemplo.invalid/r",
+    "onde": "item 2"
+  },
+  "comoFunciona": null,
+  "premiacao": null,
+  "datas": [
+    {
+      "tipo": "prova",
+      "nome": "Prova fictícia",
+      "de": "2026-05-01",
+      "url": "https://exemplo.invalid/c"
+    }
+  ],
+  "provas": null,
+  "materiais": [],
+  "conferidoEm": "2026-12-01",
+  "conferidoPor": "teste"
+}

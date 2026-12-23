@@ -1,0 +1,44 @@
+{
+  "olimpiadaId": "obm",
+  "site": "https://www.obm.org.br",
+  "edicao": 2026,
+  "series": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": null,
+  "custo": null,
+  "paraQuem": {
+    "texto": "Só por convite: por exemplo, ouro na OBMEP do ano anterior, premiados na OBM ou na TM² do ano anterior, medalhistas da Jacob Palis do ano e os melhores das olimpíadas regionais apoiadas.",
+    "url": "https://www.obm.org.br/informacoes-gerais/como-participar/",
+    "onde": "Como participar, níveis 1 a 3"
+  },
+  "comoFunciona": {
+    "texto": "Fase única para os convidados. Nível 1: 6º e 7º ano. Nível 2: 8º e 9º ano. Nível 3: ensino médio.",
+    "url": "https://www.obm.org.br/informacoes-gerais/como-participar/",
+    "onde": "Entenda os níveis de participação"
+  },
+  "premiacao": null,
+  "datas": [
+    {
+      "tipo": "prova",
+      "nome": "Dias de prova",
+      "de": "2026-10-08",
+      "ate": "2026-10-09",
+      "url": "https://www.obm.org.br/informacoes-gerais/calendario/"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Premiados",
+      "de": "2026-12-14",
+      "url": "https://www.obm.org.br/informacoes-gerais/calendario/"
+    }
+  ],
+  "provas": "https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/",
+  "materiais": []
+}

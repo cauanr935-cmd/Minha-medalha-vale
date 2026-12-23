@@ -1,0 +1,38 @@
+---
+import { avisoDeEdicao, NOME_CUSTO, NOME_SERIE, periodoDaData } from '../lib/guia';
+import { CICLO_ATUAL } from '../motor/config';
+import type { Guia } from '../motor/esquema';
+
+interface Props { g: Guia; sigla: string }
+const { g, sigla } = Astro.props;
+const conferido = !!(g.paraQuem || g.comoFunciona || g.datas.length);
+const blocos = [
+  ['Para quem é', g.paraQuem], ['Como funciona', g.comoFunciona], ['Premiação', g.premiacao], ['Custo', g.custo],
+] as const;
+---
+<section aria-labelledby="guia" class="cartao mt-4 space-y-3">
+  <h2 id="guia" class="text-xl">Guia da {sigla}</h2>
+  <p class="flex flex-wrap gap-x-4 [&>a]:py-1">
+    <a href={g.site} target="_blank" rel="noopener">Site oficial</a>
+    {g.provas && <a href={g.provas} target="_blank" rel="noopener">Provas anteriores</a>}
+    {g.materiais.map((m) => <a href={m.url} target="_blank" rel="noopener">{m.titulo}</a>)}
+  </p>
+  {!conferido && <p>Informações ainda não conferidas neste site: veja no site oficial.</p>}
+  {conferido && (
+    <p class="text-sm">Séries: {g.series.map((s) => NOME_SERIE[s]).join(', ')}.{g.custo && ` ${NOME_CUSTO[g.custo.tipo]}.`}</p>
+  )}
+  {blocos.map(([titulo, b]) => b && (
+    <div>
+      <h3 class="text-base">{titulo}</h3>
+      <p>{b.texto} <a class="text-sm" href={b.url} target="_blank" rel="noopener">Fonte<span class="sr-only">: {titulo}</span></a><span class="text-sm text-suave">, {b.onde}</span></p>
+    </div>
+  ))}
+  {g.datas.length > 0 && (
+    <div>
+      <h3 class="text-base">Datas</h3>
+      <p class="text-sm font-bold text-[#ffd84d]">{avisoDeEdicao(g.edicao, CICLO_ATUAL)}</p>
+      <ul>{g.datas.map((d) => <li><strong>{periodoDaData(d)}</strong>: <a href={d.url} target="_blank" rel="noopener">{d.nome}</a></li>)}</ul>
+    </div>
+  )}
+  {conferido && <p class="text-sm text-suave">{g.conferidoEm ? `Conferido em ${g.conferidoEm.split('-').reverse().join('/')}.` : 'Ainda não conferido por uma pessoa.'}</p>}
+</section>

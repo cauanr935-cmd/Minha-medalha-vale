@@ -2,10 +2,10 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { z } from 'zod';
-import { Corte, Olimpiada, Processo, Universidade } from '../motor/esquema';
+import { Corte, Guia, Olimpiada, Processo, Universidade } from '../motor/esquema';
 
 export type DadosUniversidade = { universidade: Universidade; processo: Processo; cortes: Corte[] };
-export type Dados = { olimpiadas: Olimpiada[]; universidades: DadosUniversidade[] };
+export type Dados = { olimpiadas: Olimpiada[]; universidades: DadosUniversidade[]; guias: Guia[] };
 
 function ler<T>(arquivo: string, esquema: z.ZodType<T>): T {
   let bruto: unknown;
@@ -64,7 +64,20 @@ export function carregarTudo(pasta = pastaDeDados()): Dados {
     for (const p of processos) conferir(dir, universidade, p, cortes, ids);
     universidades.push({ universidade, processo: processos.at(-1)!, cortes });
   }
-  return { olimpiadas, universidades };
+  const pastaGuia = join(pasta, 'guia');
+  const guias = (existsSync(pastaGuia) ? readdirSync(pastaGuia).filter((f) => f.endsWith('.json')).sort() : []).map((f) => {
+    const g = ler(join(pastaGuia, f), Guia);
+    if (f !== `${g.olimpiadaId}.json` || !ids.has(g.olimpiadaId)) throw new Error(`${f}: olimpíada sem cadastro ou nome de arquivo errado`);
+    for (const d of g.datas) if (d.ate && d.ate < d.de) throw new Error(`${f}: data invertida em "${d.nome}"`);
+    return g;
+  });
+  return { olimpiadas, universidades, guias };
+}
+
+/** Guia não conferido por uma pessoa vai para o site só com os links oficiais. */
+export function soLinksSeNaoConferido(g: Guia): Guia {
+  if (incluirRascunhos() || g.conferidoPor) return g;
+  return { ...g, rede: null, custo: null, paraQuem: null, comoFunciona: null, premiacao: null, datas: [] };
 }
 
 export const incluirRascunhos = () => process.env.INCLUIR_RASCUNHOS === '1';
@@ -82,6 +95,7 @@ export function carregarSite(): Dados & { emBreve: Universidade[] } {
   const entra = (d: DadosUniversidade) => d.processo.status === 'publicado' || incluirRascunhos();
   return {
     olimpiadas: tudo.olimpiadas,
+    guias: tudo.guias.map(soLinksSeNaoConferido),
     universidades: tudo.universidades.filter(entra).map((d) => ({
       ...d,
       processo: semPlanoNaoConferido(d.processo),

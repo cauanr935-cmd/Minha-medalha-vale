@@ -1,0 +1,69 @@
+{
+  "olimpiadaId": "obr",
+  "site": "https://obr.robocup.org.br/",
+  "edicao": 2026,
+  "series": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": [
+    "publica",
+    "privada"
+  ],
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "Inscrições gratuitas, feitas por um professor ou tutor.",
+    "url": "https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-brasileira-de-robotica-2026/",
+    "onde": "segundo parágrafo"
+  },
+  "paraQuem": {
+    "texto": "Estudantes do fundamental, médio e técnico integrado, de escolas públicas ou privadas.",
+    "url": "https://obr.robocup.org.br/modalidade-teorica/",
+    "onde": "Níveis; notícia de abertura das inscrições"
+  },
+  "comoFunciona": {
+    "texto": "Modalidade teórica: prova escrita em duas fases (só uma no 1º ano do fundamental).",
+    "url": "https://obr.robocup.org.br/modalidade-teorica/",
+    "onde": "Fase 1 e Fase 2"
+  },
+  "premiacao": {
+    "texto": "Medalhas de ouro, prata e bronze e certificados de honra ao mérito.",
+    "url": "https://obr.robocup.org.br/modalidade-teorica/",
+    "onde": "Premiações"
+  },
+  "datas": [
+    {
+      "tipo": "inscricao",
+      "nome": "Inscrição",
+      "de": "2026-03-12",
+      "ate": "2026-06-12",
+      "url": "https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-brasileira-de-robotica-2026/"
+    },
+    {
+      "tipo": "prova",
+      "nome": "1ª fase",
+      "de": "2026-06-08",
+      "ate": "2026-06-12",
+      "url": "https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-brasileira-de-robotica-2026/"
+    },
+    {
+      "tipo": "prova",
+      "nome": "2ª fase",
+      "de": "2026-08-11",
+      "ate": "2026-08-13",
+      "url": "https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-brasileira-de-robotica-2026/"
+    }
+  ],
+  "provas": "https://obr.robocup.org.br/documentos-e-manuais/",
+  "materiais": [
+    {
+      "titulo": "Manual de estudos da modalidade teórica (2026)",
+      "url": "https://obr.robocup.org.br/wp-content/uploads/2026/05/OBR2026_MT_Manual-de-Estudos.pdf"
+    }
+  ]
+}

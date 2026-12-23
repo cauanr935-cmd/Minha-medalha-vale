@@ -1,0 +1,70 @@
+{
+  "olimpiadaId": "obfep",
+  "site": "https://www1.fisica.org.br/~obfep/",
+  "edicao": 2026,
+  "series": [
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": [
+    "publica"
+  ],
+  "custo": {
+    "tipo": "gratuita",
+    "texto": "Inscrição gratuita. Transporte e hospedagem para a 2ª fase são por conta do candidato.",
+    "url": "https://www1.fisica.org.br/~obfep/regulamento-2026/",
+    "onde": "itens 1.2 e 4.9.1"
+  },
+  "paraQuem": {
+    "texto": "Alunos de escolas públicas com professor credenciado: 9º ano e ensino médio. A EJA (8º e 9º ano e médio) também participa.",
+    "url": "https://www1.fisica.org.br/~obfep/regulamento-2026/",
+    "onde": "itens 2.3 e 2.11"
+  },
+  "comoFunciona": {
+    "texto": "1ª fase: múltipla escolha, na escola. 2ª fase: parte teórica discursiva e parte experimental, em centros de aplicação.",
+    "url": "https://www1.fisica.org.br/~obfep/regulamento-2026/",
+    "onde": "itens 3.1 a 4.4"
+  },
+  "premiacao": {
+    "texto": "Medalhas nacionais e estaduais e menções honrosas, pela nota da 2ª fase.",
+    "url": "https://www1.fisica.org.br/~obfep/regulamento-2026/",
+    "onde": "itens 4.10 e 5.1 a 5.11"
+  },
+  "datas": [
+    {
+      "tipo": "inscricao",
+      "nome": "Inscrição das escolas (prazo prorrogado)",
+      "de": "2026-03-14",
+      "ate": "2026-06-01",
+      "url": "https://www1.fisica.org.br/~obfep/calendario-2026"
+    },
+    {
+      "tipo": "prova",
+      "nome": "1ª fase, na escola",
+      "de": "2026-08-12",
+      "url": "https://www1.fisica.org.br/~obfep/calendario-2026"
+    },
+    {
+      "tipo": "prova",
+      "nome": "2ª fase",
+      "de": "2026-10-31",
+      "url": "https://www1.fisica.org.br/~obfep/calendario-2026"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Resultado final: prazo máximo (3ª e 4ª séries)",
+      "de": "2026-12-11",
+      "url": "https://www1.fisica.org.br/~obfep/calendario-2026"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Resultado final: prazo máximo (demais séries)",
+      "de": "2027-01-11",
+      "url": "https://www1.fisica.org.br/~obfep/calendario-2026"
+    }
+  ],
+  "provas": "https://www1.fisica.org.br/~obfep/provas/",
+  "materiais": []
+}

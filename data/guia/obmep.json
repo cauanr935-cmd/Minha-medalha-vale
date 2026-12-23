@@ -1,0 +1,79 @@
+{
+  "olimpiadaId": "obmep",
+  "site": "https://www.obmep.org.br",
+  "edicao": 2026,
+  "series": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em"
+  ],
+  "rede": [
+    "publica",
+    "privada"
+  ],
+  "custo": {
+    "tipo": "depende",
+    "texto": "Escola pública não paga. Escola privada paga taxa (no mínimo R$ 200,00 por nível). Quem inscreve é a escola.",
+    "url": "https://www.obmep.org.br/regulamento.htm",
+    "onde": "itens 2.3.1, 2.3.2 e 2.3.11"
+  },
+  "paraQuem": {
+    "texto": "Alunos do 6º ao 9º ano do fundamental e do ensino médio, de escolas públicas e privadas. A inscrição é feita pela escola.",
+    "url": "https://www.obmep.org.br/regulamento.htm",
+    "onde": "itens 1.3, 2.1.3 e 2.5.1"
+  },
+  "comoFunciona": {
+    "texto": "1ª fase: prova objetiva de 20 questões, aplicada na própria escola. 2ª fase: prova discursiva de 6 questões, para quem se classificar.",
+    "url": "https://www.obmep.org.br/regulamento.htm",
+    "onde": "itens 4.1.1, 5.1.1 e 5.5.5"
+  },
+  "premiacao": {
+    "texto": "Medalhas nacionais (650 de ouro, 1.950 de prata e 5.850 de bronze) e 51.000 menções honrosas, além de medalhas estaduais. Só a 2ª fase premia.",
+    "url": "https://www.obmep.org.br/regulamento.htm",
+    "onde": "item 6.1.1"
+  },
+  "datas": [
+    {
+      "tipo": "inscricao",
+      "nome": "Inscrição das escolas",
+      "de": "2026-02-04",
+      "ate": "2026-03-16",
+      "url": "https://www.obmep.org.br/calendario.htm"
+    },
+    {
+      "tipo": "prova",
+      "nome": "1ª fase, na escola",
+      "de": "2026-06-09",
+      "url": "https://www.obmep.org.br/calendario.htm"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Classificados para a 2ª fase",
+      "de": "2026-08-03",
+      "url": "https://www.obmep.org.br/calendario.htm"
+    },
+    {
+      "tipo": "prova",
+      "nome": "2ª fase",
+      "de": "2026-10-17",
+      "url": "https://www.obmep.org.br/calendario.htm"
+    },
+    {
+      "tipo": "resultado",
+      "nome": "Premiados",
+      "de": "2026-12-15",
+      "url": "https://www.obmep.org.br/calendario.htm"
+    }
+  ],
+  "provas": "https://www.obmep.org.br/provas.htm",
+  "materiais": [
+    {
+      "titulo": "Portal do Saber da OBMEP",
+      "url": "https://portaldosaber.obmep.org.br/"
+    }
+  ]
+}

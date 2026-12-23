@@ -1,0 +1,71 @@
+---
+import { carregarSite } from '../dados/carregar';
+import Base from '../layouts/Base.astro';
+import { avisoDeEdicao, NOME_CUSTO, NOME_SERIE, periodoDaData } from '../lib/guia';
+import { CICLO_ATUAL } from '../motor/config';
+import { SERIES } from '../motor/esquema';
+
+const { guias, olimpiadas } = carregarSite();
+const porId = new Map(olimpiadas.map((o) => [o.id, o]));
+const AREAS: Record<string, string> = {
+  matematica: 'Matemática', fisica: 'Física', quimica: 'Química', biologia: 'Biologia', informatica: 'Informática e robótica',
+  astronomia: 'Astronomia', humanas: 'Ciências humanas', linguagens: 'Linguagens', ciencias: 'Ciências', outra: 'Outras',
+};
+const itens = guias.map((g) => ({ g, o: porId.get(g.olimpiadaId)! })).sort((a, b) => a.o.sigla.localeCompare(b.o.sigla, 'pt-BR'));
+const semGuia = ['obb', 'obf', 'onhb'].filter((id) => porId.has(id) && !guias.some((g) => g.olimpiadaId === id)).map((id) => porId.get(id)!);
+const areas = [...new Set(itens.map((i) => i.o.area))];
+---
+<Base titulo="Calendário das olimpíadas · Minha Medalha Vale"
+  descricao="Inscrição, provas e resultados das principais olimpíadas científicas, com o link oficial de cada data.">
+  <h1 class="text-3xl">Calendário das olimpíadas</h1>
+  <p class="mb-3">Inscrição, provas e resultados, sempre com o site oficial.</p>
+  <form id="filtros" role="search" aria-label="Filtrar olimpíadas" class="grid gap-2 sm:grid-cols-2">
+    <label class="text-sm font-bold">Área
+      <select name="area" class="campo font-normal"><option value="">Todas</option>{areas.map((a) => <option value={a}>{AREAS[a]}</option>)}</select>
+    </label>
+    <label class="text-sm font-bold">Série
+      <select name="serie" class="campo font-normal"><option value="">Todas</option>{SERIES.map((s) => <option value={s}>{NOME_SERIE[s]}</option>)}</select>
+    </label>
+    <label class="text-sm font-bold">Rede de ensino
+      <select name="rede" class="campo font-normal"><option value="">Todas</option><option value="publica">Escola pública</option><option value="privada">Escola privada</option></select>
+    </label>
+    <label class="text-sm font-bold">Custo
+      <select name="custo" class="campo font-normal"><option value="">Todos</option>{Object.entries(NOME_CUSTO).map(([v, t]) => <option value={v}>{t}</option>)}</select>
+    </label>
+  </form>
+  <p id="contagem" role="status" class="my-2 text-sm"></p>
+  <ul class="space-y-3">
+    {itens.map(({ g, o }) => (
+      <li class="cartao" data-area={o.area} data-series={g.datas.length ? g.series.join(' ') : ''} data-rede={g.rede?.join(' ') ?? ''} data-custo={g.custo?.tipo ?? ''}>
+        <h2 class="text-lg"><a href={`/olimpiadas/${o.id}`}>{o.sigla}</a></h2>
+        <p class="text-sm text-suave">{o.nome}</p>
+        {g.datas.length ? (
+          <>
+            <p class="text-sm font-bold text-[#ffd84d]">{avisoDeEdicao(g.edicao, CICLO_ATUAL)}</p>
+            <ul class="mt-2 space-y-1">
+              {g.datas.map((d) => <li><strong>{periodoDaData(d)}</strong>: <a href={d.url} target="_blank" rel="noopener">{d.nome}</a></li>)}
+            </ul>
+          </>
+        ) : <p class="mt-1 text-sm">Datas ainda não conferidas neste site.</p>}
+        <p class="mt-2 text-sm">{g.custo ? `${NOME_CUSTO[g.custo.tipo]}. ` : ''}<a class="inline-block py-1" href={g.site} target="_blank" rel="noopener">Site oficial da {o.sigla}</a></p>
+      </li>
+    ))}
+  </ul>
+  {semGuia.length > 0 && (
+    <p class="mt-4 text-sm">Ainda sem calendário aqui: {semGuia.map((o, i) => <>{i > 0 && ', '}<a href={`/olimpiadas/${o.id}`}>{o.sigla}</a></>)}.</p>
+  )}
+  <p class="mt-4 text-sm text-suave">Quando o site não informa rede ou custo, a olimpíada continua aparecendo no filtro.</p>
+</Base>
+<script>
+  import { passa } from '../lib/guia';
+  const form = document.querySelector<HTMLFormElement>('#filtros')!;
+  const cartoes = [...document.querySelectorAll<HTMLElement>('li[data-area]')];
+  const filtrar = () => {
+    const f = Object.fromEntries(new FormData(form)) as { area: string; serie: string; rede: string; custo: string };
+    for (const c of cartoes) c.hidden = !passa(c.dataset as { area: string; series: string; rede: string; custo: string }, f);
+    const n = cartoes.filter((c) => !c.hidden).length;
+    document.querySelector('#contagem')!.textContent = `${n} ${n === 1 ? 'olimpíada' : 'olimpíadas'}.`;
+  };
+  form.addEventListener('change', filtrar);
+  filtrar();
+</script>
