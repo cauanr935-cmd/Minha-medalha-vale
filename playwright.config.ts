@@ -19,6 +19,7 @@ export default defineConfig({
       ASTRO_PREVIEW_BACKGROUND: '0', // o Playwright precisa do servidor em primeiro plano
       DADOS_DIR: 'tests/fixtures/dados', OUT_DIR: 'dist-e2e', INCLUIR_RASCUNHOS: '0',
       REPO_URL: 'https://github.com/exemplo/repo', CONTATO_URL: '', CF_ANALYTICS_TOKEN: '',
+      GOATCOUNTER_URL: 'http://localhost:4329/contador', // simulado nos testes
     },
   },
 });

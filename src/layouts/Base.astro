@@ -12,6 +12,9 @@ interface Props { titulo: string; descricao: string; imagem?: string }
 const { titulo, descricao, imagem = '/og/inicio.png' } = Astro.props;
 const canonica = new URL(Astro.url.pathname, Astro.site);
 const token = process.env.CF_ANALYTICS_TOKEN;
+// Sem a variável, só a publicação oficial na Vercel conta: cópias do projeto e o localhost ficam de fora.
+const oficial = process.env.VERCEL_PROJECT_PRODUCTION_URL === 'minha-medalha-vale.vercel.app';
+const contador = (process.env.GOATCOUNTER_URL || (oficial ? 'https://cauan.goatcounter.com' : '')).replace(/\/$/, '');
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -53,6 +56,36 @@ const token = process.env.CF_ANALYTICS_TOKEN;
     <main class="mx-auto min-h-screen max-w-3xl px-4 pb-10"><slot /></main>
     <footer class="mx-auto max-w-3xl border-t border-borda px-4 py-5 text-sm text-suave">
       <p>Gratuito e de código aberto. Sem cadastro: suas medalhas ficam só neste aparelho.</p>
+      {contador && <p id="acessos" data-contador={contador} data-testid="acessos" hidden></p>}
     </footer>
+    {contador && (
+      <script is:inline>
+        (function () {
+          var alvo = document.getElementById('acessos');
+          var base = alvo.dataset.contador;
+          function mostrar() {
+            fetch(base + '/counter/TOTAL.json')
+              .then(function (r) { return r.ok ? r.json() : null; })
+              .then(function (d) {
+                var n = d && Number(String(d.count).replace(/\D/g, ''));
+                if (!n) return;
+                alvo.textContent = n === 1
+                  ? '1 aparelho já acessou este site.'
+                  : n.toLocaleString('pt-BR') + ' aparelhos já acessaram este site.';
+                alvo.hidden = false;
+              })
+              .catch(function () {});
+          }
+          // Cada navegador conta uma vez só. Sem armazenamento, não conta, para não repetir.
+          try {
+            if (!localStorage.getItem('mmv-contado')) {
+              localStorage.setItem('mmv-contado', '1');
+              new Image().src = base + '/count?p=/aparelho';
+            }
+          } catch (e) {}
+          mostrar();
+        })();
+      </script>
+    )}
   </body>
 </html>
