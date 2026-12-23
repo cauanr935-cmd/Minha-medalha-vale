@@ -90,6 +90,9 @@ O aluno salva cursos pelo cartão do resultado. Ficam só no aparelho (`minha-me
 ### 3.6 E se eu ganhar…? (`/e-se`, pedido do Cauã em 23/12/2026)
 Medalhas imaginadas ficam só na memória da página: nunca vão para o quadro, o link ou a imagem. Contam como da última edição encerrada e do ensino médio; só entram se forem melhores que a real da mesma edição. A comparação usa o motor do resultado e mostra cursos novos, mudanças de faixa e onde só os pontos sobem. Busca inversa: por nome de curso, o que cada universidade aceita, da maior pontuação para a menor, sem comparar escalas entre universidades.
 
+### 3.7 Calendário e guia (`/calendario` e `/olimpiadas/<id>`, pedido do Cauã em 23/12/2026)
+Dados em `data/guia/<olimpiadaId>.json`, só dos sites oficiais, com link e item. Sem `conferidoPor`, o site mostra apenas os links. Datas de edição anterior ao ciclo são sempre identificadas. Filtros por área, série, rede e custo; informação desconhecida não esconde a olimpíada. Provas e materiais: só links.
+
 ### 3.4 Páginas de conteúdo
 Geradas dos mesmos dados, para quem chega pelo Google:
 - `/universidades/[slug]`: regras, cursos, olimpíadas aceitas, datas e fontes.
