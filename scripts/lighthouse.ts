@@ -34,7 +34,7 @@ await new Promise<void>((ok) => servidor.listen(4331, ok));
 const chrome = await launch({ chromeFlags: ['--headless=new'] });
 let falhou = false;
 try {
-  const rotas = ['/', '/resultado#m=obmep.2025.o.1,obf.2024.b.1,obq.2025.p.1', '/universidades/unesp', '/olimpiadas/obmep', '/plano'];
+  const rotas = ['/', '/resultado#m=obmep.2025.o.1,obf.2024.b.1,obq.2025.p.1', '/universidades/unesp', '/olimpiadas/obmep', '/plano', '/e-se'];
   for (const rota of rotas) {
     const r = await lighthouse(`http://localhost:4331${rota}`, {
       port: chrome.port, onlyCategories: ['performance', 'accessibility'], output: 'json', logLevel: 'error',

@@ -87,6 +87,9 @@ Cartão de curso:
 ### 3.5 Meu plano (`/plano`, pedido do Cauã em 23/12/2026)
 O aluno salva cursos pelo cartão do resultado. Ficam só no aparelho (`minha-medalha-vale:plano:v1`, separado das medalhas). Por universidade: prazo, link oficial, limite de cursos com aviso, documentos marcáveis, taxa e isenção. Botão de calendário `.ics` (abertura e fim, lembretes 7 dias e 1 dia antes; nada de data de ano anterior) e versão para impressão. Documentos e taxa só aparecem depois de conferidos por uma pessoa (`fontePlano`).
 
+### 3.6 E se eu ganhar…? (`/e-se`, pedido do Cauã em 23/12/2026)
+Medalhas imaginadas ficam só na memória da página: nunca vão para o quadro, o link ou a imagem. Contam como da última edição encerrada e do ensino médio; só entram se forem melhores que a real da mesma edição. A comparação usa o motor do resultado e mostra cursos novos, mudanças de faixa e onde só os pontos sobem. Busca inversa: por nome de curso, o que cada universidade aceita, da maior pontuação para a menor, sem comparar escalas entre universidades.
+
 ### 3.4 Páginas de conteúdo
 Geradas dos mesmos dados, para quem chega pelo Google:
 - `/universidades/[slug]`: regras, cursos, olimpíadas aceitas, datas e fontes.

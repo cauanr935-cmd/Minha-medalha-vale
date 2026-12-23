@@ -229,6 +229,7 @@ export default function ResultadoApp({ ciclo }: { ciclo: number }) {
           {!compartilhado && <a className="botao botao-contorno" href="/">Editar medalhas</a>}
           <button type="button" className="botao botao-principal" onClick={compartilharImagem}>Compartilhar imagem</button>
           <button type="button" className="botao botao-contorno" onClick={copiarLink}>Copiar link</button>
+          <a className="botao botao-contorno" href="/e-se">E se eu ganhar…?</a>
         </div>
         <p role="status" className="mt-2 text-sm break-all">{aviso}</p>
         {antigos.length > 0 && (

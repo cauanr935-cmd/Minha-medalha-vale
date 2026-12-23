@@ -1,0 +1,12 @@
+---
+import ESeApp from '../components/ESeApp';
+import Base from '../layouts/Base.astro';
+import { CICLO_ATUAL } from '../motor/config';
+---
+<Base titulo="E se eu ganhar…? · Minha Medalha Vale"
+  descricao="Imagine uma medalha e veja quais cursos ela abriria, ou escolha um curso e veja quais olimpíadas valem mais.">
+  <h1 class="mb-1 text-2xl sm:text-3xl">E se eu ganhar…?</h1>
+  <p class="mb-3">Imagine medalhas e compare. Elas não são salvas nem entram no seu quadro.</p>
+  <noscript><p>Para simular, o site precisa de JavaScript.</p></noscript>
+  <ESeApp client:load ciclo={CICLO_ATUAL} />
+</Base>

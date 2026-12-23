@@ -184,6 +184,10 @@ export default function QuadroApp({ olimpiadas, ciclo }: Props) {
         </div>
       </fieldset>
 
+      {pronto && total === 0 && (
+        <p className="mt-4">Ainda não tem medalha? <a href="/e-se">Veja o que ela abriria</a>.</p>
+      )}
+
       {total > 0 && (
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <a className="botao botao-principal" href="/resultado">Ver onde {total === 1 ? 'ela entra' : 'elas entram'}</a>
