@@ -13,8 +13,26 @@ Sem cadastro, sem anúncio e sem guardar dado seu: as medalhas ficam só no seu 
 
 *A segunda captura usa universidades fictícias, dos testes.*
 
-## Situação dos dados
-USP, UFC, Unicamp, UFABC, Unesp, UFMS, UFCG, IMPA Tech e FGV (EPPG e EESP) estão levantadas como **rascunho** e ainda **não aparecem no site**: falta a conferência humana (veja [`docs/conferencia/`](docs/conferencia/README.md)).
+## Status do projeto (23/12/2026)
+**O site ainda não está no ar.** As funções principais estão prontas: quadro de medalhas, resultado com a conta explicada, imagem para compartilhar e páginas por universidade e olimpíada.
+
+**Dados:** 12 processos conferidos e publicados. Aparecem no site ao rodar o projeto.
+
+| Universidade | Edital usado |
+|---|---|
+| FGV EESP, FGV EPPG, IMPA Tech, Inteli, UENF, UFC, UFCG, UFMS, Unesp, Unicamp | 2027 |
+| Facens, UFABC | 2026 |
+| USP | 2027, ainda **rascunho** (fonte não oficial), não aparece no site |
+
+As notas de corte já levantadas (UFC 2027 e UFABC 2026) ainda não foram conferidas, então não aparecem no site.
+
+**Falta para o lançamento:**
+- conferir a USP em fonte oficial;
+- incluir o Insper;
+- testar com alunos, no celular;
+- definir nome e domínio e criar o projeto na Cloudflare.
+
+Detalhes em [`docs/progresso.md`](docs/progresso.md).
 
 ## Rodar no seu computador
 Precisa de Node 22.12 ou mais novo e do Google Chrome (para os testes de interface).
