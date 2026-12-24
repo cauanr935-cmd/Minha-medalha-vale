@@ -2,35 +2,42 @@
 
 **Descubra onde suas medalhas entram.** Site gratuito e de código aberto: você coloca suas medalhas de olimpíadas científicas e vê em quais universidades e cursos pode concorrer a vagas olímpicas, com a conta explicada.
 
-Sem cadastro, sem anúncio e sem guardar dado seu: as medalhas ficam só no seu aparelho.
+**No ar: [minha-medalha-vale.vercel.app](https://minha-medalha-vale.vercel.app)**
+
+Sem cadastro e sem anúncio: as medalhas ficam só no seu aparelho.
 
 > "Minha Medalha Vale" é um nome provisório.
 
 <p>
-  <img src="docs/img/quadro.png" alt="Quadro de medalhas na tela inicial" width="300">
-  <img src="docs/img/resultado.png" alt="Resultado com cursos e faixas de chance (dados fictícios)" width="300">
+  <img src="docs/img/quadro.png" alt="Tela inicial com três medalhas penduradas no quadro" width="300">
+  <img src="docs/img/resultado.png" alt="Resultado com os cursos onde as medalhas entram e o resumo por faixa de chance" width="300">
 </p>
 
-*A segunda captura usa universidades fictícias, dos testes.*
+*Medalhas de exemplo, com os dados publicados em 24/12/2026.*
 
-## Status do projeto (23/12/2026)
-**O site ainda não está no ar.** As funções principais estão prontas: quadro de medalhas, resultado com a conta explicada, imagem para compartilhar e páginas por universidade e olimpíada.
+## O que dá para fazer
+- **Resultado:** os cursos onde suas medalhas entram, com a conta explicada, imagem e link para compartilhar.
+- **Meu plano:** salvar cursos e ver prazos, documentos, taxas e calendário, com impressão.
+- **E se eu ganhar?:** imaginar uma medalha e comparar, ou escolher um curso e ver quais olimpíadas valem mais.
+- **Consultar:** páginas por universidade e por olimpíada, guia das principais olimpíadas e calendário.
 
-**Dados:** 12 processos conferidos e publicados. Aparecem no site ao rodar o projeto.
+A estimativa não é garantia: confira sempre o edital antes de se inscrever.
+
+## Status do projeto (24/12/2026)
+**O site está no ar**, com 13 processos conferidos na fonte oficial.
 
 | Universidade | Edital usado |
 |---|---|
-| FGV EESP, FGV EPPG, IMPA Tech, Inteli, UENF, UFC, UFCG, UFMS, Unesp, Unicamp | 2027 |
+| FGV EESP, FGV EPPG, IMPA Tech, Inteli, UENF, UFC, UFCG, UFMS, Unesp, Unicamp, USP | 2027 |
 | Facens, UFABC | 2026 |
-| USP | 2027, ainda **rascunho** (fonte não oficial), não aparece no site |
 
-As notas de corte já levantadas (UFC 2027 e UFABC 2026) ainda não foram conferidas, então não aparecem no site.
+A USP aparece sem os pontos por medalha, que ainda não foram confirmados. Há notas de corte conferidas da UFC (2027) e da UFABC (2026).
 
-**Falta para o lançamento:**
-- conferir a USP em fonte oficial;
-- incluir o Insper;
+**Próximos passos:**
+- confirmar os pontos da USP;
+- incluir o Insper e levantar mais notas de corte;
 - testar com alunos, no celular;
-- definir nome e domínio e criar o projeto na Cloudflare.
+- definir o nome e o domínio.
 
 Detalhes em [`docs/progresso.md`](docs/progresso.md).
 
@@ -47,8 +54,8 @@ npm run lighthouse        # desempenho e acessibilidade no celular
 
 Configuração opcional: copie `.env.example` para `.env`.
 
-## Publicar (Cloudflare, plano gratuito)
-Comando de build `npm run build`, pasta de saída `dist`, variável `NODE_VERSION=24`, mais as de `.env.example` (nunca `INCLUIR_RASCUNHOS`).
+## Publicar (Vercel)
+A publicação oficial está na Vercel: comando de build `npm run build`, pasta de saída `dist`. Uma cópia do projeto define as próprias variáveis de `.env.example` (nunca `INCLUIR_RASCUNHOS`).
 
 ## Documentos
 - [Especificação](docs/especificacao.md)
